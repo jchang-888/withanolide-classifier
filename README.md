@@ -99,6 +99,10 @@ Cluster gene IDs come from the authors' analysis code ([erinreynolds/withania_so
 - On `moore` it scores 0.49, a coin flip. The models are not just flagging unfamiliar proteins.
 - On `plus_sterol` it scores 0.94, which measures the bias that label set adds.
 
+## Acknowledgments
+
+Code was developed with help from AI coding tools.
+
 ## References
 
 - Moore BM, et al. Robust predictions of specialized metabolism genes through machine learning. *PNAS* 2019. https://doi.org/10.1073/pnas.1817074116
