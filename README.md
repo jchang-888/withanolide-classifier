@@ -1,32 +1,71 @@
-# Can an Arabidopsis-trained model recognise withanolide enzymes?
+# withanolide-classifier
 
-Enzymes split into general metabolism (GM), which every plant needs, and specialized
-metabolism (SM), which makes defence compounds and most plant-derived medicines.
-Moore et al. 2019 built a classifier that tells the two apart in Arabidopsis.
+Does a specialized-metabolism enzyme classifier trained on Arabidopsis work on a pathway from a different plant?
 
-This repo asks whether that idea transfers to a pathway it never saw: the withanolide
-enzymes of ashwagandha (*Withania somnifera*), recently characterised by Reynolds et al. 2026.
-Withanolides are built from sterols, so their enzymes look like general-metabolism relatives.
-The test is whether a model can see past that.
+- **Train:** 2,622 Arabidopsis enzymes labeled specialized (SM) or general (GM) metabolism, from Moore et al. 2019.
+- **Test:** 45 ashwagandha proteins. 29 from the withanolide gene cluster, 16 sterol-pathway orthologs.
+- **Answer:** partly. The models find the CYP88 enzymes but miss 24ISO, the first committed step.
 
-## Result
+## Background
 
-Models trained on Arabidopsis flag the CYP88 enzymes as specialized but score 24ISO
-(the first committed step), CYP749B2 and SDH2 as general metabolism. A genome-wide SM
-predictor would probably miss the start of this pathway.
+- Plants run two kinds of metabolism. General metabolism (GM) is what every plant needs. Specialized metabolism (SM) makes defense compounds and most plant-derived drugs.
+- Moore et al. 2019 trained a classifier to tell GM and SM enzymes apart in Arabidopsis.
+- Withanolides are the medicinal steroids in ashwagandha. Reynolds et al. 2026 found the gene cluster that makes them.
+- Withanolides are built from sterols, so their enzymes look like GM sterol enzymes. That makes them a hard test case.
 
-| | Arabidopsis cross-validation, unseen families | Ashwagandha test, AuROC [95% CI] |
+## Results
+
+| Model | Arabidopsis CV, unseen families | Ashwagandha test, AuROC [95% CI] |
 |---|---|---|
-| Nearest neighbour | 0.58 | 0.85 [0.73-0.96] |
+| Nearest neighbor | 0.58 | 0.85 [0.73-0.96] |
 | Logistic regression | 0.60 | 0.71 [0.55-0.85] |
 | Neural network | 0.65 | 0.80 [0.65-0.92] |
 
-Caveats worth reading before believing any of it:
+- The models score the CYP88 enzymes as SM.
+- They score 24ISO, CYP749B2 and SDH2 as GM.
+- 24ISO is the first committed step, so a genome-wide SM screen would probably miss where this pathway starts.
 
-- The test set is 45 proteins, 11 of them enzymes shown to be active. Results are descriptive, not statistical.
-- Random train/test splits inflate scores badly (nearest neighbour 0.94 random vs 0.58 on unseen families), which is why every split here is homology-aware.
-- The neural network moves by up to 0.48 on a single protein between random seeds, so scores are averaged over 5 seeds.
-- Sequence composition is a weak feature set. ESM-2 embeddings are set up in `src/embeddings.py` but have not been run.
+## Limitations
+
+- The test set is 45 proteins, and only 11 are enzymes shown to be active. The numbers are descriptive, not statistical.
+- Random splits inflate scores. Nearest neighbor gets 0.94 on a random split and 0.58 on unseen families. Every split here is homology-aware.
+- The neural network can move one protein's score by up to 0.48 between random seeds, so scores are averaged over 5 seeds.
+- Features are sequence composition only. ESM-2 embeddings are coded in `src/embeddings.py` but have not been run.
+
+## Install
+
+```
+pip install -r requirements.txt
+```
+
+Python 3.10 or newer. `torch` and `transformers` are only needed for `embeddings.py`.
+
+## Usage
+
+Run from `src/`, in this order.
+
+| Script | What it does | Time |
+|---|---|---|
+| `arabidopsis_data.py` | Training set from Moore labels and TAIR10 | seconds |
+| `withania_data.py` | Ashwagandha test set | 30s |
+| `features.py` | Label sets and sequence features | seconds |
+| `embeddings.py` | ESM-2 embeddings, optional, downloads a model | varies |
+| `homology.py` | Homology-aware folds | 8 min |
+| `crossvalidate.py` | Baselines and models | 90s |
+| `predict.py` | Scores the test set, draws figures | 80s |
+
+- Every script writes a `report_*.txt` into `results/`.
+- `embeddings.py` is optional. The other scripts pick the embeddings up on their own once the file exists.
+
+## Layout
+
+```
+data/      input files
+results/   output tables and reports
+figures/   plots
+src/       scripts
+notes/     working notes on each part
+```
 
 ## Data
 
@@ -38,44 +77,30 @@ Caveats worth reading before believing any of it:
 | `data/moore2019/pnas.1817074116.sd01.xlsx` | SM/GM labels | [Moore et al. 2019](https://doi.org/10.1073/pnas.1817074116), Dataset S1 |
 | `data/moore2019/pnas.1817074116.sd03.xlsx` | Published model performance | same |
 
-Withanolide cluster gene IDs were read from the authors' own analysis code
-([erinreynolds/withania_somnifera](https://github.com/erinreynolds/withania_somnifera),
-`20231016_desq2.R`, commit `45b8999`). Which gene copy was actually cloned was worked out by
-translating the primers in the supplementary table and matching them to protein ends.
+Cluster gene IDs come from the authors' analysis code ([erinreynolds/withania_somnifera](https://github.com/erinreynolds/withania_somnifera), `20231016_desq2.R`, commit `45b8999`). To find which gene copy was cloned, the primers in the supplementary table are translated and matched to protein ends.
 
-## Running it
+## Methods
 
-```
-pip install -r requirements.txt
-cd src
-python arabidopsis_data.py    # training set from Moore labels + TAIR10
-python withania_data.py       # ashwagandha test set            (~30s)
-python features.py            # label sets and sequence features
-python embeddings.py          # optional ESM-2 embeddings, downloads a model
-python homology.py            # homology-aware folds            (~8 min)
-python crossvalidate.py       # baselines and models            (~90s)
-python predict.py             # score the test set, draw figures (~80s)
-```
+**Two label sets**
 
-Each script writes a `report_*.txt` into `results/` alongside its data.
-`src/embeddings.py` is optional: everything else runs without it, and the other scripts
-pick the embeddings up automatically once the file exists.
+- `labels_moore.csv` uses the published labels.
+- `labels_plus_sterol.csv` adds 11 core sterol genes as GM. Moore left them unlabeled.
+- The ashwagandha GM proteins are orthologs of those same 11 genes, so the second set makes the test easier. Both are reported. Use `moore` for the real answer.
 
-## Design choices
+**Homology-aware splits**
 
-**Two label sets.** Moore left most core sterol genes unlabeled, so a model trained on the
-published labels never sees a sterol enzyme marked GM. `labels_plus_sterol.csv` adds 11 of them.
-The ashwagandha negatives are orthologs of those same genes, so that set makes the test easier
-on purpose. Both are run, and `moore` is the honest one.
+- Similar proteins are grouped, and each group stays inside one fold.
+- Two cutoffs: 40% identity, and any clear homology.
+- Under the strict cutoff all 140 labeled P450s land in one cluster, so the model cannot use P450s to predict P450s.
 
-**Homology-aware splits.** Proteins are grouped by similarity and each group is kept inside a
-single fold, at two strictnesses: 40% identity, and any clear homology. Under the stricter one
-all 140 labeled P450s land in one cluster, so the model cannot use P450s to predict P450s.
+**Novelty control**
 
-**A novelty control.** "Unfamiliarity" is 1 minus identity to the closest training protein. On
-the `moore` labels it scores 0.49, a coin flip, so the models are not simply flagging unfamiliar
-proteins. On `plus_sterol` it scores 0.94, which is the confound that label set introduces.
+- Unfamiliarity is 1 minus identity to the closest training protein.
+- On `moore` it scores 0.49, a coin flip. The models are not just flagging unfamiliar proteins.
+- On `plus_sterol` it scores 0.94, which measures the bias that label set adds.
 
-## Notes
+## References
 
-`notes/` has working notes for each part: the data, the features, the split, the models and the results.
+- Moore BM, et al. Robust predictions of specialized metabolism genes through machine learning. *PNAS* 2019. https://doi.org/10.1073/pnas.1817074116
+- Reynolds E, et al. Elucidation of gene clusters underlying withanolide biosynthesis in ashwagandha. *Nature Plants* 2026. https://www.nature.com/articles/s41477-026-02220-z
+- Lin Z, et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. *Science* 2023. https://doi.org/10.1126/science.ade2574
