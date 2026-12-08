@@ -1,0 +1,5 @@
+Label set 'moore': {'GM': 2212, 'SM': 410}
+Label set 'plus_sterol': {'GM': 2223, 'SM': 410} (added 11 sterol genes as GM)
+Proteins with features: 2678 (train 2633 + test 45)
+Proteins containing non-standard letters: 1
+Feature sizes: aac 20, dpc 400, physchem 6

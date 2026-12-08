@@ -1,0 +1,2623 @@
+gene,description,label,label_strict,family,moore_sm_score,length
+AT2G20690,lumazine-binding family protein,GM,GM,none,0.027,271
+AT5G10920,L-Aspartase-like family protein,GM,GM,none,0.029,517
+AT4G02580,"NADH-ubiquinone oxidoreductase 24 kDa subunit, putative",GM,GM,none,0.033,255
+AT5G52840,NADH-ubiquinone oxidoreductase-related,GM,GM,none,0.033,169
+AT4G02620,vacuolar ATPase subunit F family protein,GM,GM,none,0.033,128
+AT3G10700,galacturonic acid kinase,GM,GM,none,0.039,424
+AT1G19580,gamma carbonic anhydrase 1,GM,GM,none,0.044,275
+AT5G05920,deoxyhypusine synthase,GM,GM,none,0.047,368
+AT4G20960,Cytidine/deoxycytidylate deaminase family protein,GM,GM,none,0.044,426
+AT3G03100,"NADH:ubiquinone oxidoreductase, 17.2kDa subunit",GM,GM,none,0.046,159
+AT3G57220,Glycosyl transferase family 4 protein,GM,GM,none,0.047,426
+AT2G29690,anthranilate synthase 2,GM,GM,none,0.043,621
+AT5G63890,histidinol dehydrogenase,GM,GM,none,0.053,466
+AT1G78900,vacuolar ATP synthase subunit A,GM,GM,none,0.057,623
+AT1G01220,L-fucokinase/GDP-L-fucose pyrophosphorylase,GM,GM,none,0.054,1055
+AT1G63290,Aldolase-type TIM barrel family protein,GM,GM,none,0.054,227
+AT4G14910,HISTIDINE BIOSYNTHESIS 5B,GM,GM,none,0.057,308
+AT3G58180,ARM repeat superfamily protein,GM,GM,none,0.056,314
+AT1G80600,HOPW1-1-interacting 1,GM,GM,none,0.052,457
+AT5G63570,"glutamate-1-semialdehyde-2,1-aminomutase",GM,GM,none,0.056,474
+AT5G37510,"NADH-ubiquinone dehydrogenase, mitochondrial, putative",GM,GM,none,0.063,748
+AT2G31490,unknown,GM,GM,none,0.06,71
+AT2G37500,arginine biosynthesis protein ArgJ family,GM,GM,none,0.06,468
+AT3G55010,"phosphoribosylformylglycinamidine cyclo-ligase, chloroplast / phosphoribosyl-aminoimidazole synthetase / AIR synthase (PUR5)",GM,GM,none,0.064,389
+AT5G23300,pyrimidine d,GM,GM,none,0.065,460
+AT1G47260,gamma carbonic anhydrase 2,GM,GM,none,0.071,278
+AT4G32520,serine hydroxymethyltransferase 3,GM,GM,none,0.067,529
+AT5G67590,NADH-ubiquinone oxidoreductase-related,GM,GM,none,0.068,154
+AT3G55440,triosephosphate isomerase,GM,GM,none,0.066,254
+AT1G71750,Hypoxanthine-guanine phosphoribosyltransferase,GM,GM,none,0.065,198
+AT5G13450,delta subunit of Mt ATP synthase,GM,GM,none,0.071,238
+AT5G20040,isopentenyltransferase 9,GM,GM,none,0.07,469
+AT2G20860,lipoic acid synthase 1,GM,GM,none,0.068,374
+AT3G04080,apyrase 1,GM,GM,none,0.069,471
+AT2G25710,holocarboxylase synthase 1,GM,GM,none,0.071,367
+AT5G58250,unknown,GM,GM,none,0.071,211
+AT3G42050,vacuolar ATP synthase subunit H family protein,GM,GM,none,0.072,441
+AT5G08530,51 kDa subunit of complex I,GM,GM,none,0.073,486
+AT1G23820,spermidine synthase 1,GM,GM,none,0.077,378
+AT2G36530,Enolase,GM,GM,none,0.072,444
+AT5G63910,farnesylcysteine lyase,GM,GM,none,0.073,500
+AT4G36480,long-chain base1,GM,GM,none,0.075,482
+AT3G10050,L-O-methylthreonine resistant 1,GM,GM,none,0.072,592
+AT2G01140,Aldolase superfamily protein,GM,GM,none,0.072,391
+AT1G73250,"GDP-4-keto-6-deoxymannose-3,5-epimerase-4-reductase 1",GM,GM,none,0.073,323
+AT3G12260,LYR family of Fe/S cluster biogenesis protein,GM,GM,none,0.085,133
+AT3G47450,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.083,561
+AT4G04870,cardiolipin synthase,GM,GM,none,0.082,341
+AT3G53580,diaminopimelate epimerase family protein,GM,GM,none,0.086,362
+AT5G08340,Nucleotidylyl transferase superfamily protein,GM,GM,none,0.084,367
+AT3G22425,imidazoleglycerol-phosphate dehydratase,GM,GM,none,0.077,270
+AT1G29900,carbamoyl phosphate synthetase B,GM,GM,none,0.084,1187
+AT4G05450,mitochondrial ferredoxin 1,GM,GM,none,0.082,197
+AT5G48840,homolog of bacterial PANC,GM,GM,none,0.08,310
+AT2G13360,alanine:glyoxylate aminotransferase,GM,GM,none,0.089,401
+AT5G61410,D-ribulose-5-phosphate-3-epimerase,GM,GM,none,0.087,281
+AT3G09820,adenosine kinase 1,GM,GM,none,0.085,344
+AT3G14930,Uroporphyrinogen decarboxylase,GM,GM,none,0.089,418
+AT5G14850,Alg9-like mannosyltransferase family,GM,GM,none,0.085,548
+AT1G43710,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,GM,none,0.087,482
+AT1G63660,"GMP synthase (glutamine-hydrolyzing), putative / glutamine amidotransferase, putative",GM,GM,none,0.085,534
+AT2G39930,isoamylase 1,GM,GM,none,0.083,783
+AT3G06200,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.08,282
+AT2G35020,N-acetylglucosamine-1-phosphate uridylyltransferase 2,GM,GM,none,0.092,502
+AT1G23870,trehalose-phosphatase/synthase 9,GM,GM,none,0.087,867
+AT2G04540,Beta-ketoacyl synthase,GM,GM,none,0.093,461
+AT2G29560,cytosolic enolase,GM,GM,none,0.084,475
+AT5G60540,pyridoxine biosynthesis 2,GM,GM,none,0.089,255
+AT3G58830,haloacid dehalogenase (HAD) superfamily protein,GM,GM,none,0.091,343
+AT1G27600,Nucleotide-diphospho-sugar transferases superfamily protein,GM,GM,none,0.087,394
+AT2G40490,Uroporphyrinogen decarboxylase,GM,GM,none,0.091,394
+AT5G17530,phosphoglucosamine mutase family protein,GM,GM,none,0.089,614
+AT3G58730,vacuolar ATP synthase subunit D (VATD) / V-ATPase D subunit / vacuolar proton pump D subunit (VATPD),GM,GM,none,0.095,261
+AT3G23580,ribonucleotide reductase 2A,GM,GM,none,0.094,341
+AT1G09780,"Phosphoglycerate mutase, 2,3-bisphosphoglycerate-independent",GM,GM,none,0.091,557
+AT4G35260,isocitrate dehydrogenase 1,GM,GM,none,0.098,367
+AT1G60600,UbiA prenyltransferase family protein,GM,GM,none,0.095,382
+AT5G13630,"magnesium-chelatase subunit chlH, chloroplast, putative / Mg-protoporphyrin IX chelatase, putative (CHLH)",GM,GM,none,0.094,1381
+AT1G23310,glutamate:glyoxylate aminotransferase,GM,GM,none,0.103,481
+AT4G13940,S-adenosyl-L-homocysteine hydrolase,GM,GM,none,0.097,485
+AT1G74960,fatty acid biosynthesis 1,GM,GM,none,0.094,541
+AT2G17630,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,GM,none,0.097,422
+AT3G55360,3-oxo-5-alpha-steroid 4-dehydrogenase family protein,GM,GM,none,0.095,310
+AT3G57180,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.095,660
+AT5G18280,apyrase 2,GM,GM,none,0.094,630
+AT4G26900,HIS HF,GM,GM,none,0.101,592
+AT4G25080,magnesium-protoporphyrin IX methyltransferase,GM,GM,none,0.104,312
+AT3G02600,lipid phosphate phosphatase 3,GM,GM,none,0.099,364
+AT5G08280,hydroxymethylbilane synthase,GM,GM,none,0.11,382
+AT1G78690,Phospholipid/glycerol acyltransferase family protein,GM,GM,none,0.103,284
+AT4G31990,aspartate aminotransferase 5,GM,GM,none,0.098,462
+AT3G60620,cytidinediphosphate diacylglycerol synthase 5,GM,GM,none,0.102,399
+AT4G38370,Phosphoglycerate mutase family protein,GM,GM,none,0.103,225
+AT5G40870,uridine kinase/uracil phosphoribosyltransferase 1,GM,GM,none,0.101,486
+AT3G51520,diacylglycerol acyltransferase family,GM,GM,none,0.104,314
+AT1G72040,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.104,580
+AT5G20980,methionine synthase 3,GM,GM,none,0.111,812
+AT2G45150,cytidinediphosphate diacylglycerol synthase 4,GM,GM,none,0.109,430
+AT2G27730,copper ion binding,GM,GM,none,0.108,113
+AT1G60550,enoyl-CoA hydratase/isomerase D,GM,GM,none,0.106,337
+AT5G01650,Tautomerase/MIF superfamily protein,GM,GM,none,0.108,122
+AT5G16290,VALINE-TOLERANT 1,GM,GM,none,0.101,477
+AT1G70310,spermidine synthase 2,GM,GM,none,0.108,340
+AT4G09520,Cofactor-independent phosphoglycerate mutase,GM,GM,none,0.117,492
+AT4G31780,monogalactosyl diacylglycerol synthase 1,GM,GM,none,0.108,533
+AT4G11640,serine racemase,GM,GM,none,0.112,331
+AT1G74260,purine biosynthesis 4,GM,GM,none,0.111,1407
+AT3G60880,dihydrodipicolinate synthase 1,GM,GM,none,0.112,365
+AT1G60490,vacuolar protein sorting 34,GM,GM,none,0.11,814
+AT3G05170,Phosphoglycerate mutase family protein,GM,GM,none,0.113,316
+AT2G30200,catalytics;transferases;[acyl-carrier-protein] S-malonyltransferases;binding,GM,GM,none,0.112,393
+AT5G10160,Thioesterase superfamily protein,GM,GM,none,0.109,219
+AT1G08520,ALBINA 1,GM,GM,none,0.114,760
+AT2G30970,aspartate aminotransferase 1,GM,GM,none,0.11,430
+AT5G08380,alpha-galactosidase 1,GM,GM,none,0.109,410
+AT4G22930,pyrimidin 4,GM,GM,none,0.117,377
+AT1G66680,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.116,358
+AT1G69740,Aldolase superfamily protein,GM,GM,none,0.114,430
+AT1G04410,Lactate/malate dehydrogenase family protein,GM,GM,none,0.114,332
+AT1G13250,galacturonosyltransferase-like 3,GM,GM,none,0.119,345
+AT1G49820,S-methyl-5-thioribose kinase,GM,GM,none,0.115,420
+AT1G77670,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,GM,none,0.119,440
+AT1G23360,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.118,261
+AT4G29130,hexokinase 1,GM,GM,none,0.126,496
+AT1G74040,2-isopropylmalate synthase 1,GM,GM,none,0.116,631
+AT2G19940,"oxidoreductases, acting on the aldehyde or oxo group of donors, NAD or NADP as acceptor;copper ion binding",GM,GM,none,0.122,401
+AT3G10940,dual specificity protein phosphatase (DsPTP1) family protein,GM,GM,none,0.121,282
+AT1G55090,carbon-nitrogen hydrolase family protein,GM,GM,none,0.121,725
+AT4G00550,digalactosyl diacylglycerol deficient 2,GM,GM,none,0.126,473
+AT5G59440,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.12,271
+AT5G57850,D-aminoacid aminotransferase-like PLP-dependent enzymes superfamily protein,GM,GM,none,0.119,373
+AT2G01350,quinolinate phoshoribosyltransferase,GM,GM,none,0.122,348
+AT5G53460,NADH-dependent glutamate synthase 1,GM,GM,none,0.123,2208
+AT3G27190,uridine kinase-like 2,GM,GM,none,0.126,483
+AT1G27450,adenine phosphoribosyl transferase 1,GM,GM,none,0.127,284
+AT2G21170,triosephosphate isomerase,GM,GM,none,0.125,315
+AT2G30920,coenzyme Q 3,GM,GM,none,0.124,322
+AT2G45440,dihydrodipicolinate synthase,GM,GM,none,0.12,365
+AT2G36310,uridine-ribohydrolase 1,GM,GM,none,0.127,336
+AT1G04620,"coenzyme F420 hydrogenase family / dehydrogenase, beta subunit family",GM,GM,none,0.126,462
+AT1G61850,phospholipases;galactolipases,GM,GM,none,0.128,1311
+AT1G31220,Formyl transferase,GM,GM,none,0.133,292
+AT2G04650,ADP-glucose pyrophosphorylase family protein,GM,GM,none,0.13,406
+AT3G52930,Aldolase superfamily protein,GM,GM,none,0.134,358
+AT3G61530,Phosphoenolpyruvate carboxylase family protein,GM,GM,none,0.127,354
+AT4G32180,pantothenate kinase 2,GM,GM,none,0.132,901
+AT2G33040,gamma subunit of Mt ATP synthase,GM,GM,none,0.136,325
+AT2G31810,ACT domain-containing small subunit of acetolactate synthase protein,GM,GM,none,0.135,491
+AT3G04940,cysteine synthase D1,GM,GM,none,0.147,324
+AT5G65720,nitrogen fixation S (NIFS)-like 1,GM,GM,none,0.131,453
+AT4G30340,diacylglycerol kinase 7,GM,GM,none,0.128,492
+AT4G33680,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,GM,none,0.143,461
+AT1G75330,ornithine carbamoyltransferase,GM,GM,none,0.143,375
+AT3G18680,Amino acid kinase family protein,GM,GM,none,0.131,339
+AT5G21060,Glyceraldehyde-3-phosphate dehydrogenase-like family protein,GM,GM,none,0.132,378
+AT3G08610,unknown,GM,GM,none,0.142,65
+AT5G64380,Inositol monophosphatase family protein,GM,GM,none,0.145,404
+AT4G33510,3-deoxy-d-arabino-heptulosonate 7-phosphate synthase,GM,GM,none,0.134,507
+AT1G79470,Aldolase-type TIM barrel family protein,GM,GM,none,0.135,503
+AT1G06570,phytoene desaturation 1,GM,GM,none,0.137,473
+AT1G03030,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.135,301
+AT3G57650,lysophosphatidyl acyltransferase 2,GM,GM,none,0.133,389
+AT1G26190,Phosphoribulokinase / Uridine kinase family,GM,GM,none,0.133,674
+AT3G23940,dehydratase family,GM,GM,none,0.149,608
+AT4G29540,bacterial transferase hexapeptide repeat-containing protein,GM,GM,none,0.137,336
+AT4G11010,nucleoside diphosphate kinase 3,GM,GM,none,0.14,238
+AT3G47390,cytidine/deoxycytidylate deaminase family protein,GM,GM,none,0.146,599
+AT5G23670,long chain base2,GM,GM,none,0.141,489
+AT3G10030,aspartate/glutamate/uridylate kinase family protein,GM,GM,none,0.143,542
+AT1G74340,dolichol phosphate-mannose biosynthesis regulatory protein-related,GM,GM,none,0.13,80
+AT4G39540,shikimate kinase 2,GM,GM,none,0.145,308
+AT4G34740,GLN phosphoribosyl pyrophosphate amidotransferase 2,GM,GM,none,0.142,561
+AT3G48560,chlorsulfuron/imidazolinone resistant 1,GM,GM,none,0.134,670
+AT5G42870,phosphatidic acid phosphohydrolase 2,GM,GM,none,0.139,930
+AT4G24830,arginosuccinate synthase family,GM,GM,none,0.138,494
+AT2G33220,GRIM-19 protein,GM,GM,none,0.14,143
+AT1G79750,NADP-malic enzyme 4,GM,GM,none,0.138,646
+AT4G05400,copper ion binding,GM,GM,none,0.145,250
+AT3G14270,phosphatidylinositol-4-phosphate 5-kinase family protein,GM,GM,none,0.137,1791
+AT5G64860,disproportionating enzyme,GM,GM,none,0.143,576
+AT4G32360,Pyridine nucleotide-disulphide oxidoreductase family protein,GM,GM,none,0.138,483
+AT5G47840,adenosine monophosphate kinase,GM,GM,none,0.153,283
+AT4G34840,Phosphorylase superfamily protein,GM,GM,none,0.144,254
+AT5G42740,Sugar isomerase (SIS) family protein,GM,GM,none,0.146,560
+AT3G57610,adenylosuccinate synthase,GM,GM,none,0.15,490
+AT3G17970,translocon at the outer membrane of chloroplasts 64-III,GM,GM,none,0.151,589
+AT5G46290,3-ketoacyl-acyl carrier protein synthase I,GM,GM,none,0.147,489
+AT4G38800,methylthioadenosine nucleosidase 1,GM,GM,none,0.151,267
+AT3G63250,homocysteine methyltransferase 2,GM,GM,none,0.143,333
+AT2G27820,prephenate dehydratase 1,GM,GM,none,0.15,424
+AT4G23660,polyprenyltransferase 1,GM,GM,none,0.151,429
+AT5G11770,"NADH-ubiquinone oxidoreductase 20 kDa subunit, mitochondrial",GM,GM,none,0.149,218
+AT1G03475,Coproporphyrinogen III oxidase,GM,GM,none,0.149,386
+AT1G18640,3-phosphoserine phosphatase,GM,GM,none,0.143,295
+AT5G03300,adenosine kinase 2,GM,GM,none,0.147,345
+AT2G02050,"NADH-ubiquinone oxidoreductase B18 subunit, putative",GM,GM,none,0.156,103
+AT2G43710,Plant stearoyl-acyl-carrier-protein desaturase family protein,GM,GM,none,0.144,401
+AT1G50460,hexokinase-like 1,GM,GM,none,0.15,498
+AT3G57050,cystathionine beta-lyase,GM,GM,none,0.145,464
+AT2G35370,glycine decarboxylase complex H,GM,GM,none,0.157,165
+AT2G44350,Citrate synthase family protein,GM,GM,none,0.152,474
+AT5G63400,adenylate kinase 1,GM,GM,none,0.163,246
+AT4G22340,cytidinediphosphate diacylglycerol synthase 2,GM,GM,none,0.148,447
+AT2G16570,GLN phosphoribosyl pyrophosphate amidotransferase 1,GM,GM,none,0.148,566
+AT1G11790,arogenate dehydratase 1,GM,GM,none,0.153,392
+AT1G16350,Aldolase-type TIM barrel family protein,GM,GM,none,0.153,502
+AT5G13050,5-formyltetrahydrofolate cycloligase,GM,GM,none,0.151,277
+AT5G10240,asparagine synthetase 3,GM,GM,none,0.156,578
+AT1G08250,arogenate dehydratase 6,GM,GM,none,0.158,413
+AT1G20575,Nucleotide-diphospho-sugar transferases superfamily protein,GM,GM,none,0.152,246
+AT5G18200,UTP:galactose-1-phosphate uridylyltransferases;ribose-5-phosphate adenylyltransferases,GM,GM,none,0.153,351
+AT1G16340,Aldolase superfamily protein,GM,GM,none,0.153,293
+AT3G59890,"Dihydrodipicolinate reductase, bacterial/plant",GM,GM,none,0.199,349
+AT3G57560,N-acetyl-l-glutamate kinase,GM,GM,none,0.149,347
+AT1G68760,nudix hydrolase  1,GM,GM,none,0.148,147
+AT4G02610,Aldolase-type TIM barrel family protein,GM,GM,none,0.161,275
+AT1G51650,"ATP synthase epsilon chain, mitochondrial",GM,GM,none,0.153,70
+AT5G63510,gamma carbonic anhydrase like 1,GM,GM,none,0.155,279
+AT2G47760,asparagine-linked glycosylation 3,GM,GM,none,0.153,438
+AT3G54020,Arabidopsis Inositol phosphorylceramide synthase 1,GM,GM,none,0.196,305
+AT3G56940,"dicarboxylate diiron protein, putative (Crd1)",GM,GM,none,0.171,409
+AT2G22230,Thioesterase superfamily protein,GM,GM,none,0.156,220
+AT5G47650,nudix hydrolase homolog 2,GM,GM,none,0.159,278
+AT5G20840,Phosphoinositide phosphatase family protein,GM,GM,none,0.156,831
+AT2G44050,"6,7-dimethyl-8-ribityllumazine synthase / DMRL synthase / lumazine synthase / riboflavin synthase",GM,GM,none,0.167,227
+AT1G09830,Glycinamide ribonucleotide (GAR) synthetase,GM,GM,none,0.158,532
+AT5G64300,GTP cyclohydrolase II,GM,GM,none,0.164,543
+AT2G35040,AICARFT/IMPCHase bienzyme family protein,GM,GM,none,0.162,596
+AT1G48520,GLU-ADT subunit B,GM,GM,none,0.162,550
+AT3G15690,Single hybrid motif superfamily protein,GM,GM,none,0.158,263
+AT4G35830,aconitase 1,GM,GM,none,0.154,898
+AT1G54340,isocitrate dehydrogenase,GM,GM,none,0.162,416
+AT5G66120,"3-dehydroquinate synthase, putative",GM,GM,none,0.152,442
+AT3G11670,UDP-Glycosyltransferase superfamily protein,GM,GM,none,0.156,808
+AT5G57170,Tautomerase/MIF superfamily protein,GM,GM,none,0.162,116
+AT1G68750,phosphoenolpyruvate carboxylase 4,GM,GM,none,0.162,1032
+AT2G47240,AMP-dependent synthetase and ligase family protein,GM,GM,none,0.164,660
+AT1G53310,phosphoenolpyruvate carboxylase 1,GM,GM,none,0.153,967
+AT1G65930,cytosolic NADP+-dependent isocitrate dehydrogenase,GM,GM,none,0.159,410
+AT1G78580,trehalose-6-phosphate synthase,GM,GM,none,0.16,942
+AT3G22460,O-acetylserine (thiol) lyase (OAS-TL) isoform A2,GM,GM,none,0.16,305
+AT1G71010,FORMS APLOID AND BINUCLEATE CELLS 1C,GM,GM,none,0.164,1648
+AT5G24300,"Glycogen/starch synthases, ADP-glucose type",GM,GM,none,0.166,652
+AT3G55610,delta 1-pyrroline-5-carboxylate synthase 2,GM,GM,none,0.206,726
+AT4G16700,phosphatidylserine decarboxylase 1,GM,GM,none,0.168,453
+AT2G22780,peroxisomal NAD-malate dehydrogenase 1,GM,GM,none,0.159,354
+AT2G06925,Phospholipase A2 family protein,GM,GM,none,0.165,148
+AT2G26830,Protein kinase superfamily protein,GM,GM,none,0.169,374
+AT3G03250,UDP-GLUCOSE PYROPHOSPHORYLASE 1,GM,GM,none,0.169,469
+AT5G43940,GroES-like zinc-binding dehydrogenase family protein,GM,GM,none,0.16,391
+AT1G04010,phospholipid sterol acyl transferase 1,GM,GM,none,0.168,633
+AT3G60100,citrate synthase 5,GM,GM,none,0.17,464
+AT3G09560,Lipin family protein,GM,GM,none,0.165,904
+AT2G20360,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.158,402
+AT2G41220,glutamate synthase 2,GM,GM,none,0.164,1629
+AT1G18500,methylthioalkylmalate synthase-like 4,GM,GM,none,0.164,631
+AT5G03290,isocitrate dehydrogenase V,GM,GM,none,0.162,374
+AT5G11160,adenine phosphoribosyltransferase 5,GM,GM,none,0.166,191
+AT5G63310,nucleoside diphosphate kinase 2,GM,GM,none,0.169,231
+AT3G04520,threonine aldolase 2,GM,GM,none,0.173,355
+AT2G38050,3-oxo-5-alpha-steroid 4-dehydrogenase family protein,GM,GM,none,0.167,262
+AT1G56190,Phosphoglycerate kinase family protein,GM,GM,none,0.178,478
+AT2G38670,phosphorylethanolamine cytidylyltransferase 1,GM,GM,none,0.175,421
+AT3G61510,ACC synthase 1,GM,GM,none,0.213,488
+AT4G22570,adenine phosphoribosyl transferase 3,GM,GM,none,0.173,183
+AT3G47930,"L-galactono-1,4-lactone dehydrogenase",GM,GM,none,0.173,610
+AT3G20040,Hexokinase,GM,GM,none,0.185,502
+AT5G37830,oxoprolinase 1,GM,GM,none,0.172,1266
+AT5G66530,Galactose mutarotase-like superfamily protein,GM,GM,none,0.178,307
+AT2G04560,"transferases, transferring glycosyl groups",GM,GM,none,0.18,460
+AT2G26550,heme oxygenase 2,GM,GM,none,0.174,354
+AT4G05210,Trimeric LpxA-like enzymes superfamily protein,GM,GM,none,0.178,330
+AT1G49430,long-chain acyl-CoA synthetase 2,GM,GM,none,0.179,665
+AT3G46970,alpha-glucan phosphorylase 2,GM,GM,none,0.175,841
+AT2G21790,ribonucleotide reductase 1,GM,GM,none,0.184,816
+AT1G43670,Inositol monophosphatase family protein,GM,GM,none,0.18,341
+AT3G20480,tetraacyldisaccharide 4'-kinase family protein,GM,GM,none,0.178,395
+AT5G25880,NADP-malic enzyme 3,GM,GM,none,0.18,588
+AT5G50210,quinolinate synthase,GM,GM,none,0.18,718
+AT1G48140,dolichol-phosphate mannosyltransferase-related,GM,GM,none,0.184,89
+AT3G03630,cysteine synthase 26,GM,GM,none,0.189,404
+AT3G07330,Cellulose-synthase-like C6,GM,GM,none,0.18,682
+AT3G48190,ataxia-telangiectasia mutated,GM,GM,none,0.19,3845
+AT1G68020,UDP-Glycosyltransferase / trehalose-phosphatase family protein,GM,GM,none,0.187,860
+AT4G09320,Nucleoside diphosphate kinase family protein,GM,GM,none,0.183,169
+AT2G37090,Nucleotide-diphospho-sugar transferases superfamily protein,GM,GM,none,0.179,351
+AT3G58490,Phosphatidic acid phosphatase (PAP2) family protein,GM,GM,none,0.229,416
+AT3G25660,Amidase family protein,GM,GM,none,0.195,537
+AT1G67350,unknown,GM,GM,none,0.19,98
+AT4G20150,unknown,GM,GM,none,0.197,81
+AT1G69640,sphingoid base hydroxylase 1,GM,GM,none,0.191,260
+AT2G19450,membrane bound O-acyl transferase (MBOAT) family protein,GM,GM,none,0.189,520
+AT2G35120,Single hybrid motif superfamily protein,GM,GM,none,0.183,156
+AT3G59770,sacI homology domain-containing protein / WW domain-containing protein,GM,GM,none,0.193,1646
+AT3G49700,1-aminocyclopropane-1-carboxylate synthase 9,GM,GM,none,0.191,470
+AT1G62640,3-ketoacyl-acyl carrier protein synthase III,GM,GM,none,0.19,404
+AT2G19860,hexokinase 2,GM,GM,none,0.203,502
+AT5G52560,UDP-sugar pyrophosphorylase,GM,GM,none,0.2,614
+AT1G79550,phosphoglycerate kinase,GM,GM,none,0.196,401
+AT5G48960,"HAD-superfamily hydrolase, subfamily IG, 5'-nucleotidase",GM,GM,none,0.195,642
+AT3G26780,Phosphoglycerate mutase family protein,GM,GM,none,0.216,399
+AT5G03690,Aldolase superfamily protein,GM,GM,none,0.193,393
+AT5G26570,"catalytics;carbohydrate kinases;phosphoglucan, water dikinases",GM,GM,none,0.197,1196
+AT1G06410,trehalose-phosphatase/synthase 7,GM,GM,none,0.191,851
+AT1G73980,Phosphoribulokinase / Uridine kinase family,GM,GM,none,0.193,643
+AT3G01120,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,GM,none,0.193,563
+AT1G77590,long chain acyl-CoA synthetase 9,GM,GM,none,0.196,691
+AT4G36890,Nucleotide-diphospho-sugar transferases superfamily protein,GM,GM,none,0.192,525
+AT5G57590,adenosylmethionine-8-amino-7-oxononanoate transaminases,GM,GM,none,0.206,833
+AT5G23070,Thymidine kinase,GM,GM,none,0.201,282
+AT5G13280,aspartate kinase 1,GM,GM,none,0.216,569
+AT1G51260,lysophosphatidyl acyltransferase 3,GM,GM,none,0.2,376
+AT1G70560,tryptophan aminotransferase of Arabidopsis 1,GM,GM,none,0.198,391
+AT5G16390,chloroplastic acetylcoenzyme A carboxylase 1,GM,GM,none,0.199,280
+AT4G23710,vacuolar ATP synthase subunit G2,GM,GM,none,0.2,106
+AT2G01290,ribose-5-phosphate isomerase 2,GM,GM,none,0.202,265
+AT3G02020,aspartate kinase 3,GM,GM,none,0.227,559
+AT5G45940,nudix hydrolase homolog 11,GM,GM,none,0.199,222
+AT2G41680,NADPH-dependent thioredoxin reductase C,GM,GM,none,0.202,529
+AT3G03650,Exostosin family protein,GM,GM,none,0.248,499
+AT5G20500,Glutaredoxin family protein,GM,GM,none,0.207,135
+AT3G62790,NADH-ubiquinone oxidoreductase-related,GM,GM,none,0.191,83
+AT1G70570,"anthranilate phosphoribosyltransferase, putative",GM,GM,none,0.196,632
+AT4G37840,hexokinase-like 3,GM,GM,none,0.209,493
+AT2G38040,acetyl Co-enzyme a carboxylase carboxyltransferase alpha subunit,GM,GM,none,0.193,769
+AT1G62960,ACC synthase 10,GM,GM,none,0.193,557
+AT3G12290,Amino acid dehydrogenase family protein,GM,GM,none,0.201,299
+AT2G22450,"riboflavin biosynthesis protein, putative",GM,GM,none,0.192,476
+AT1G53240,Lactate/malate dehydrogenase family protein,GM,GM,none,0.197,341
+AT1G19710,UDP-Glycosyltransferase superfamily protein,GM,GM,none,0.202,479
+AT3G11950,TRAF-like superfamily protein,GM,GM,none,0.236,572
+AT2G28880,para-aminobenzoate (PABA) synthase family protein,GM,GM,none,0.204,919
+AT5G20410,monogalactosyldiacylglycerol synthase 2,GM,GM,none,0.2,468
+AT3G07630,arogenate dehydratase 2,GM,GM,none,0.213,381
+AT4G33240,1-phosphatidylinositol-4-phosphate 5-kinases;zinc ion binding;1-phosphatidylinositol-3-phosphate 5-kinases,GM,GM,none,0.209,1757
+AT3G02570,"Mannose-6-phosphate isomerase, type I",GM,GM,none,0.207,432
+AT2G27760,tRNAisopentenyltransferase 2,GM,GM,none,0.202,466
+AT4G29840,Pyridoxal-5'-phosphate-dependent enzyme family protein,GM,GM,none,0.212,526
+AT5G66510,gamma carbonic anhydrase 3,GM,GM,none,0.203,269
+AT5G42890,sterol carrier protein 2,GM,GM,none,0.206,123
+AT2G42600,phosphoenolpyruvate carboxylase 2,GM,GM,none,0.206,963
+AT5G05980,DHFS-FPGS homolog B,GM,GM,none,0.214,571
+AT5G64370,beta-ureidopropionase,GM,GM,none,0.212,408
+AT5G37850,pfkB-like carbohydrate kinase family protein,GM,GM,none,0.218,343
+AT3G47520,malate dehydrogenase,GM,GM,none,0.223,403
+AT1G16540,molybdenum cofactor sulfurase (LOS5) (ABA3),GM,GM,none,0.21,819
+AT1G69720,heme oxygenase 3,GM,GM,none,0.213,285
+AT4G33670,NAD(P)-linked oxidoreductase superfamily protein,GM,GM,none,0.211,319
+AT3G19480,D-3-phosphoglycerate dehydrogenase,GM,GM,none,0.221,588
+AT4G29210,gamma-glutamyl transpeptidase 4,GM,GM,none,0.209,637
+AT4G18240,starch synthase 4,GM,GM,none,0.214,1040
+AT1G04640,lipoyltransferase 2,GM,GM,none,0.215,235
+AT2G31360,16:0delta9 desaturase 2,GM,GM,none,0.222,307
+AT1G74380,xyloglucan xylosyltransferase 5,GM,GM,none,0.21,457
+AT5G06090,glycerol-3-phosphate acyltransferase 7,GM,GM,none,0.252,500
+AT3G05970,long-chain acyl-CoA synthetase 6,GM,GM,none,0.212,701
+AT4G35190,Putative lysine decarboxylase family protein,GM,GM,none,0.222,228
+AT2G40840,disproportionating enzyme 2,GM,GM,none,0.215,955
+AT2G22250,aspartate aminotransferase,GM,GM,none,0.218,475
+AT2G37250,adenosine kinase,GM,GM,none,0.206,284
+AT5G20070,nudix hydrolase homolog 19,GM,GM,none,0.221,438
+AT2G41490,UDP-glcnac-adolichol phosphate glcnac-1-p-transferase,GM,GM,none,0.213,431
+AT5G18930,Adenosylmethionine decarboxylase family protein,GM,GM,none,0.221,347
+AT1G74030,enolase 1,GM,GM,none,0.229,477
+AT5G57800,Fatty acid hydroxylase superfamily,GM,GM,none,0.221,632
+AT3G07800,Thymidine kinase,GM,GM,none,0.221,238
+AT5G45900,ThiF family protein,GM,GM,none,0.228,697
+AT4G37930,serine transhydroxymethyltransferase 1,GM,GM,none,0.222,517
+AT3G07270,GTP cyclohydrolase I,GM,GM,none,0.236,466
+AT2G20810,galacturonosyltransferase 10,GM,GM,none,0.23,536
+AT3G24090,glutamine-fructose-6-phosphate transaminase (isomerizing)s;sugar binding;transaminases,GM,GM,none,0.224,677
+AT1G31860,histidine biosynthesis bifunctional protein (HISIE),GM,GM,none,0.234,281
+AT4G39660,alanine:glyoxylate aminotransferase 2,GM,GM,none,0.221,476
+AT1G13560,aminoalcoholphosphotransferase 1,GM,GM,none,0.212,389
+AT5G20280,sucrose phosphate synthase 1F,GM,GM,none,0.227,1043
+AT4G12440,adenine phosphoribosyl transferase 4,GM,GM,none,0.226,182
+AT1G15080,lipid phosphate phosphatase 2,GM,GM,none,0.223,290
+AT5G09420,translocon at the outer membrane of chloroplasts 64-V,GM,GM,none,0.224,603
+AT4G04640,"ATPase, F1 complex, gamma subunit protein",GM,GM,none,0.219,373
+AT5G17310,UDP-glucose pyrophosphorylase 2,GM,GM,none,0.225,470
+AT5G50370,Adenylate kinase family protein,GM,GM,none,0.223,248
+AT2G11810,monogalactosyldiacylglycerol synthase type C,GM,GM,none,0.236,465
+AT5G14060,Aspartate kinase family protein,GM,GM,none,0.261,544
+AT5G51690,1-amino-cyclopropane-1-carboxylate synthase 12,GM,GM,none,0.234,495
+AT3G51160,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.231,373
+AT3G54470,uridine 5'-monophosphate synthase / UMP synthase (PYRE-F) (UMPS),GM,GM,none,0.266,476
+AT5G56760,serine acetyltransferase 1;1,GM,GM,none,0.226,312
+AT5G26780,serine hydroxymethyltransferase 2,GM,GM,none,0.231,533
+AT3G53450,Putative lysine decarboxylase family protein,GM,GM,none,0.235,215
+AT3G06060,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.251,326
+AT1G14810,semialdehyde dehydrogenase family protein,GM,GM,none,0.24,375
+AT5G28840,"GDP-D-mannose 3',5'-epimerase",GM,GM,none,0.227,377
+AT3G09810,isocitrate dehydrogenase VI,GM,GM,none,0.249,374
+AT1G21480,Exostosin family protein,GM,GM,none,0.238,462
+AT3G08590,"Phosphoglycerate mutase, 2,3-bisphosphoglycerate-independent",GM,GM,none,0.224,560
+AT3G11945,homogentisate prenyltransferase,GM,GM,none,0.253,393
+AT3G08560,vacuolar H+-ATPase subunit E isoform 2,GM,GM,none,0.252,235
+AT1G64670,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.242,469
+ATCG01100,NADH dehydrogenase family protein,GM,GM,none,0.266,360
+AT4G24620,phosphoglucose isomerase 1,GM,GM,none,0.239,613
+AT3G14390,Pyridoxal-dependent decarboxylase family protein,GM,GM,none,0.281,484
+AT5G04140,glutamate synthase 1,GM,GM,none,0.24,1648
+AT5G54810,tryptophan synthase beta-subunit 1,GM,GM,none,0.263,470
+AT1G10760,"Pyruvate phosphate dikinase, PEP/pyruvate binding domain",GM,GM,none,0.24,1399
+AT2G21940,shikimate kinase 1,GM,GM,none,0.235,304
+AT5G14590,Isocitrate/isopropylmalate dehydrogenase family protein,GM,GM,none,0.232,485
+AT3G25900,Homocysteine S-methyltransferase family protein,GM,GM,none,0.25,326
+AT4G37690,Galactosyl transferase GMA12/MNN10 family protein,GM,GM,none,0.265,432
+AT1G18580,galacturonosyltransferase 11,GM,GM,none,0.245,537
+AT5G51290,Diacylglycerol kinase family protein,GM,GM,none,0.24,608
+AT1G15700,"ATPase, F1 complex, gamma subunit protein",GM,GM,none,0.25,386
+AT4G26970,aconitase 2,GM,GM,none,0.237,995
+AT1G62430,CDP-diacylglycerol synthase 1,GM,GM,none,0.237,421
+AT4G03205,Coproporphyrinogen III oxidase,GM,GM,none,0.247,240
+AT3G46940,DUTP-PYROPHOSPHATASE-LIKE 1,GM,GM,none,0.246,166
+AT3G06260,galacturonosyltransferase-like 4,GM,GM,none,0.243,351
+AT5G10870,chorismate mutase 2,GM,GM,none,0.245,265
+AT1G12640,MBOAT (membrane bound O-acyl transferase) family protein,GM,GM,none,0.239,462
+AT3G62660,galacturonosyltransferase-like 7,GM,GM,none,0.249,361
+AT3G52340,sucrose-6F-phosphate phosphohydrolase 2,GM,GM,none,0.245,423
+AT5G56720,Lactate/malate dehydrogenase family protein,GM,GM,none,0.26,339
+AT5G63770,diacylglycerol kinase 2,GM,GM,none,0.24,712
+ATCG00420,NADH dehydrogenase subunit J,GM,GM,none,0.26,158
+ATCG00430,photosystem II reaction center protein G,GM,GM,none,0.268,225
+AT3G53180,glutamate-ammonia ligases;catalytics;glutamate-ammonia ligases,GM,GM,none,0.255,852
+ATCG00150,"ATPase, F0 complex, subunit A protein",GM,GM,none,0.258,249
+AT1G09940,Glutamyl-tRNA reductase family protein,GM,GM,none,0.261,530
+AT3G62830,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.264,445
+AT1G67070,"Mannose-6-phosphate isomerase, type I",GM,GM,none,0.257,441
+AT5G36160,Tyrosine transaminase family protein,GM,GM,none,0.246,420
+AT2G36850,glucan synthase-like 8,GM,GM,none,0.275,1904
+AT4G38270,galacturonosyltransferase 3,GM,GM,none,0.264,680
+AT1G15110,phosphatidyl serine synthase family protein,GM,GM,none,0.256,453
+AT4G09020,isoamylase 3,GM,GM,none,0.255,764
+AT2G47690,NADH-ubiquinone oxidoreductase-related,GM,GM,none,0.254,118
+AT3G17810,pyrimidine 1,GM,GM,none,0.25,426
+AT3G61200,Thioesterase superfamily protein,GM,GM,none,0.25,188
+AT5G15470,galacturonosyltransferase 14,GM,GM,none,0.279,532
+AT2G22810,1-aminocyclopropane-1-carboxylate synthase 4,GM,GM,none,0.271,474
+AT2G35100,Exostosin family protein,GM,GM,none,0.264,447
+AT3G60180,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.258,204
+AT2G39770,Glucose-1-phosphate adenylyltransferase family protein,GM,GM,none,0.25,361
+AT5G11540,"D-arabinono-1,4-lactone oxidase family protein",GM,GM,none,0.257,585
+AT3G10160,DHFS-FPGS homolog C,GM,GM,none,0.268,625
+AT4G01850,S-adenosylmethionine synthetase 2,GM,GM,none,0.253,393
+AT5G65800,ACC synthase 5,GM,GM,none,0.255,470
+ATMG00070,NADH dehydrogenase subunit 9,GM,GM,none,0.272,190
+AT3G06350,"dehydroquinate dehydratase, putative / shikimate dehydrogenase, putative",GM,GM,none,0.257,603
+AT5G09660,peroxisomal NAD-malate dehydrogenase 2,GM,GM,none,0.253,363
+AT1G37150,holocarboxylase synthetase 2,GM,GM,none,0.253,329
+AT5G19530,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.261,339
+AT2G38400,alanine:glyoxylate aminotransferase 3,GM,GM,none,0.259,493
+AT4G13260,Flavin-binding monooxygenase family protein,GM,GM,none,0.27,415
+AT5G43330,Lactate/malate dehydrogenase family protein,GM,GM,none,0.247,332
+AT2G22900,Galactosyl transferase GMA12/MNN10 family protein,GM,GM,none,0.254,449
+AT1G15710,prephenate dehydrogenase family protein,GM,GM,none,0.274,358
+AT5G11320,Flavin-binding monooxygenase family protein,GM,GM,none,0.27,411
+AT2G01180,phosphatidic acid phosphatase 1,GM,GM,none,0.276,327
+AT1G27440,Exostosin family protein,GM,GM,none,0.271,412
+AT3G25140,Nucleotide-diphospho-sugar transferases superfamily protein,GM,GM,none,0.276,559
+AT2G26540,uroporphyrinogen-III synthase family protein,GM,GM,none,0.277,321
+AT1G32060,phosphoribulokinase,GM,GM,none,0.268,395
+AT3G06810,acyl-CoA dehydrogenase-related,GM,GM,none,0.271,824
+AT3G57520,seed imbibition 2,GM,GM,none,0.259,773
+AT5G64250,Aldolase-type TIM barrel family protein,GM,GM,none,0.266,333
+AT5G13640,phospholipid:diacylglycerol acyltransferase,GM,GM,none,0.272,671
+AT5G14220,Flavin containing amine oxidoreductase family,GM,GM,none,0.271,508
+AT4G28130,diacylglycerol kinase 6,GM,GM,none,0.27,466
+AT3G10870,methyl esterase 17,GM,GM,none,0.282,276
+AT4G33030,sulfoquinovosyldiacylglycerol 1,GM,GM,none,0.272,477
+AT4G00400,glycerol-3-phosphate acyltransferase 8,GM,GM,none,0.288,500
+AT2G01460,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.264,955
+AT1G04430,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.269,623
+AT4G26260,myo-inositol oxygenase 4,GM,GM,none,0.268,318
+AT2G19880,Nucleotide-diphospho-sugar transferases superfamily protein,GM,GM,none,0.269,520
+AT3G54950,patatin-like protein 6,GM,GM,none,0.272,488
+AT4G00570,NAD-dependent malic enzyme 2,GM,GM,none,0.276,607
+AT1G74910,ADP-glucose pyrophosphorylase family protein,GM,GM,none,0.278,415
+AT2G37210,lysine decarboxylase family protein,GM,GM,none,0.267,239
+AT1G05570,callose synthase 1,GM,GM,none,0.294,1950
+AT4G21220,Trimeric LpxA-like enzymes superfamily protein,GM,GM,none,0.317,304
+AT4G19860,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.288,535
+AT3G62720,xylosyltransferase 1,GM,GM,none,0.278,460
+AT5G26667,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.308,208
+AT4G21470,riboflavin kinase/FMN hydrolase,GM,GM,none,0.292,379
+AT4G15130,phosphorylcholine cytidylyltransferase2,GM,GM,none,0.285,304
+AT4G11570,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,GM,none,0.292,373
+AT3G53900,uracil phosphoribosyltransferase,GM,GM,none,0.289,296
+AT5G15530,biotin carboxyl carrier protein 2,GM,GM,none,0.289,255
+AT3G48730,"glutamate-1-semialdehyde 2,1-aminomutase 2",GM,GM,none,0.284,472
+AT1G01610,glycerol-3-phosphate acyltransferase 4,GM,GM,none,0.281,503
+AT1G63000,nucleotide-rhamnose synthase/epimerase-reductase,GM,GM,none,0.293,301
+AT1G02720,galacturonosyltransferase 5,GM,GM,none,0.295,361
+AT3G25585,aminoalcoholphosphotransferase,GM,GM,none,0.29,389
+AT3G54050,high cyclic electron flow 1,GM,GM,none,0.294,417
+AT1G08510,fatty acyl-ACP thioesterases B,GM,GM,none,0.28,412
+AT3G18000,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.29,491
+AT2G38740,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,GM,none,0.294,244
+AT1G09350,galactinol synthase 3,GM,GM,none,0.276,334
+AT2G27450,nitrilase-like protein 1,GM,GM,none,0.285,326
+AT4G37870,phosphoenolpyruvate carboxykinase 1,GM,GM,none,0.28,671
+AT5G34850,purple acid phosphatase 26,GM,GM,none,0.298,475
+ATMG00510,NADH dehydrogenase subunit 7,GM,GM,none,0.305,394
+AT4G20870,fatty acid hydroxylase 2,GM,GM,none,0.294,237
+AT4G25434,nudix hydrolase homolog 10,GM,GM,none,0.304,304
+AT4G14930,Survival protein SurE-like phosphatase/nucleotidase,GM,GM,none,0.306,315
+AT3G27060,Ferritin/ribonucleotide reductase-like family protein,GM,GM,none,0.297,332
+AT4G36830,GNS1/SUR4 membrane protein family,GM,GM,none,0.305,289
+AT2G44040,"Dihydrodipicolinate reductase, bacterial/plant",GM,GM,none,0.326,347
+AT2G27860,UDP-D-apiose/UDP-D-xylose synthase 1,GM,GM,none,0.319,389
+AT5G26030,ferrochelatase 1,GM,GM,none,0.305,466
+AT1G04610,YUCCA 3,GM,GM,none,0.292,437
+AT5G27600,long-chain acyl-CoA synthetase 7,GM,GM,none,0.304,700
+AT4G27070,tryptophan synthase beta-subunit 2,GM,GM,none,0.33,475
+AT2G04350,AMP-dependent synthetase and ligase family protein,GM,GM,none,0.32,720
+AT3G48680,gamma carbonic anhydrase-like 2,GM,GM,none,0.306,256
+AT1G17650,glyoxylate reductase 2,GM,GM,none,0.308,358
+AT2G31960,glucan synthase-like 3,GM,GM,none,0.311,1950
+AT1G68460,isopentenyltransferase 1,GM,GM,none,0.309,357
+AT1G70760,inorganic carbon transport protein-related,GM,GM,none,0.31,191
+AT5G14760,L-aspartate oxidase,GM,GM,none,0.309,651
+AT4G25970,phosphatidylserine decarboxylase 3,GM,GM,none,0.299,635
+AT2G41880,guanylate kinase 1,GM,GM,none,0.309,387
+AT1G21065,unknown,GM,GM,none,0.327,217
+AT2G39800,delta1-pyrroline-5-carboxylate synthase 1,GM,GM,none,0.31,717
+AT4G33070,Thiamine pyrophosphate dependent pyruvate decarboxylase family protein,GM,GM,none,0.314,607
+AT1G18690,Galactosyl transferase GMA12/MNN10 family protein,GM,GM,none,0.311,513
+AT5G43890,Flavin-binding monooxygenase family protein,GM,GM,none,0.31,424
+AT5G06300,Putative lysine decarboxylase family protein,GM,GM,none,0.321,217
+AT3G50660,Cytochrome P450 superfamily protein,GM,GM,p450,0.318,513
+AT5G40850,urophorphyrin methylase 1,GM,GM,none,0.32,369
+AT2G16370,thymidylate synthase 1,GM,GM,none,0.338,519
+AT2G36460,Aldolase superfamily protein,GM,GM,none,0.317,358
+AT3G23810,S-adenosyl-l-homocysteine (SAH) hydrolase 2,GM,GM,none,0.324,485
+AT5G57190,phosphatidylserine decarboxylase 2,GM,GM,none,0.316,635
+AT5G49810,methionine S-methyltransferase,GM,GM,none,0.324,1071
+AT1G32900,UDP-Glycosyltransferase superfamily protein,GM,GM,none,0.322,610
+AT1G51440,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.31,527
+AT2G26250,3-ketoacyl-CoA synthase 10,GM,GM,none,0.337,550
+AT5G11950,Putative lysine decarboxylase family protein,GM,GM,none,0.324,216
+AT4G39980,3-deoxy-D-arabino-heptulosonate 7-phosphate synthase 1,GM,GM,none,0.329,525
+AT4G38040,Exostosin family protein,GM,GM,none,0.316,425
+AT1G04290,Thioesterase superfamily protein,GM,GM,none,0.328,155
+AT2G16280,3-ketoacyl-CoA synthase 9,GM,GM,none,0.337,512
+AT2G43090,Aconitase/3-isopropylmalate dehydratase protein,GM,GM,none,0.327,251
+AT4G24670,tryptophan aminotransferase related 2,GM,GM,none,0.341,440
+AT2G33230,YUCCA 7,GM,GM,none,0.328,431
+AT5G15490,UDP-glucose 6-dehydrogenase family protein,GM,GM,none,0.324,480
+AT4G37770,1-amino-cyclopropane-1-carboxylate synthase 8,GM,GM,none,0.321,469
+AT5G22300,nitrilase 4,GM,GM,none,0.329,355
+AT3G17820,glutamine synthetase 1.3,GM,GM,none,0.328,354
+AT5G25370,phospholipase D alpha 3,GM,GM,none,0.325,820
+AT1G51420,sucrose-phosphatase 1,GM,GM,none,0.34,423
+AT5G14430,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.326,612
+AT3G23630,isopentenyltransferase 7,GM,GM,none,0.338,329
+AT1G36370,serine hydroxymethyltransferase 7,GM,GM,none,0.339,598
+AT1G63180,UDP-D-glucose/UDP-D-galactose 4-epimerase 3,GM,GM,none,0.352,351
+AT3G51660,Tautomerase/MIF superfamily protein,GM,GM,none,0.343,112
+AT1G28960,nudix hydrolase homolog 15,GM,GM,none,0.337,293
+AT4G04970,glucan synthase-like 1,GM,GM,none,0.33,1768
+AT2G38650,galacturonosyltransferase 7,GM,GM,none,0.338,619
+AT5G47240,nudix hydrolase homolog 8,GM,GM,none,0.344,369
+AT2G18700,trehalose phosphatase/synthase 11,GM,GM,none,0.349,862
+AT2G26640,3-ketoacyl-CoA synthase 11,GM,GM,none,0.344,509
+AT5G37600,glutamine synthase clone R1,GM,GM,none,0.345,356
+AT5G47780,galacturonosyltransferase 4,GM,GM,none,0.336,616
+AT1G30370,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.353,529
+AT1G48470,glutamine synthetase 1;5,GM,GM,none,0.342,353
+AT3G14940,phosphoenolpyruvate carboxylase 3,GM,GM,none,0.348,968
+AT4G08040,1-aminocyclopropane-1-carboxylate synthase 11,GM,GM,none,0.352,460
+AT2G26670,Plant haem oxygenase (decyclizing) family protein,GM,GM,none,0.34,282
+AT4G13050,Acyl-ACP thioesterase,GM,GM,none,0.348,367
+AT4G35630,phosphoserine aminotransferase,GM,GM,none,0.35,430
+AT3G29200,chorismate mutase 1,GM,GM,none,0.346,340
+AT5G59290,UDP-glucuronic acid decarboxylase 3,GM,GM,none,0.351,357
+AT2G19570,cytidine deaminase 1,GM,GM,none,0.348,301
+AT3G61580,Fatty acid/sphingolipid desaturase,GM,GM,none,0.346,449
+AT4G19180,GDA1/CD39 nucleoside phosphatase family protein,GM,GM,none,0.376,740
+AT5G11670,NADP-malic enzyme 2,GM,GM,none,0.345,588
+AT2G05710,aconitase 3,GM,GM,none,0.346,990
+AT5G20250,Raffinose synthase family protein,GM,GM,none,0.342,844
+AT3G44720,arogenate dehydratase 4,GM,GM,none,0.351,424
+AT5G19550,aspartate aminotransferase 2,GM,GM,none,0.348,405
+AT4G39770,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,GM,none,0.364,349
+AT2G18730,diacylglycerol kinase 3,GM,GM,none,0.348,488
+AT1G78050,phosphoglycerate/bisphosphoglycerate mutase,GM,GM,none,0.356,332
+AT2G45290,Transketolase,GM,GM,none,0.354,741
+AT4G17090,chloroplast beta-amylase,GM,GM,none,0.35,548
+AT4G32810,carotenoid cleavage dioxygenase 8,GM,GM,none,0.381,570
+AT2G46370,Auxin-responsive GH3 family protein,GM,GM,none,0.358,586
+AT4G34200,D-3-phosphoglycerate dehydrogenase,GM,GM,none,0.357,603
+AT3G25110,fatA acyl-ACP thioesterase,GM,GM,none,0.363,362
+AT3G47340,glutamine-dependent asparagine synthase 1,GM,GM,none,0.369,584
+AT5G05690,Cytochrome P450 superfamily protein,GM,GM,p450,0.35,472
+AT2G22190,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,GM,none,0.364,354
+AT2G13810,AGD2-like defense response protein 1,GM,GM,none,0.361,456
+AT4G34710,arginine decarboxylase 2,GM,GM,none,0.361,711
+AT5G43760,3-ketoacyl-CoA synthase 20,GM,GM,none,0.372,529
+AT2G29525,Arabidopsis Inositol phosphorylceramide synthase 3,GM,GM,none,0.381,289
+AT4G28730,Glutaredoxin family protein,GM,GM,none,0.381,174
+AT2G02970,GDA1/CD39 nucleoside phosphatase family protein,GM,GM,none,0.364,555
+AT3G53520,UDP-glucuronic acid decarboxylase 1,GM,GM,none,0.374,458
+AT5G56640,myo-inositol oxygenase 5,GM,GM,none,0.372,314
+AT2G16500,arginine decarboxylase 1,GM,GM,none,0.359,702
+AT1G14290,sphingoid base hydroxylase 2,GM,GM,none,0.364,259
+AT3G30180,brassinosteroid-6-oxidase 2,GM,GM,p450,0.371,465
+AT5G16910,cellulose-synthase like D2,GM,GM,none,0.361,1145
+AT3G03050,cellulose synthase-like D3,GM,GM,none,0.364,1145
+AT3G63110,isopentenyltransferase 3,GM,GM,none,0.372,336
+AT5G18170,glutamate dehydrogenase 1,GM,GM,none,0.366,411
+AT1G71100,"Ribose 5-phosphate isomerase, type A protein",GM,GM,none,0.377,267
+AT2G20270,Thioredoxin superfamily protein,GM,GM,none,0.393,206
+AT5G53970,Tyrosine transaminase family protein,GM,GM,none,0.398,414
+AT1G21430,Flavin-binding monooxygenase family protein,GM,GM,none,0.382,391
+AT5G53120,spermidine synthase 3,GM,GM,none,0.4,386
+AT1G71697,choline kinase 1,GM,GM,none,0.379,346
+AT2G19900,NADP-malic enzyme 1,GM,GM,none,0.384,581
+AT4G28720,Flavin-binding monooxygenase family protein,GM,GM,none,0.392,426
+AT1G56600,galactinol synthase 2,GM,GM,none,0.378,335
+AT1G78090,trehalose-6-phosphate phosphatase,GM,GM,none,0.392,374
+AT1G68540,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.391,321
+AT4G24650,isopentenyltransferase 4,GM,GM,none,0.384,318
+AT1G23320,tryptophan aminotransferase related 1,GM,GM,none,0.389,388
+AT3G08860,PYRIMIDINE 4,GM,GM,none,0.397,481
+AT1G70290,trehalose-6-phosphatase synthase S8,GM,GM,none,0.38,856
+AT1G25410,isopentenyltransferase 6,GM,GM,none,0.393,342
+AT3G48420,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,GM,none,0.399,319
+AT2G47180,galactinol synthase 1,GM,GM,none,0.398,344
+AT4G07960,Cellulose-synthase-like C12,GM,GM,none,0.414,699
+AT4G35650,isocitrate dehydrogenase III,GM,GM,none,0.402,368
+AT2G18950,homogentisate phytyltransferase 1,GM,GM,none,0.4,393
+AT4G16820,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.403,517
+AT3G02910,AIG2-like (avirulence induced gene) family protein,GM,GM,none,0.413,187
+AT5G58310,methyl esterase 18,GM,GM,none,0.413,263
+AT4G26200,1-amino-cyclopropane-1-carboxylate synthase 7,GM,GM,none,0.416,447
+AT3G30775,Methylenetetrahydrofolate reductase family protein,GM,GM,none,0.414,499
+AT1G64440,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.429,348
+AT3G50760,galacturonosyltransferase-like 2,GM,GM,none,0.416,341
+AT4G27440,protochlorophyllide oxidoreductase B,GM,GM,none,0.411,401
+AT4G35420,dihydroflavonol 4-reductase-like1,GM,GM,none,0.41,326
+AT1G07720,3-ketoacyl-CoA synthase 3,GM,GM,none,0.423,478
+AT3G16150,N-terminal nucleophile aminohydrolases (Ntn hydrolases) superfamily protein,GM,GM,none,0.425,325
+AT2G17130,isocitrate dehydrogenase subunit 2,GM,GM,none,0.432,367
+AT2G40190,UDP-Glycosyltransferase superfamily protein,GM,GM,none,0.445,463
+AT1G78570,rhamnose biosynthesis 1,GM,GM,none,0.429,669
+AT1G08630,threonine aldolase 1,GM,GM,none,0.418,358
+AT2G29590,Thioesterase superfamily protein,GM,GM,none,0.426,158
+AT4G39640,gamma-glutamyl transpeptidase 1,GM,GM,none,0.44,572
+AT2G39020,Acyl-CoA N-acyltransferases (NAT) superfamily protein,GM,GM,none,0.433,236
+AT4G12250,UDP-D-glucuronate 4-epimerase 5,GM,GM,none,0.448,436
+AT5G51460,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,GM,none,0.436,385
+AT3G21070,NAD kinase 1,GM,GM,none,0.443,530
+AT4G12720,MutT/nudix family protein,GM,GM,none,0.426,322
+AT2G04400,Aldolase-type TIM barrel family protein,GM,GM,none,0.433,402
+AT5G13000,glucan synthase-like 12,GM,GM,none,0.441,1955
+AT1G68530,3-ketoacyl-CoA synthase 6,GM,GM,none,0.435,497
+AT1G06520,glycerol-3-phosphate acyltransferase 1,GM,GM,none,0.444,585
+AT1G01480,1-amino-cyclopropane-1-carboxylate synthase 2,GM,GM,none,0.448,496
+AT2G28110,Exostosin family protein,GM,GM,none,0.453,448
+AT4G10960,UDP-D-glucose/UDP-D-galactose 4-epimerase 5,GM,GM,none,0.457,351
+AT1G05800,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.452,471
+AT5G14070,Thioredoxin superfamily protein,GM,GM,none,0.459,140
+AT4G23920,UDP-D-glucose/UDP-D-galactose 4-epimerase 2,GM,GM,none,0.455,350
+AT1G12780,UDP-D-glucose/UDP-D-galactose 4-epimerase 1,GM,GM,none,0.461,351
+AT3G57550,guanylate kinase,GM,GM,none,0.445,390
+AT1G77370,Glutaredoxin family protein,GM,GM,none,0.46,130
+AT4G23900,Nucleoside diphosphate kinase family protein,GM,GM,none,0.452,237
+AT1G80050,adenine phosphoribosyl transferase 2,GM,GM,none,0.451,192
+AT1G55920,serine acetyltransferase 2;1,GM,GM,none,0.468,314
+AT1G19300,Nucleotide-diphospho-sugar transferases superfamily protein,GM,GM,none,0.462,351
+AT3G28340,galacturonosyltransferase-like 10,GM,GM,none,0.458,365
+AT2G26560,phospholipase A 2A,GM,GM,none,0.464,407
+AT4G13560,Late embryogenesis abundant protein (LEA) family protein,GM,GM,none,0.456,109
+AT1G35250,Thioesterase superfamily protein,GM,GM,none,0.487,188
+AT5G65140,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,GM,none,0.48,370
+AT2G30550,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.484,529
+AT3G45770,"Polyketide synthase, enoylreductase family protein",GM,GM,none,0.489,375
+AT1G55850,cellulose synthase like E1,GM,GM,none,0.476,729
+AT1G17745,D-3-phosphoglycerate dehydrogenase,GM,GM,none,0.48,651
+AT1G68260,Thioesterase superfamily protein,GM,GM,none,0.473,190
+AT4G03400,Auxin-responsive GH3 family protein,GM,GM,none,0.478,591
+AT3G46440,UDP-XYL synthase 5,GM,GM,none,0.477,341
+AT5G55250,IAA carboxylmethyltransferase 1,GM,GM,none,0.477,386
+AT3G28180,Cellulose-synthase-like C4,GM,GM,none,0.491,673
+AT3G54640,tryptophan synthase alpha chain,GM,GM,none,0.48,312
+AT1G36160,acetyl-CoA carboxylase 1,GM,GM,none,0.498,2254
+AT1G06800,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.489,515
+AT1G77120,alcohol dehydrogenase 1,GM,GM,none,0.486,379
+AT3G48780,serine palmitoyltransferase 1,GM,GM,none,0.49,489
+AT5G55120,galactose-1-phosphate guanylyltransferase (GDP)s;GDP-D-glucose phosphorylases;quercetin 4'-O-glucosyltransferases,GM,GM,none,0.496,431
+AT1G06490,glucan synthase-like 7,GM,GM,none,0.505,1958
+AT3G23820,UDP-D-glucuronate 4-epimerase 6,GM,GM,none,0.533,460
+AT4G25900,Galactose mutarotase-like superfamily protein,GM,GM,none,0.523,318
+AT1G78660,gamma-glutamyl hydrolase 1,GM,GM,none,0.533,348
+AT2G46750,"D-arabinono-1,4-lactone oxidase family protein",GM,GM,none,0.533,591
+AT2G38110,glycerol-3-phosphate acyltransferase 6,GM,GM,none,0.535,501
+AT2G21770,cellulose synthase A9,GM,GM,none,0.55,1088
+AT4G33790,Jojoba acyl CoA reductase-related male sterility protein,GM,GM,none,0.541,493
+AT5G04950,nicotianamine synthase 1,GM,GM,none,0.554,320
+AT5G58770,Undecaprenyl pyrophosphate synthetase family protein,GM,GM,none,0.549,310
+AT4G11830,phospholipase D gamma 2,GM,GM,none,0.553,856
+AT4G26530,Aldolase superfamily protein,GM,GM,none,0.542,358
+AT1G60470,galactinol synthase 4,GM,GM,none,0.563,334
+AT2G39030,Acyl-CoA N-acyltransferases (NAT) superfamily protein,GM,GM,none,0.575,228
+AT1G25450,3-ketoacyl-CoA synthase 5,GM,GM,none,0.568,492
+AT4G26520,Aldolase superfamily protein,GM,GM,none,0.546,358
+AT2G19800,myo-inositol oxygenase 2,GM,GM,none,0.575,317
+AT4G11280,1-aminocyclopropane-1-carboxylic acid (acc) synthase 6,GM,GM,none,0.578,495
+AT4G30440,UDP-D-glucuronate 4-epimerase 1,GM,GM,none,0.598,429
+AT3G03310,lecithin:cholesterol acyltransferase 3,GM,GM,none,0.581,447
+AT1G35290,Thioesterase superfamily protein,GM,GM,none,0.603,189
+AT5G63980,Inositol monophosphatase family protein,GM,GM,none,0.6,407
+AT2G04450,nudix hydrolase homolog 6,GM,GM,none,0.613,283
+AT5G54190,protochlorophyllide oxidoreductase A,GM,GM,none,0.638,405
+AT1G30620,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.639,419
+AT2G28630,3-ketoacyl-CoA synthase 12,GM,GM,none,0.669,476
+AT4G37050,PATATIN-like protein 4,GM,GM,none,0.678,428
+AT1G06080,delta 9 desaturase 1,GM,GM,none,0.736,305
+AT5G55130,"co-factor for nitrate, reductase and xanthine dehydrogenase 5",GM,unknown,none,0.055,464
+AT5G08415,Radical SAM superfamily protein,GM,unknown,none,0.058,394
+AT4G32915,unknown,GM,unknown,none,0.061,155
+AT1G12850,Phosphoglycerate mutase family protein,GM,unknown,none,0.079,405
+AT2G44520,cytochrome c oxidase 10,GM,unknown,none,0.092,431
+AT3G54690,Sugar isomerase (SIS) family protein,GM,unknown,none,0.091,350
+AT4G13720,Inosine triphosphate pyrophosphatase family protein,GM,unknown,none,0.099,206
+AT3G27740,carbamoyl phosphate synthetase A,GM,unknown,none,0.095,430
+AT4G36940,nicotinate phosphoribosyltransferase 1,GM,unknown,none,0.095,559
+AT1G51310,transferases;tRNA (5-methylaminomethyl-2-thiouridylate)-methyltransferases,GM,unknown,none,0.1,497
+AT1G55880,Pyridoxal-5'-phosphate-dependent enzyme family protein,GM,unknown,none,0.094,421
+AT3G47630,unknown,GM,unknown,none,0.095,332
+AT1G22020,serine hydroxymethyltransferase 6,GM,unknown,none,0.102,599
+AT1G51720,Amino acid dehydrogenase family protein,GM,unknown,none,0.107,637
+AT5G60620,glycerol-3-phosphate acyltransferase 9,GM,unknown,none,0.103,376
+AT5G56610,Phosphotyrosine protein phosphatases superfamily protein,GM,unknown,none,0.113,228
+AT4G26510,uridine kinase-like 4,GM,unknown,none,0.114,469
+AT4G02120,CTP synthase family protein,GM,unknown,none,0.116,556
+AT1G75210,"HAD-superfamily hydrolase, subfamily IG, 5'-nucleotidase",GM,unknown,none,0.12,642
+AT5G07360,Amidase family protein,GM,unknown,none,0.125,659
+AT2G38660,Amino acid dehydrogenase family protein,GM,unknown,none,0.12,352
+AT1G17410,Nucleoside diphosphate kinase family protein,GM,unknown,none,0.136,181
+AT3G10970,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,unknown,none,0.133,365
+AT5G38460,"ALG6, ALG8 glycosyltransferase family",GM,unknown,none,0.137,533
+AT3G43220,Phosphoinositide phosphatase family protein,GM,unknown,none,0.135,818
+AT1G72810,Pyridoxal-5'-phosphate-dependent enzyme family protein,GM,unknown,none,0.139,516
+AT1G74320,Protein kinase superfamily protein,GM,unknown,none,0.143,350
+AT3G01850,Aldolase-type TIM barrel family protein,GM,unknown,none,0.147,225
+AT2G05990,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.153,390
+AT3G12670,CTP synthase family protein,GM,unknown,none,0.148,591
+AT5G14500,aldose 1-epimerase family protein,GM,unknown,none,0.15,306
+AT3G05510,Phospholipid/glycerol acyltransferase family protein,GM,unknown,none,0.148,448
+AT3G42180,Exostosin family protein,GM,unknown,none,0.212,470
+AT5G53850,haloacid dehalogenase-like hydrolase family protein,GM,unknown,none,0.166,507
+AT3G61610,Galactose mutarotase-like superfamily protein,GM,unknown,none,0.164,317
+AT1G55810,uridine kinase-like 3,GM,unknown,none,0.174,466
+AT3G55590,Glucose-1-phosphate adenylyltransferase family protein,GM,unknown,none,0.172,364
+AT5G65685,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.169,460
+AT4G02130,galacturonosyltransferase 6,GM,unknown,none,0.167,346
+AT2G23890,"HAD-superfamily hydrolase, subfamily IG, 5'-nucleotidase",GM,unknown,none,0.166,553
+AT2G23420,nicotinate phosphoribosyltransferase 2,GM,unknown,none,0.179,557
+AT3G53140,O-methyltransferase family protein,GM,unknown,methyltransf_2,0.214,359
+AT4G30000,Dihydropterin pyrophosphokinase / Dihydropteroate synthase,GM,unknown,none,0.182,561
+AT2G22910,N-acetyl-l-glutamate synthase 1,GM,unknown,none,0.187,609
+AT3G07620,Exostosin family protein,GM,unknown,none,0.231,470
+AT4G25280,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,unknown,none,0.189,249
+AT2G35680,Phosphotyrosine protein phosphatases superfamily protein,GM,unknown,none,0.182,337
+AT2G21550,Bifunctional dihydrofolate reductase/thymidylate synthase,GM,unknown,none,0.203,492
+AT5G03770,KDO transferase A,GM,unknown,none,0.2,447
+AT3G18850,lysophosphatidyl acyltransferase 5,GM,unknown,none,0.196,375
+AT3G21730,Dihydroneopterin aldolase,GM,unknown,none,0.254,160
+AT2G34890,CTP synthase family protein,GM,unknown,none,0.213,597
+AT3G42850,Mevalonate/galactokinase family protein,GM,unknown,none,0.206,964
+AT1G60660,cytochrome B5-like protein,GM,unknown,none,0.212,121
+AT3G18220,Phosphatidic acid phosphatase (PAP2) family protein,GM,unknown,none,0.223,308
+AT4G34570,thymidylate synthase 2,GM,unknown,none,0.216,565
+AT1G34260,FORMS APLOID AND BINUCLEATE CELLS 1A,GM,unknown,none,0.212,1456
+AT3G23300,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,unknown,none,0.228,611
+AT1G17890,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.236,328
+AT4G21090,MITOCHONDRIAL  FERREDOXIN 2,GM,unknown,none,0.229,197
+AT5G07920,diacylglycerol kinase1,GM,unknown,none,0.238,728
+AT5G57690,diacylglycerol kinase 4,GM,unknown,none,0.238,487
+AT4G30570,Glucose-1-phosphate adenylyltransferase family protein,GM,unknown,none,0.244,331
+AT3G05190,D-aminoacid aminotransferase-like PLP-dependent enzymes superfamily protein,GM,unknown,none,0.231,555
+AT3G63200,PATATIN-like protein 9,GM,unknown,none,0.229,384
+AT1G30910,Molybdenum cofactor sulfurase family protein,GM,unknown,none,0.234,318
+AT3G14205,Phosphoinositide phosphatase family protein,GM,unknown,none,0.253,808
+AT5G27410,D-aminoacid aminotransferase-like PLP-dependent enzymes superfamily protein,GM,unknown,none,0.243,559
+AT4G16710,glycosyltransferase family protein 28,GM,unknown,none,0.248,176
+AT3G54270,sucrose-6F-phosphate phosphohydrolase family protein,GM,unknown,none,0.248,425
+AT4G37670,N-acetyl-l-glutamate synthase 2,GM,unknown,none,0.264,613
+AT2G32760,unknown,GM,unknown,none,0.251,352
+AT5G11130,Exostosin family protein,GM,unknown,none,0.29,480
+AT5G20260,Exostosin family protein,GM,unknown,none,0.292,458
+AT1G75020,lysophosphatidyl acyltransferase 4,GM,unknown,none,0.25,378
+AT1G62800,aspartate aminotransferase 4,GM,unknown,none,0.259,405
+AT5G25310,Exostosin family protein,GM,unknown,none,0.293,480
+AT2G20900,diacylglycerol kinase 5,GM,unknown,none,0.262,509
+AT4G32790,Exostosin family protein,GM,unknown,none,0.314,593
+AT3G56060,Glucose-methanol-choline (GMC) oxidoreductase family protein,GM,unknown,none,0.274,577
+AT3G01820,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,unknown,none,0.27,263
+AT3G25570,Adenosylmethionine decarboxylase family protein,GM,unknown,none,0.284,349
+AT4G24050,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.286,332
+AT5G54770,"thiazole biosynthetic enzyme, chloroplast (ARA6) (THI1) (THI4)",GM,unknown,none,0.278,349
+AT4G29890,"choline monooxygenase, putative (CMO-like)",GM,unknown,none,0.283,422
+AT5G19670,Exostosin family protein,GM,unknown,none,0.287,610
+AT1G75000,GNS1/SUR4 membrane protein family,GM,unknown,none,0.324,281
+AT3G44830,Lecithin:cholesterol acyltransferase family protein,GM,unknown,none,0.274,665
+AT4G31590,Cellulose-synthase-like C5,GM,unknown,none,0.279,692
+AT3G55870,ADC synthase superfamily protein,GM,unknown,none,0.283,492
+AT5G14470,GHMP kinase family protein,GM,unknown,none,0.29,366
+AT5G52490,Fibrillarin family protein,GM,unknown,none,0.299,292
+AT2G30575,los glycosyltransferase 5,GM,unknown,none,0.323,610
+AT3G01590,Galactose mutarotase-like superfamily protein,GM,unknown,none,0.295,306
+AT1G23330,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.286,471
+AT2G24630,Glycosyl transferase family 2 protein,GM,unknown,none,0.297,690
+AT4G32540,Flavin-binding monooxygenase family protein,GM,unknown,none,0.288,414
+AT3G14570,glucan synthase-like 4,GM,unknown,none,0.302,1976
+AT5G54140,IAA-leucine-resistant (ILR1)-like 3,GM,unknown,none,0.309,428
+AT3G59100,glucan synthase-like 11,GM,unknown,none,0.307,1921
+AT5G43850,RmlC-like cupins superfamily protein,GM,unknown,none,0.322,187
+AT4G01950,glycerol-3-phosphate acyltransferase 3,GM,unknown,none,0.299,520
+AT2G22905,Expressed protein,GM,unknown,none,0.333,141
+AT4G26965,"NADH:ubiquinone oxidoreductase, 17.2kDa subunit",GM,unknown,none,0.34,184
+AT1G30820,CTP synthase family protein,GM,unknown,none,0.304,600
+AT1G55740,seed imbibition 1,GM,unknown,none,0.307,754
+AT2G39220,PATATIN-like protein 6,GM,unknown,none,0.325,499
+AT3G27440,uridine kinase-like 5,GM,unknown,none,0.339,465
+AT4G00590,N-terminal nucleophile aminohydrolases (Ntn hydrolases) superfamily protein,GM,unknown,none,0.338,408
+AT4G00110,UDP-D-glucuronate 4-epimerase 3,GM,unknown,none,0.33,430
+AT5G25620,Flavin-binding monooxygenase family protein,GM,unknown,none,0.339,426
+AT2G37700,Fatty acid hydroxylase superfamily,GM,unknown,none,0.371,613
+AT1G17340,Phosphoinositide phosphatase family protein,GM,unknown,none,0.344,785
+AT1G73540,nudix hydrolase homolog 21,GM,unknown,none,0.342,198
+AT2G33980,nudix hydrolase homolog 22,GM,unknown,none,0.349,302
+AT4G01995,unknown,GM,unknown,none,0.372,258
+AT4G11410,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.358,317
+AT1G04180,YUCCA 9,GM,unknown,none,0.351,421
+AT5G10100,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,unknown,none,0.365,369
+AT2G30720,Thioesterase/thiol ester dehydrase-isomerase superfamily protein,GM,unknown,none,0.39,455
+AT2G39270,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,unknown,none,0.385,295
+AT5G15950,Adenosylmethionine decarboxylase family protein,GM,unknown,none,0.373,362
+AT1G67790,unknown,GM,unknown,none,0.366,576
+AT2G15090,3-ketoacyl-CoA synthase 8,GM,unknown,none,0.384,481
+AT2G26400,acireductone dioxygenase 3,GM,unknown,none,0.374,199
+AT3G06470,GNS1/SUR4 membrane protein family,GM,unknown,none,0.391,278
+AT1G02000,UDP-D-glucuronate 4-epimerase 2,GM,unknown,none,0.383,434
+AT4G20320,CTP synthase family protein,GM,unknown,none,0.387,597
+AT3G58740,citrate synthase 1,GM,unknown,none,0.389,480
+AT5G03270,lysine decarboxylase family protein,GM,unknown,none,0.391,229
+AT1G32480,isocitrate dehydrogenase IV,GM,unknown,none,0.396,214
+AT5G50130,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.408,339
+AT4G12430,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,unknown,none,0.411,368
+AT4G23730,Galactose mutarotase-like superfamily protein,GM,unknown,none,0.407,306
+AT1G02190,Fatty acid hydroxylase superfamily,GM,unknown,none,0.42,627
+AT1G34270,Exostosin family protein,GM,unknown,none,0.408,477
+AT1G73600,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,unknown,none,0.412,504
+AT1G06780,galacturonosyltransferase 6,GM,unknown,none,0.425,602
+AT4G26250,galactinol synthase 6,GM,unknown,none,0.418,336
+AT2G01670,nudix hydrolase homolog 17,GM,unknown,none,0.431,182
+AT1G64710,GroES-like zinc-binding dehydrogenase family protein,GM,unknown,none,0.443,396
+AT2G32150,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,unknown,none,0.452,263
+AT3G06460,GNS1/SUR4 membrane protein family,GM,unknown,none,0.459,298
+AT3G16175,Thioesterase superfamily protein,GM,unknown,none,0.463,157
+AT4G09760,Protein kinase superfamily protein,GM,unknown,none,0.469,346
+AT4G22590,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,unknown,none,0.464,377
+AT1G69523,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,unknown,none,0.473,300
+AT1G02390,glycerol-3-phosphate acyltransferase 2,GM,unknown,none,0.49,530
+AT2G46760,"D-arabinono-1,4-lactone oxidase family protein",GM,unknown,none,0.496,603
+AT1G69526,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,unknown,none,0.503,307
+AT4G11840,phospholipase D gamma 3,GM,unknown,none,0.505,866
+AT5G59490,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,unknown,none,0.528,266
+AT5G59480,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,unknown,none,0.522,282
+AT2G45310,UDP-D-glucuronate 4-epimerase 4,GM,unknown,none,0.525,437
+AT1G68490,unknown,GM,unknown,none,0.522,183
+AT1G19440,3-ketoacyl-CoA synthase 4,GM,unknown,none,0.579,516
+AT5G51930,Glucose-methanol-choline (GMC) oxidoreductase family protein,GM,unknown,none,0.556,582
+AT1G67410,Exostosin family protein,GM,unknown,none,0.574,430
+AT1G03020,Thioredoxin superfamily protein,GM,unknown,none,0.596,102
+AT2G04430,nudix hydrolase homolog 5,GM,unknown,none,0.607,302
+AT4G29610,Cytidine/deoxycytidylate deaminase family protein,GM,unknown,none,0.605,293
+AT2G30540,Thioredoxin superfamily protein,GM,unknown,none,0.619,102
+AT3G62960,Thioredoxin superfamily protein,GM,unknown,none,0.643,102
+AT3G58790,galacturonosyltransferase 15,GM,unknown,none,0.635,540
+AT1G06100,Fatty acid desaturase family protein,GM,unknown,none,0.654,299
+AT3G62930,Thioredoxin superfamily protein,GM,unknown,none,0.651,102
+AT3G51820,UbiA prenyltransferase family protein,GM,GM,none,0.097,387
+AT4G01690,Flavin containing amine oxidoreductase family,GM,GM,none,0.107,537
+AT1G70580,alanine-2-oxoglutarate aminotransferase 2,GM,GM,none,0.117,481
+AT1G26220,Acyl-CoA N-acyltransferases (NAT) superfamily protein,GM,GM,none,0.19,197
+AT3G11470,4'-phosphopantetheinyl transferase superfamily,GM,GM,none,0.246,300
+AT3G56040,UDP-glucose pyrophosphorylase 3,GM,GM,none,0.209,883
+AT1G64680,unknown,GM,GM,none,0.224,250
+AT1G58290,Glutamyl-tRNA reductase family protein,GM,GM,none,0.234,543
+AT1G44446,Pheophorbide a oxygenase family protein with Rieske [2Fe-2S] domain,GM,GM,none,0.229,536
+AT5G55190,RAN GTPase 3,GM,GM,none,0.271,221
+AT5G44520,NagB/RpiA/CoA transferase-like superfamily protein,GM,GM,none,0.242,296
+AT1G68890,magnesium ion binding;thiamin pyrophosphate binding;hydro-lyases;catalytics;2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylic-acid synthases,GM,GM,none,0.257,1715
+AT1G30520,acyl-activating enzyme 14,GM,GM,none,0.283,560
+AT1G06515,Protein of unknownown function (DUF3317),GM,GM,none,0.304,56
+AT1G36280,L-Aspartase-like family protein,GM,GM,none,0.315,527
+AT5G11880,Pyridoxal-dependent decarboxylase family protein,GM,GM,none,0.326,489
+AT5G19040,isopentenyltransferase 5,GM,GM,none,0.309,330
+AT3G42628,phosphoenolpyruvate carboxylase-related / PEP carboxylase-related,GM,GM,none,0.327,45
+AT5G62530,aldehyde dehydrogenase 12A1,GM,GM,none,0.298,556
+AT5G04900,NYC1-like,GM,GM,none,0.315,348
+AT5G57890,Glutamine amidotransferase type 1 family protein,GM,GM,none,0.339,273
+AT5G16890,Exostosin family protein,GM,GM,none,0.352,511
+AT5G66280,"GDP-D-mannose 4,6-dehydratase 1",GM,GM,none,0.333,361
+AT5G56650,IAA-leucine resistant (ILR)-like 1,GM,GM,none,0.346,438
+AT1G79010,Alpha-helical ferredoxin,GM,GM,none,0.329,222
+AT1G48910,Flavin-containing monooxygenase family protein,GM,GM,none,0.339,383
+AT4G18440,L-Aspartase-like family protein,GM,GM,none,0.354,536
+AT2G45970,"cytochrome P450, family 86, subfamily A, polypeptide 8",GM,GM,p450,0.347,537
+AT1G50480,10-formyltetrahydrofolate synthetase,GM,GM,none,0.384,634
+AT1G74920,aldehyde dehydrogenase 10A8,GM,GM,none,0.359,501
+AT1G24360,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.352,319
+AT3G13730,"cytochrome P450, family 90, subfamily D, polypeptide 1",GM,GM,p450,0.377,491
+AT1G06690,NAD(P)-linked oxidoreductase superfamily protein,GM,GM,none,0.382,377
+AT4G05530,indole-3-butyric acid response 1,GM,GM,none,0.378,254
+AT1G01600,"cytochrome P450, family 86, subfamily A, polypeptide 4",GM,GM,p450,0.361,554
+AT4G00360,"cytochrome P450, family 86, subfamily A, polypeptide 2",GM,GM,p450,0.38,553
+AT1G08200,UDP-D-apiose/UDP-D-xylose synthase 2,GM,GM,none,0.386,389
+AT4G24510,HXXXD-type acyl-transferase family protein,GM,GM,none,0.39,421
+AT1G64970,gamma-tocopherol methyltransferase,GM,GM,none,0.392,348
+AT3G16170,AMP-dependent synthetase and ligase family protein,GM,GM,none,0.39,544
+AT3G48170,aldehyde dehydrogenase 10A9,GM,GM,none,0.394,503
+AT3G48720,HXXXD-type acyl-transferase family protein,GM,GM,none,0.398,430
+AT1G58300,heme oxygenase 4,GM,GM,none,0.401,283
+AT2G37690,"phosphoribosylaminoimidazole carboxylase, putative / AIR carboxylase, putative",GM,GM,none,0.4,642
+AT1G14520,myo-inositol oxygenase 1,GM,GM,none,0.434,311
+AT1G10310,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.411,242
+AT1G03055,unknown,GM,GM,none,0.415,264
+AT1G02880,thiamin pyrophosphokinase1,GM,GM,none,0.448,267
+AT4G01970,stachyose synthase,GM,GM,none,0.407,876
+AT1G67730,beta-ketoacyl reductase 1,GM,GM,none,0.413,318
+AT1G20560,acyl activating enzyme 1,GM,GM,none,0.409,556
+AT3G16910,acyl-activating enzyme 7,GM,GM,none,0.409,569
+AT2G47650,UDP-xylose synthase 4,GM,GM,none,0.441,449
+AT4G32770,"tocopherol cyclase, chloroplast / vitamin E deficient 1 (VTE1) / sucrose export defective 1 (SXD1)",GM,GM,none,0.431,488
+AT1G78590,NAD(H) kinase 3,GM,GM,none,0.443,317
+AT3G10280,3-ketoacyl-CoA synthase 14,GM,GM,none,0.442,459
+AT3G55630,DHFS-FPGS homolog D,GM,GM,none,0.447,492
+AT1G17710,Pyridoxal phosphate phosphatase-related protein,GM,GM,none,0.436,279
+AT1G02145,homolog of asparagine-linked glycosylation 12,GM,GM,none,0.443,497
+AT5G10330,histidinol phosphate aminotransferase 1,GM,GM,none,0.451,417
+AT1G51780,IAA-leucine resistant (ILR)-like gene 5,GM,GM,none,0.452,435
+AT4G39650,gamma-glutamyl transpeptidase 2,GM,GM,none,0.468,578
+ATMG01275,NADH dehydrogenase 1A,GM,GM,none,0.458,325
+AT1G57750,"cytochrome P450, family 96, subfamily A, polypeptide 15",GM,GM,p450,0.453,497
+AT1G36180,acetyl-CoA carboxylase 2,GM,GM,none,0.486,2355
+AT4G15530,pyruvate orthophosphate dikinase,GM,GM,none,0.491,963
+AT5G05590,phosphoribosylanthranilate isomerase 2,GM,GM,none,0.486,275
+AT5G23220,nicotinamidase 3,GM,GM,none,0.5,198
+AT4G26850,mannose-1-phosphate guanylyltransferase (GDP)s;GDP-galactose:mannose-1-phosphate guanylyltransferases;GDP-galactose:glucose-1-phosphate guanylyltransferases;GDP-galactose:myoinositol-1-phosphate guanylyltransferases;glucose-1-phosphate guanylyltransferase,GM,GM,none,0.482,442
+AT2G07707,"Plant mitochondrial ATPase, F0 complex, subunit 8 protein",GM,GM,none,0.511,158
+AT3G45130,lanosterol synthase 1,GM,GM,none,0.515,756
+AT3G02000,Thioredoxin superfamily protein,GM,GM,none,0.496,136
+AT2G46720,3-ketoacyl-CoA synthase 13,GM,GM,none,0.515,466
+AT3G15820,phosphatidic acid phosphatase-related / PAP2-related,GM,GM,none,0.53,301
+AT2G07785,NADH dehydrogenase family protein,GM,GM,none,0.539,99
+AT2G07698,"ATPase, F1 complex, alpha subunit protein",GM,GM,none,0.491,777
+AT2G46740,"D-arabinono-1,4-lactone oxidase family protein",GM,GM,none,0.541,590
+AT2G07689,NADH-Ubiquinone/plastoquinone (complex I) protein,GM,GM,none,0.542,214
+AT2G44750,thiamin pyrophosphokinase 2,GM,GM,none,0.542,267
+AT1G72970,Glucose-methanol-choline (GMC) oxidoreductase family protein,GM,GM,none,0.56,594
+AT1G71920,HISTIDINE BIOSYNTHESIS 6B,GM,GM,none,0.573,417
+AT1G65450,HXXXD-type acyl-transferase family protein,GM,GM,none,0.571,450
+AT1G02205,Fatty acid hydroxylase superfamily,GM,GM,none,0.589,630
+AT4G23430,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.584,322
+AT1G02730,cellulose synthase-like D5,GM,GM,none,0.604,1181
+AT4G38190,cellulose synthase like D4,GM,GM,none,0.595,1111
+AT5G09870,cellulose synthase 5,GM,GM,none,0.613,1069
+AT4G37070,Acyl transferase/acyl hydrolase/lysophospholipase superfamily protein,GM,GM,none,0.597,414
+AT5G19200,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.606,331
+AT4G34520,3-ketoacyl-CoA synthase 18,GM,GM,none,0.611,506
+AT5G36870,glucan synthase-like 9,GM,GM,none,0.62,1871
+AT2G33100,cellulose synthase-like D1,GM,GM,none,0.623,1036
+AT1G62940,acyl-CoA synthetase 5,GM,GM,none,0.621,542
+AT5G58780,Undecaprenyl pyrophosphate synthetase family protein,GM,GM,none,0.622,302
+AT5G28030,L-cysteine desulfhydrase 1,GM,GM,none,0.613,323
+AT5G18860,inosine-uridine preferring nucleoside hydrolase family protein,GM,GM,none,0.626,890
+AT1G11600,"cytochrome P450, family 77, subfamily B, polypeptide 1",GM,GM,p450,0.643,510
+AT5G20020,RAS-related GTP-binding nuclear protein 2,GM,GM,none,0.636,221
+AT5G20010,RAS-related nuclear protein-1,GM,GM,none,0.649,221
+AT4G29460,Phospholipase A2 family protein,GM,GM,none,0.641,187
+AT1G22440,Zinc-binding alcohol dehydrogenase family protein,GM,GM,none,0.649,386
+AT4G14710,RmlC-like cupins superfamily protein,GM,GM,none,0.64,201
+AT1G07780,phosphoribosylanthranilate isomerase 1,GM,GM,none,0.643,275
+AT1G69500,"cytochrome P450, family 704, subfamily B, polypeptide 1",GM,GM,p450,0.67,524
+AT3G10570,"cytochrome P450, family 77, subfamily A, polypeptide 6",GM,GM,p450,0.666,513
+AT4G31910,HXXXD-type acyl-transferase family protein,GM,GM,none,0.684,458
+AT4G13930,serine hydroxymethyltransferase 4,GM,GM,none,0.657,471
+AT5G28020,cysteine synthase D2,GM,GM,none,0.68,323
+AT5G38970,brassinosteroid-6-oxidase 1,GM,GM,p450,0.681,465
+AT4G34250,3-ketoacyl-CoA synthase 16,GM,GM,none,0.677,493
+AT4G08870,Arginase/deacetylase superfamily protein,GM,GM,none,0.706,344
+AT5G14400,"cytochrome P450, family 724, subfamily A, polypeptide 1",GM,GM,p450,0.714,367
+AT2G34850,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.712,236
+AT5G23230,nicotinamidase 2,GM,GM,none,0.709,198
+AT4G00620,Amino acid dehydrogenase family protein,GM,GM,none,0.723,360
+AT3G29670,HXXXD-type acyl-transferase family protein,GM,GM,none,0.725,451
+AT2G37540,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.737,321
+AT3G46170,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.723,288
+AT2G38230,pyridoxine biosynthesis 1.1,GM,GM,none,0.717,309
+AT1G24470,beta-ketoacyl reductase 2,GM,GM,none,0.741,312
+AT2G43920,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.729,227
+AT4G13250,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.742,496
+AT3G55290,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.703,280
+AT5G19460,nudix hydrolase homolog 20,GM,GM,none,0.726,374
+AT4G37140,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.735,136
+AT2G28760,UDP-XYL synthase 6,GM,GM,none,0.763,343
+AT1G71160,3-ketoacyl-CoA synthase 7,GM,GM,none,0.748,460
+AT1G66120,AMP-dependent synthetase and ligase family protein,GM,GM,none,0.755,572
+AT4G16770,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,GM,none,0.776,325
+AT5G08670,ATP synthase alpha/beta family protein,GM,GM,none,0.721,556
+AT4G08900,arginase,GM,GM,none,0.759,342
+AT2G43940,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.728,226
+AT2G19590,ACC oxidase 1,GM,GM,none,0.776,310
+AT3G44310,nitrilase 1,GM,GM,none,0.734,346
+AT2G23600,acetone-cyanohydrin lyase,GM,GM,none,0.764,263
+AT2G23560,methyl esterase 7,GM,GM,none,0.777,260
+AT4G16690,methyl esterase 16,GM,GM,none,0.782,262
+AT4G29470,Phospholipase A2 family protein,GM,GM,none,0.779,191
+AT3G44300,nitrilase 2,GM,GM,none,0.738,339
+AT1G01280,"cytochrome P450, family 703, subfamily A, polypeptide 2",GM,GM,p450,0.788,510
+AT3G10560,Cytochrome P450 superfamily protein,GM,GM,p450,0.783,514
+AT2G23610,methyl esterase 3,GM,GM,none,0.783,263
+AT1G67110,"cytochrome P450, family 735, subfamily A, polypeptide 2",GM,GM,p450,0.792,512
+AT5G38450,"cytochrome P450, family 735, subfamily A, polypeptide 1",GM,GM,p450,0.79,518
+AT2G27690,"cytochrome P450, family 94, subfamily C, polypeptide 1",GM,GM,p450,0.797,495
+AT3G55310,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.773,279
+AT4G21534,Diacylglycerol kinase family protein,GM,GM,none,0.742,481
+AT5G04530,3-ketoacyl-CoA synthase 19,GM,GM,none,0.808,464
+AT4G37060,PATATIN-like protein 5,GM,GM,none,0.793,435
+AT5G53390,O-acyltransferase (WSD1-like) family protein,GM,GM,none,0.781,486
+AT1G05010,ethylene-forming enzyme,GM,GM,none,0.827,323
+AT4G15290,Cellulose synthase family protein,GM,GM,none,0.809,757
+AT4G21540,sphingosine kinase 1,GM,GM,none,0.763,485
+AT2G29350,senescence-associated gene 13,GM,GM,none,0.845,269
+AT1G48860,"RNA 3'-terminal phosphate cyclase/enolpyruvate transferase, alpha/beta",GM,GM,none,0.835,521
+AT2G38210,putative PDX1-like protein 4,GM,GM,none,0.821,79
+AT4G13890,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,GM,none,0.833,470
+AT2G23590,methyl esterase 8,GM,GM,none,0.832,272
+AT4G34510,3-ketoacyl-CoA synthase 17,GM,GM,none,0.84,487
+AT5G07010,sulfotransferase 2A,GM,GM,none,0.853,359
+AT5G08680,ATP synthase alpha/beta family protein,GM,GM,none,0.785,559
+AT5G08690,ATP synthase alpha/beta family protein,GM,GM,none,0.792,556
+AT2G23620,methyl esterase 1,GM,GM,none,0.868,263
+AT1G25220,anthranilate synthase beta subunit 1,GM,GM,none,0.854,289
+AT1G24793,UDP-3-O-acyl N-acetylglycosamine deacetylase family protein,GM,GM,none,0.815,326
+AT1G14250,GDA1/CD39 nucleoside phosphatase family protein,GM,GM,none,0.861,488
+AT4G37150,methyl esterase 9,GM,GM,none,0.87,256
+AT1G25210,UDP-3-O-acyl N-acetylglycosamine deacetylase family protein,GM,GM,none,0.863,371
+AT1G64950,"cytochrome P450, family 89, subfamily A, polypeptide 5",GM,GM,p450,0.867,510
+AT5G39050,HXXXD-type acyl-transferase family protein,GM,GM,none,0.899,469
+AT1G68280,Thioesterase superfamily protein,GM,GM,none,0.888,188
+AT5G05870,UDP-glucosyl transferase 76C1,GM,GM,none,0.884,464
+AT3G11340,UDP-Glycosyltransferase superfamily protein,GM,GM,none,0.915,447
+AT3G53160,UDP-glucosyl transferase 73C7,GM,GM,none,0.905,490
+AT5G04660,"cytochrome P450, family 77, subfamily A, polypeptide 4",GM,GM,p450,0.922,512
+AT5G05890,UDP-Glycosyltransferase superfamily protein,GM,GM,none,0.933,455
+AT5G05860,UDP-glucosyl transferase 76C2,GM,GM,none,0.941,450
+AT1G22400,UDP-Glycosyltransferase superfamily protein,GM,GM,none,0.948,489
+AT5G05880,UDP-Glycosyltransferase superfamily protein,GM,GM,none,0.963,451
+AT4G34880,Amidase family protein,GM,unknown,none,0.224,466
+AT5G28237,Pyridoxal-5'-phosphate-dependent enzyme family protein,GM,unknown,none,0.253,465
+AT1G44318,Aldolase superfamily protein,GM,unknown,none,0.275,406
+AT5G65690,phosphoenolpyruvate carboxykinase 2,GM,unknown,none,0.309,670
+AT4G29070,Phospholipase A2 family protein,GM,unknown,none,0.283,259
+AT3G43260,unknown,GM,unknown,none,0.317,269
+AT1G18300,nudix hydrolase homolog 4,GM,unknown,none,0.327,207
+AT1G14860,nudix hydrolase homolog 18,GM,unknown,none,0.334,176
+AT3G26820,Esterase/lipase/thioesterase family protein,GM,unknown,none,0.346,634
+AT4G35295,"homoserine kinase, putative / HSK, putative",GM,unknown,none,0.356,111
+AT4G27550,trehalose-6-phosphatase synthase S4,GM,unknown,none,0.342,795
+AT4G22110,GroES-like zinc-binding dehydrogenase family protein,GM,unknown,none,0.341,389
+AT1G12570,Glucose-methanol-choline (GMC) oxidoreductase family protein,GM,unknown,none,0.362,572
+AT4G29800,PATATIN-like protein 8,GM,unknown,none,0.375,526
+AT5G01260,Carbohydrate-binding-like fold,GM,unknown,none,0.365,385
+AT4G38310,Galactosyl transferase GMA12/MNN10 family protein,GM,unknown,none,0.399,120
+AT5G43590,Acyl transferase/acyl hydrolase/lysophospholipase superfamily protein,GM,unknown,none,0.374,401
+AT1G14185,Glucose-methanol-choline (GMC) oxidoreductase family protein,GM,unknown,none,0.415,503
+AT1G06250,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.404,423
+AT5G67430,Acyl-CoA N-acyltransferases (NAT) superfamily protein,GM,unknown,none,0.414,386
+AT3G62040,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,GM,unknown,none,0.415,249
+AT1G33320,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,unknown,none,0.424,412
+AT1G52680,late embryogenesis abundant protein-related / LEA protein-related,GM,unknown,none,0.431,114
+AT3G15870,Fatty acid desaturase family protein,GM,unknown,none,0.426,361
+AT5G51950,Glucose-methanol-choline (GMC) oxidoreductase family protein,GM,unknown,none,0.46,586
+AT1G17300,unknown,GM,unknown,none,0.464,116
+AT1G72110,O-acyltransferase (WSD1-like) family protein,GM,unknown,none,0.461,479
+AT5G51420,long-chain-alcohol O-fatty-acyltransferase family protein / wax synthase family protein,GM,unknown,none,0.473,435
+AT5G34780,Thiamin diphosphate-binding fold (THDP-binding) superfamily protein,GM,unknown,none,0.461,365
+AT5G04610,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,unknown,none,0.468,434
+AT4G24340,Phosphorylase superfamily protein,GM,unknown,none,0.478,338
+AT1G62610,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.504,282
+AT1G66550,WRKY DNA-binding protein 67,GM,unknown,none,0.497,254
+AT4G22980,unknown,GM,unknown,none,0.526,559
+AT5G18600,Thioredoxin superfamily protein,GM,unknown,none,0.552,102
+AT3G03370,unknown,GM,unknown,none,0.544,244
+AT4G29640,Cytidine/deoxycytidylate deaminase family protein,GM,unknown,none,0.543,346
+AT1G14240,GDA1/CD39 nucleoside phosphatase family protein,GM,unknown,none,0.553,483
+AT3G48790,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,unknown,none,0.536,350
+AT1G60450,galactinol synthase 7,GM,unknown,none,0.535,332
+AT5G18870,Inosine-uridine preferring nucleoside hydrolase family protein,GM,unknown,none,0.548,258
+AT5G58784,Undecaprenyl pyrophosphate synthetase family protein,GM,unknown,none,0.56,302
+AT1G17000,trehalose-phosphatase/synthase 3,GM,unknown,none,0.57,783
+AT5G22420,fatty acid reductase 7,GM,unknown,none,0.576,409
+AT3G23530,Cyclopropane-fatty-acyl-phospholipid synthase,GM,unknown,none,0.58,867
+AT1G63380,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.582,282
+AT2G04440,MutT/nudix family protein,GM,unknown,none,0.581,215
+AT4G23590,Tyrosine transaminase family protein,GM,unknown,none,0.59,424
+AT1G16980,trehalose-phosphatase/synthase 2,GM,unknown,none,0.593,821
+AT5G02540,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.61,331
+AT2G28080,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.612,482
+AT4G16745,Exostosin family protein,GM,unknown,none,0.617,589
+AT4G20460,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.628,411
+AT2G46480,galacturonosyltransferase 2,GM,unknown,none,0.61,528
+AT4G29600,Cytidine/deoxycytidylate deaminase family protein,GM,unknown,none,0.616,307
+AT5G08250,Cytochrome P450 superfamily protein,GM,unknown,p450,0.639,488
+AT3G14780,unknown,GM,unknown,none,0.646,347
+AT4G29620,Cytidine/deoxycytidylate deaminase family protein,GM,unknown,none,0.622,337
+AT4G29580,Cytidine/deoxycytidylate deaminase family protein,GM,unknown,none,0.626,445
+AT1G32180,cellulose synthase-like D6,GM,unknown,none,0.637,979
+AT4G29630,Cytidine/deoxycytidylate deaminase family protein,GM,unknown,none,0.648,223
+AT3G50210,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.635,332
+AT4G29650,Cytidine/deoxycytidylate deaminase family protein,GM,unknown,none,0.639,251
+AT5G39080,HXXXD-type acyl-transferase family protein,GM,unknown,none,0.645,463
+AT1G03390,HXXXD-type acyl-transferase family protein,GM,unknown,none,0.652,461
+AT5G58782,Undecaprenyl pyrophosphate synthetase family protein,GM,unknown,none,0.645,289
+AT1G06830,Glutaredoxin family protein,GM,unknown,none,0.657,99
+AT2G12280,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,unknown,none,0.653,90
+AT1G78270,UDP-glucosyl transferase 85A4,GM,unknown,none,0.664,489
+AT4G39480,"cytochrome P450, family 96, subfamily A, polypeptide 9",GM,unknown,p450,0.658,516
+AT3G23470,Cyclopropane-fatty-acyl-phospholipid synthase,GM,unknown,none,0.658,461
+AT1G35190,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.684,329
+AT1G64590,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.686,334
+AT4G29570,Cytidine/deoxycytidylate deaminase family protein,GM,unknown,none,0.687,293
+AT1G69240,methyl esterase 15,GM,unknown,none,0.694,444
+AT3G52160,3-ketoacyl-CoA synthase 15,GM,unknown,none,0.687,451
+AT1G27620,HXXXD-type acyl-transferase family protein,GM,unknown,none,0.685,442
+AT2G32540,cellulose synthase-like B4,GM,unknown,none,0.678,755
+AT2G25540,cellulose synthase 10,GM,unknown,none,0.689,1065
+AT2G16520,unknown,GM,unknown,none,0.692,99
+AT5G11610,Exostosin family protein,GM,unknown,none,0.705,546
+AT5G25820,Exostosin family protein,GM,unknown,none,0.693,654
+AT1G25460,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.699,320
+AT5G01320,Thiamine pyrophosphate dependent pyruvate decarboxylase family protein,GM,unknown,none,0.692,603
+AT5G44480,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.712,436
+AT5G52320,"cytochrome P450, family 96, subfamily A, polypeptide 4",GM,unknown,p450,0.707,502
+AT1G06120,Fatty acid desaturase family protein,GM,unknown,none,0.723,299
+AT1G14230,GDA1/CD39 nucleoside phosphatase family protein,GM,unknown,none,0.722,503
+AT2G28755,UDP-D-glucuronate carboxy-lyase-related,GM,unknown,none,0.725,56
+AT1G65340,"cytochrome P450, family 96, subfamily A, polypeptide 3",GM,unknown,p450,0.732,503
+AT5G18890,Inosine-uridine preferring nucleoside hydrolase family protein,GM,unknown,none,0.707,550
+AT1G06360,Fatty acid desaturase family protein,GM,unknown,none,0.703,299
+AT1G06350,Fatty acid desaturase family protein,GM,unknown,none,0.712,300
+AT5G49070,3-ketoacyl-CoA synthase 21,GM,unknown,none,0.734,464
+AT4G23990,cellulose synthase like G3,GM,unknown,none,0.731,751
+AT3G26125,"cytochrome P450, family 86, subfamily C, polypeptide 2",GM,unknown,p450,0.716,541
+AT1G47620,"cytochrome P450, family 96, subfamily A, polypeptide 8",GM,unknown,p450,0.75,520
+AT1G34500,MBOAT (membrane bound O-acyl transferase) family protein,GM,unknown,none,0.72,341
+AT5G41130,Esterase/lipase/thioesterase family protein,GM,unknown,none,0.741,711
+AT5G02900,"cytochrome P450, family 96, subfamily A, polypeptide 13",GM,unknown,p450,0.747,480
+AT2G12200,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,unknown,none,0.722,63
+AT3G15830,phosphatidic acid phosphatase-related / PAP2-related,GM,unknown,none,0.721,296
+AT2G21910,"cytochrome P450, family 96, subfamily A, polypeptide 5",GM,unknown,p450,0.744,510
+AT2G30680,unknown,GM,unknown,none,0.757,274
+AT2G32620,cellulose synthase-like B,GM,unknown,none,0.76,757
+AT5G51900,Cytochrome P450 family protein,GM,unknown,p450,0.758,242
+AT4G24010,cellulose synthase like G1,GM,unknown,none,0.755,760
+AT2G32610,cellulose synthase-like B1,GM,unknown,none,0.746,757
+AT2G17845,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.766,312
+AT3G49630,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.768,332
+AT4G32170,"cytochrome P450, family 96, subfamily A, polypeptide 2",GM,unknown,p450,0.771,506
+AT4G23420,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.745,333
+AT5G07000,sulfotransferase 2B,GM,unknown,none,0.794,347
+AT4G39500,"cytochrome P450, family 96, subfamily A, polypeptide 11",GM,unknown,p450,0.794,469
+AT3G23510,Cyclopropane-fatty-acyl-phospholipid synthase,GM,unknown,none,0.78,867
+AT5G41120,Esterase/lipase/thioesterase family protein,GM,unknown,none,0.78,684
+AT4G24000,cellulose synthase like G2,GM,unknown,none,0.806,722
+AT2G23180,"cytochrome P450, family 96, subfamily A, polypeptide 1",GM,unknown,p450,0.797,516
+AT1G24540,"cytochrome P450, family 86, subfamily C, polypeptide 1",GM,unknown,p450,0.803,522
+AT4G15320,cellulose synthase-like B6,GM,unknown,none,0.806,828
+AT3G03470,"cytochrome P450, family 87, subfamily A, polypeptide 9",GM,unknown,p450,0.814,511
+AT2G12190,Cytochrome P450 superfamily protein,GM,unknown,p450,0.835,512
+AT2G32530,cellulose synthase-like B3,GM,unknown,none,0.811,755
+AT2G37820,Cysteine/Histidine-rich C1 domain family protein,GM,unknown,none,0.818,290
+AT5G52400,"cytochrome P450, family 715, subfamily A, polypeptide 1",GM,unknown,p450,0.84,519
+AT4G39510,"cytochrome P450, family 96, subfamily A, polypeptide 12",GM,unknown,p450,0.847,508
+AT5G19470,nudix hydrolase homolog 24,GM,unknown,none,0.779,365
+AT3G21080,ABC transporter-related,GM,unknown,none,0.833,255
+AT5G01330,pyruvate decarboxylase-3,GM,unknown,none,0.822,592
+AT3G22250,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.853,461
+AT3G49620,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.851,357
+AT3G46490,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.852,330
+AT1G77330,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.848,307
+AT1G64940,"cytochrome P450, family 87, subfamily A, polypeptide 6",GM,unknown,p450,0.859,511
+AT4G00600,Amino acid dehydrogenase family protein,GM,unknown,none,0.861,310
+AT1G34520,MBOAT (membrane bound O-acyl transferase) family protein,GM,unknown,none,0.853,336
+AT1G25054,UDP-3-O-acyl N-acetylglycosamine deacetylase family protein,GM,unknown,none,0.815,369
+AT1G22340,UDP-glucosyl transferase 85A7,GM,unknown,none,0.882,487
+AT3G55700,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.873,460
+AT1G06090,Fatty acid desaturase family protein,GM,unknown,none,0.866,299
+AT1G34490,MBOAT (membrane bound O-acyl transferase) family protein,GM,unknown,none,0.866,337
+AT5G39090,HXXXD-type acyl-transferase family protein,GM,unknown,none,0.875,448
+AT1G13140,"cytochrome P450, family 86, subfamily C, polypeptide 3",GM,unknown,p450,0.875,534
+AT1G74110,"cytochrome P450, family 78, subfamily A, polypeptide 10",GM,unknown,p450,0.885,537
+AT1G13150,"cytochrome P450, family 86, subfamily C, polypeptide 4",GM,unknown,p450,0.883,529
+AT1G64930,"cytochrome P450, family 87, subfamily A, polypeptide 7",GM,unknown,p450,0.892,511
+AT5G61320,"cytochrome P450, family 89, subfamily A, polypeptide 3",GM,unknown,p450,0.882,497
+AT4G16765,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.882,247
+AT3G55710,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.884,464
+AT1G22370,UDP-glucosyl transferase 85A5,GM,unknown,none,0.904,479
+AT2G36970,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.902,490
+AT3G52970,"cytochrome P450, family 76, subfamily G, polypeptide 1",GM,unknown,none,0.901,530
+AT5G04630,"cytochrome P450, family 77, subfamily A, polypeptide 9",GM,unknown,p450,0.922,509
+AT1G22380,UDP-glucosyl transferase 85A3,GM,unknown,none,0.927,488
+AT1G64900,"cytochrome P450, family 89, subfamily A, polypeptide 2",GM,unknown,p450,0.935,506
+AT1G22360,UDP-glucosyl transferase 85A2,GM,unknown,none,0.945,481
+AT5G05900,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.959,450
+AT1G43620,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.204,615
+AT4G08170,"Inositol 1,3,4-trisphosphate 5/6-kinase family protein",SM,SM,none,0.147,353
+AT3G01310,Phosphoglycerate mutase-like family protein,SM,SM,none,0.151,1056
+AT5G58730,pfkB-like carbohydrate kinase family protein,SM,SM,none,0.173,353
+AT2G43980,"inositol 1,3,4-trisphosphate 5/6-kinase 4",SM,SM,none,0.211,488
+AT5G42810,inositol-pentakisphosphate 2-kinase 1,SM,SM,none,0.223,451
+AT3G48000,aldehyde dehydrogenase 2B4,SM,SM,none,0.238,538
+AT2G26310,Chalcone-flavanone isomerase family protein,SM,SM,none,0.274,398
+AT1G72640,NAD(P)-binding Rossmann-fold superfamily protein,SM,SM,none,0.286,312
+AT2G37790,NAD(P)-linked oxidoreductase superfamily protein,SM,SM,none,0.326,314
+AT5G07830,glucuronidase 2,SM,SM,none,0.352,543
+AT4G39230,NmrA-like negative transcriptional regulator family protein,SM,SM,none,0.392,308
+AT5G66220,Chalcone-flavanone isomerase family protein,SM,SM,none,0.44,174
+AT3G61220,NAD(P)-binding Rossmann-fold superfamily protein,SM,SM,none,0.485,303
+AT4G13660,pinoresinol reductase 2,SM,SM,none,0.5,317
+AT2G37770,NAD(P)-linked oxidoreductase superfamily protein,SM,SM,none,0.55,315
+AT3G24503,aldehyde dehydrogenase 2C4,SM,SM,none,0.589,501
+AT1G44170,aldehyde dehydrogenase 3H1,SM,SM,none,0.762,484
+AT3G50790,esterase/lipase/thioesterase family protein,SM,unknown,none,0.104,408
+AT5G48020,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.112,355
+AT3G32030,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.166,604
+AT5G49950,alpha/beta-Hydrolases superfamily protein,SM,unknown,none,0.21,537
+AT5G16410,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.263,480
+AT4G23340,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.311,324
+AT4G29250,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.365,460
+AT5G02890,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.372,353
+AT4G28420,Tyrosine transaminase family protein,SM,unknown,none,0.474,449
+AT5G66230,Chalcone-flavanone isomerase family protein,SM,unknown,none,0.516,329
+AT4G30550,Class I glutamine amidotransferase-like superfamily protein,SM,unknown,none,0.541,249
+AT5G07800,Flavin-binding monooxygenase family protein,SM,unknown,none,0.634,460
+AT4G14940,amine oxidase 1,SM,SM,none,0.331,650
+AT4G36250,aldehyde dehydrogenase 3F1,SM,SM,none,0.365,484
+AT5G13930,Chalcone and stilbene synthase family protein,SM,SM,none,0.399,395
+AT2G19070,spermidine hydroxycinnamoyl transferase,SM,SM,none,0.414,451
+AT4G16330,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.437,364
+AT1G75280,NmrA-like negative transcriptional regulator family protein,SM,SM,none,0.439,310
+AT5G05270,Chalcone-flavanone isomerase family protein,SM,SM,none,0.458,209
+AT1G54100,aldehyde dehydrogenase 7B4,SM,SM,none,0.481,508
+AT4G36470,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,SM,SM,none,0.496,371
+AT2G24190,NAD(P)-binding Rossmann-fold superfamily protein,SM,SM,none,0.552,301
+AT3G55120,Chalcone-flavanone isomerase family protein,SM,SM,none,0.549,246
+AT3G16520,UDP-glucosyl transferase 88A1,SM,SM,none,0.573,462
+AT1G78955,camelliol C synthase 1,SM,SM,none,0.576,769
+AT4G03070,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.591,322
+AT3G60290,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.587,357
+AT4G30530,Class I glutamine amidotransferase-like superfamily protein,SM,SM,none,0.611,250
+AT3G62750,beta glucosidase 8,SM,SM,none,0.619,497
+AT5G25980,glucoside glucohydrolase 2,SM,SM,none,0.632,547
+AT1G16400,"cytochrome P450, family 79, subfamily F, polypeptide 2",SM,SM,p450,0.651,537
+AT3G45070,P-loop containing nucleoside triphosphate hydrolases superfamily protein,SM,SM,none,0.65,323
+AT1G61720,NAD(P)-binding Rossmann-fold superfamily protein,SM,SM,none,0.662,340
+AT4G34240,aldehyde dehydrogenase 3I1,SM,SM,none,0.69,550
+AT1G07240,UDP-glucosyl transferase 71C5,SM,SM,none,0.71,480
+AT1G61820,beta glucosidase 46,SM,SM,none,0.704,516
+AT1G54870,NAD(P)-binding Rossmann-fold superfamily protein,SM,SM,none,0.713,335
+AT3G29590,HXXXD-type acyl-transferase family protein,SM,SM,none,0.724,449
+AT4G15393,"cytochrome P450, family 702, subfamily A, polypeptide 5",SM,SM,none,0.676,467
+AT4G34135,UDP-glucosyltransferase 73B2,SM,SM,none,0.704,483
+AT2G29730,UDP-glucosyl transferase 71D1,SM,SM,none,0.71,467
+AT5G42800,dihydroflavonol 4-reductase,SM,SM,none,0.731,382
+AT3G30290,"cytochrome P450, family 702, subfamily A, polypeptide 8",SM,SM,p450,0.735,408
+AT1G65880,benzoyloxyglucosinolate 1,SM,SM,none,0.762,580
+AT3G12900,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.784,357
+AT5G07480,KAR-UP oxidoreductase 1,SM,SM,none,0.775,340
+AT1G74100,sulfotransferase 16,SM,SM,none,0.791,338
+AT1G12140,flavin-monooxygenase glucosinolate S-oxygenase 5,SM,SM,none,0.788,459
+AT5G07990,Cytochrome P450 superfamily protein,SM,SM,p450,0.801,513
+AT1G61810,beta-glucosidase 45,SM,SM,none,0.805,543
+AT5G10600,"cytochrome P450, family 81, subfamily K, polypeptide 2",SM,SM,p450,0.792,516
+AT1G62560,flavin-monooxygenase glucosinolate S-oxygenase 3,SM,SM,none,0.816,462
+AT1G74090,desulfo-glucosinolate sulfotransferase 18,SM,SM,none,0.811,350
+AT4G22880,leucoanthocyanidin dioxygenase,SM,SM,none,0.797,356
+AT1G18590,sulfotransferase 17,SM,SM,none,0.819,346
+AT4G33110,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,SM,SM,none,0.812,355
+AT5G26000,thioglucoside glucohydrolase 1,SM,SM,none,0.807,541
+AT5G10610,"cytochrome P450, family 81, subfamily K, polypeptide 1",SM,SM,p450,0.809,500
+AT2G25450,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.831,359
+AT4G10500,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.831,349
+AT3G51240,flavanone 3-hydroxylase,SM,SM,none,0.843,358
+AT5G05600,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.837,371
+AT5G04380,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,SM,SM,none,0.846,385
+AT4G33120,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,SM,SM,none,0.832,355
+AT3G61880,cytochrome p450 78a9,SM,SM,none,0.863,555
+AT2G44800,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.842,357
+AT2G46660,"cytochrome P450, family 78, subfamily A, polypeptide 6",SM,SM,p450,0.848,530
+AT1G74550,"cytochrome P450, family 98, subfamily A, polypeptide 9",SM,SM,p450,0.869,487
+AT5G04370,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,SM,SM,none,0.874,415
+AT4G37430,"cytochrome P450, family 91, subfamily A, polypeptide 2",SM,SM,p450,0.861,500
+AT4G34131,UDP-glucosyl transferase 73B3,SM,SM,none,0.875,481
+AT5G54010,UDP-Glycosyltransferase superfamily protein,SM,SM,none,0.862,453
+AT1G62570,flavin-monooxygenase glucosinolate S-oxygenase 4,SM,SM,none,0.876,461
+AT1G21130,O-methyltransferase family protein,SM,SM,methyltransf_2,0.868,373
+AT1G62540,flavin-monooxygenase glucosinolate S-oxygenase 2,SM,SM,none,0.887,457
+AT5G05260,cytochrome p450 79a2,SM,SM,p450,0.88,523
+AT1G21120,O-methyltransferase family protein,SM,SM,methyltransf_2,0.88,373
+AT5G59580,UDP-glucosyl transferase 76E1,SM,SM,none,0.871,453
+AT1G01420,UDP-glucosyl transferase 72B3,SM,SM,none,0.883,481
+AT4G37400,"cytochrome P450, family 81, subfamily F, polypeptide 3",SM,SM,p450,0.886,501
+AT1G66270,Glycosyl hydrolase superfamily protein,SM,SM,none,0.88,524
+AT5G49690,UDP-Glycosyltransferase superfamily protein,SM,SM,none,0.884,460
+AT5G66690,UDP-Glycosyltransferase superfamily protein,SM,SM,none,0.89,481
+AT1G21100,O-methyltransferase family protein,SM,SM,methyltransf_2,0.896,373
+AT5G57220,"cytochrome P450, family 81, subfamily F, polypeptide 2",SM,SM,p450,0.902,491
+AT3G46670,UDP-glucosyl transferase 76E11,SM,SM,none,0.898,451
+AT5G63600,flavonol synthase 5,SM,SM,none,0.898,326
+AT1G07250,UDP-glucosyl transferase 71C4,SM,SM,none,0.908,479
+AT3G53280,cytochrome p450 71b5,SM,SM,p450,0.903,498
+AT1G01390,UDP-Glycosyltransferase superfamily protein,SM,SM,none,0.902,480
+AT1G12200,Flavin-binding monooxygenase family protein,SM,SM,none,0.898,465
+AT2G26480,UDP-glucosyl transferase 76D1,SM,SM,none,0.904,452
+AT3G13610,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.907,361
+AT1G66280,Glycosyl hydrolase superfamily protein,SM,SM,none,0.894,524
+AT4G03050,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.915,361
+AT1G24100,UDP-glucosyl transferase 74B1,SM,SM,none,0.914,460
+AT1G50520,"cytochrome P450, family 705, subfamily A, polypeptide 27",SM,SM,p450,0.909,533
+AT5G63590,flavonol synthase 3,SM,SM,none,0.919,308
+AT5G08640,flavonol synthase 1,SM,SM,none,0.91,336
+AT1G07260,UDP-glucosyl transferase 71C3,SM,SM,none,0.921,476
+AT4G15280,UDP-glucosyl transferase 71B5,SM,SM,none,0.922,478
+AT2G29750,UDP-glucosyl transferase 71C1,SM,SM,none,0.912,481
+AT4G10490,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,SM,none,0.922,348
+AT3G46650,UDP-Glycosyltransferase superfamily protein,SM,SM,none,0.923,435
+AT3G28740,Cytochrome P450 superfamily protein,SM,SM,p450,0.929,509
+AT3G53300,"cytochrome P450, family 71, subfamily B, polypeptide 31",SM,SM,p450,0.928,498
+AT5G59590,UDP-glucosyl transferase 76E2,SM,SM,none,0.936,449
+AT5G26310,UDP-Glycosyltransferase superfamily protein,SM,SM,none,0.935,481
+AT3G20140,"cytochrome P450, family 705, subfamily A, polypeptide 23",SM,SM,p450,0.935,510
+AT2G24180,cytochrome p450 71b6,SM,SM,p450,0.94,503
+AT4G14090,UDP-Glycosyltransferase superfamily protein,SM,SM,none,0.944,456
+AT1G30530,UDP-glucosyl transferase 78D1,SM,SM,none,0.942,453
+AT5G17050,UDP-glucosyl transferase 78D2,SM,SM,none,0.937,460
+AT5G17030,UDP-glucosyl transferase 78D3,SM,SM,none,0.941,459
+AT1G13080,"cytochrome P450, family 71, subfamily B, polypeptide 2",SM,SM,p450,0.949,502
+AT1G74540,"cytochrome P450, family 98, subfamily A, polypeptide 8",SM,SM,p450,0.945,497
+AT5G42580,"cytochrome P450, family 705, subfamily A, polypeptide 12",SM,SM,p450,0.945,499
+AT4G37410,"cytochrome P450, family 81, subfamily F, polypeptide 4",SM,SM,p450,0.948,501
+AT2G15480,UDP-glucosyl transferase 73B5,SM,SM,none,0.954,484
+AT1G13100,"cytochrome P450, family 71, subfamily B, polypeptide 29",SM,SM,p450,0.952,490
+AT3G21800,UDP-glucosyl transferase 71B8,SM,SM,none,0.963,480
+AT2G29740,UDP-glucosyl transferase 71C2,SM,SM,none,0.97,474
+AT2G15490,UDP-glycosyltransferase 73B4,SM,SM,none,0.966,484
+AT3G53305,"cytochrome P450, family 71, subfamily B, polypeptide 32",SM,unknown,p450,0.281,338
+AT1G58260,cytochrome p450 79c2,SM,unknown,p450,0.352,530
+AT5G43935,flavonol synthase 6,SM,unknown,none,0.364,293
+AT1G77530,O-methyltransferase family protein,SM,unknown,methyltransf_2,0.404,381
+AT4G35150,O-methyltransferase family protein,SM,unknown,methyltransf_2,0.411,325
+AT3G32047,Cytochrome P450 superfamily protein,SM,unknown,p450,0.41,502
+AT4G12334,Cytochrome P450 superfamily protein,SM,unknown,none,0.45,113
+AT5G48175,unknown,SM,unknown,none,0.449,115
+AT1G02590,"Aldehyde oxidase/xanthine dehydrogenase, molybdopterin binding protein",SM,unknown,none,0.477,89
+AT5G35715,"cytochrome P450, family 71, subfamily B, polypeptide 8",SM,unknown,p450,0.467,442
+AT1G79760,downstream target of AGL15-4,SM,unknown,none,0.468,299
+AT1G32910,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.544,464
+AT4G21760,beta-glucosidase 47,SM,unknown,none,0.537,535
+AT2G23960,Class I glutamine amidotransferase-like superfamily protein,SM,unknown,none,0.56,251
+AT5G67310,"cytochrome P450, family 81, subfamily G, polypeptide 1",SM,unknown,p450,0.56,507
+AT2G23970,Class I glutamine amidotransferase-like superfamily protein,SM,unknown,none,0.559,251
+AT4G30540,Class I glutamine amidotransferase-like superfamily protein,SM,unknown,none,0.599,248
+AT1G03495,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.601,465
+AT1G31490,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.624,444
+AT1G70080,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.634,611
+AT1G55940,"cytochrome P450, family 708, subfamily A, polypeptide 1",SM,unknown,p450,0.639,655
+AT1G33750,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.638,603
+AT3G29110,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.656,569
+AT4G26280,P-loop containing nucleoside triphosphate hydrolases superfamily protein,SM,unknown,none,0.665,314
+AT2G23190,"cytochrome P450, family 81, subfamily D, polypeptide 7",SM,unknown,p450,0.655,543
+AT1G03940,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.655,469
+AT5G43690,P-loop containing nucleoside triphosphate hydrolases superfamily protein,SM,unknown,none,0.671,331
+AT1G78990,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.687,455
+AT1G12740,"cytochrome P450, family 87, subfamily A, polypeptide 2",SM,unknown,none,0.691,478
+AT3G20940,"cytochrome P450, family 705, subfamily A, polypeptide 30",SM,unknown,p450,0.684,523
+AT3G29410,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.695,603
+AT3G20935,"cytochrome P450, family 705, subfamily A, polypeptide 28",SM,unknown,p450,0.688,348
+AT5G63595,flavonol synthase 4,SM,unknown,none,0.697,279
+AT1G75290,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.709,318
+AT2G27570,P-loop containing nucleoside triphosphate hydrolases superfamily protein,SM,unknown,none,0.711,273
+AT4G09500,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.707,442
+AT1G31950,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.704,606
+AT3G44970,Cytochrome P450 superfamily protein,SM,unknown,p450,0.728,479
+AT1G06650,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.729,369
+AT3G14540,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.719,602
+AT3G26180,"cytochrome P450, family 71, subfamily B, polypeptide 20",SM,unknown,p450,0.706,502
+AT1G28170,sulphotransferase 7,SM,unknown,none,0.73,326
+AT1G75300,NmrA-like negative transcriptional regulator family protein,SM,unknown,none,0.745,322
+AT5G37170,O-methyltransferase family protein,SM,unknown,methyltransf_2,0.736,334
+AT3G14490,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.746,601
+AT3G20120,"cytochrome P450, family 705, subfamily A, polypeptide 21",SM,unknown,p450,0.752,378
+AT2G37140,Terpenoid synthases superfamily protein,SM,unknown,Terpene_synth_C,0.749,107
+AT3G05260,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.751,289
+AT1G66020,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.761,598
+AT5G47980,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.766,443
+AT1G04350,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.769,360
+AT5G53810,O-methyltransferase family protein,SM,unknown,methyltransf_2,0.774,378
+AT1G65670,"cytochrome P450, family 702, subfamily A, polypeptide 1",SM,unknown,p450,0.764,482
+AT5G36110,"cytochrome P450, family 716, subfamily A, polypeptide 1",SM,unknown,p450,0.75,477
+AT2G18570,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.761,470
+AT1G78490,"cytochrome P450, family 708, subfamily A, polypeptide 3",SM,unknown,p450,0.788,479
+AT1G13090,"cytochrome P450, family 71, subfamily B, polypeptide 28",SM,unknown,p450,0.798,490
+AT4G20230,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.796,609
+AT1G63340,Flavin-containing monooxygenase family protein,SM,unknown,none,0.785,424
+AT3G26170,"cytochrome P450, family 71, subfamily B, polypeptide 19",SM,unknown,p450,0.774,502
+AT1G48800,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.804,603
+AT1G48820,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.812,561
+AT3G26290,"cytochrome P450, family 71, subfamily B, polypeptide 26",SM,unknown,p450,0.809,500
+AT3G45080,P-loop containing nucleoside triphosphate hydrolases superfamily protein,SM,unknown,none,0.791,329
+AT3G20100,"cytochrome P450, family 705, subfamily A, polypeptide 19",SM,unknown,p450,0.806,513
+AT1G62580,Flavin-binding monooxygenase family protein,SM,unknown,none,0.782,497
+AT2G30830,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.815,358
+AT5G12270,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.814,360
+AT1G76790,O-methyltransferase family protein,SM,unknown,methyltransf_2,0.82,367
+AT3G14520,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.825,605
+AT4G36770,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.823,457
+AT4G15270,glucosyltransferase-related,SM,unknown,none,0.836,311
+AT5G35917,"cytochrome P450, family 79, subfamily A, polypeptide 3 pseudogene",SM,unknown,p450,0.802,490
+AT2G25160,"cytochrome P450, family 82, subfamily F, polypeptide 1",SM,unknown,p450,0.827,527
+AT3G61400,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.825,370
+AT1G01190,"cytochrome P450, family 78, subfamily A, polypeptide 8",SM,unknown,p450,0.826,535
+AT4G20210,Terpenoid cyclases/Protein prenyltransferases superfamily protein,SM,unknown,Terpene_synth,0.83,600
+AT5G36130,Cytochrome P450 superfamily protein,SM,unknown,p450,0.801,140
+AT1G62600,Flavin-binding monooxygenase family protein,SM,unknown,none,0.84,452
+AT1G28660,GDSL-like Lipase/Acylhydrolase superfamily protein,SM,unknown,none,0.837,383
+AT4G15300,"cytochrome P450, family 702, subfamily A, polypeptide 2",SM,unknown,p450,0.846,487
+AT1G79370,"cytochrome P450, family 79, subfamily C, polypeptide 1",SM,unknown,p450,0.848,546
+AT1G12160,Flavin-binding monooxygenase family protein,SM,unknown,none,0.851,468
+AT1G28670,GDSL-like Lipase/Acylhydrolase superfamily protein,SM,unknown,none,0.84,384
+AT3G20080,"cytochrome P450, family 705, subfamily A, polypeptide 15",SM,unknown,p450,0.857,523
+AT5G38040,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.866,449
+AT2G36690,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.861,366
+AT2G06960,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.868,148
+AT2G18560,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.856,380
+AT2G23220,"cytochrome P450, family 81, subfamily D, polypeptide 6",SM,unknown,p450,0.853,515
+AT4G27560,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.851,455
+AT1G63370,Flavin-binding monooxygenase family protein,SM,unknown,none,0.844,450
+AT4G15310,"cytochrome P450, family 702, subfamily A, polypeptide 3",SM,unknown,p450,0.873,475
+AT2G38240,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.872,353
+AT5G38010,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.864,453
+AT3G55970,jasmonate-regulated gene 21,SM,unknown,none,0.872,363
+AT2G22930,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.879,442
+AT5G63580,flavonol synthase 2,SM,unknown,none,0.879,250
+AT4G15396,"cytochrome P450, family 702, subfamily A, polypeptide 6",SM,unknown,p450,0.877,475
+AT1G63390,FAD/NAD(P)-binding oxidoreductase family protein,SM,unknown,none,0.878,125
+AT1G50560,"cytochrome P450, family 705, subfamily A, polypeptide 25",SM,unknown,p450,0.891,519
+AT2G05180,"cytochrome P450, family 705, subfamily A, polypeptide 6",SM,unknown,p450,0.893,442
+AT1G62620,Flavin-binding monooxygenase family protein,SM,unknown,none,0.862,450
+AT4G27570,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.877,453
+AT2G29710,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.88,467
+AT1G21110,O-methyltransferase family protein,SM,unknown,methyltransf_2,0.88,373
+AT3G20090,"cytochrome P450, family 705, subfamily A, polypeptide 18",SM,unknown,p450,0.9,386
+AT3G26200,"cytochrome P450, family 71, subfamily B, polypeptide 22",SM,unknown,p450,0.883,500
+AT3G26190,"cytochrome P450, family 71, subfamily B, polypeptide 21",SM,unknown,p450,0.906,499
+AT5G65550,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.9,466
+AT5G25140,"cytochrome P450, family 71, subfamily B, polypeptide 13",SM,unknown,p450,0.901,496
+AT2G27010,"cytochrome P450, family 705, subfamily A, polypeptide 9",SM,unknown,p450,0.911,498
+AT1G28430,"cytochrome P450, family 705, subfamily A, polypeptide 24",SM,unknown,p450,0.901,521
+AT1G03400,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.905,351
+AT2G30840,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.912,362
+AT3G26310,"cytochrome P450, family 71, subfamily B, polypeptide 35",SM,unknown,p450,0.887,500
+AT5G36140,"cytochrome P450, family 716, subfamily A, polypeptide 2",SM,unknown,p450,0.905,318
+AT2G02580,"cytochrome P450, family 71, subfamily B, polypeptide 9",SM,unknown,p450,0.912,500
+AT5G14860,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.912,492
+AT4G15350,"cytochrome P450, family 705, subfamily A, polypeptide 2",SM,unknown,p450,0.913,509
+AT1G55290,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.893,361
+AT1G50580,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.908,448
+AT3G44250,"cytochrome P450, family 71, subfamily B, polypeptide 38",SM,unknown,p450,0.91,499
+AT1G28640,GDSL-like Lipase/Acylhydrolase superfamily protein,SM,unknown,none,0.914,389
+AT1G04380,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.918,345
+AT3G26320,"cytochrome P450, family 71, subfamily B, polypeptide 36",SM,unknown,p450,0.918,500
+AT5G43440,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.92,365
+AT5G17040,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.921,442
+AT2G30150,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.914,440
+AT2G16890,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.916,478
+AT5G35920,"cytochrome P450, family 79, subfamily A, polypeptide 4 pseudogene",SM,unknown,p450,0.924,155
+AT3G26330,"cytochrome P450, family 71, subfamily B, polypeptide 37",SM,unknown,p450,0.92,500
+AT3G26160,"cytochrome P450, family 71, subfamily B, polypeptide 17",SM,unknown,p450,0.926,502
+AT3G29630,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.928,448
+AT4G37320,"cytochrome P450, family 81, subfamily D, polypeptide 5",SM,unknown,p450,0.934,495
+AT3G26300,"cytochrome P450, family 71, subfamily B, polypeptide 34",SM,unknown,p450,0.93,500
+AT4G15360,"cytochrome P450, family 705, subfamily A, polypeptide 3",SM,unknown,p450,0.922,527
+AT1G66540,Cytochrome P450 superfamily protein,SM,unknown,p450,0.926,386
+AT3G20110,"cytochrome P450, family 705, subfamily A, polypeptide 20",SM,unknown,p450,0.929,510
+AT1G64910,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.933,447
+AT4G15380,"cytochrome P450, family 705, subfamily A, polypeptide 4",SM,unknown,p450,0.934,517
+AT3G26270,"cytochrome P450, family 71, subfamily B, polypeptide 25",SM,unknown,p450,0.933,501
+AT5G36220,cytochrome p450 81d1,SM,unknown,p450,0.935,502
+AT1G06620,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.938,365
+AT2G22590,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.934,470
+AT3G46700,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.941,447
+AT3G20960,"cytochrome P450, family 705, subfamily A, polypeptide 33",SM,unknown,p450,0.937,418
+AT3G46720,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.937,447
+AT3G46680,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.939,449
+AT5G59530,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.949,364
+AT5G59540,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.951,366
+AT3G53290,"cytochrome P450, family 71, subfamily B, polypeptide 30 pseudogene",SM,unknown,p450,0.935,407
+AT3G20950,"cytochrome P450, family 705, subfamily A, polypeptide 32",SM,unknown,p450,0.952,526
+AT3G26210,"cytochrome P450, family 71, subfamily B, polypeptide 23",SM,unknown,p450,0.95,501
+AT5G43450,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,SM,unknown,none,0.949,362
+AT1G13110,"cytochrome P450, family 71 subfamily B, polypeptide 7",SM,unknown,p450,0.95,504
+AT5G53990,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.948,447
+AT3G26220,"cytochrome P450, family 71, subfamily B, polypeptide 3",SM,unknown,p450,0.96,501
+AT3G26280,"cytochrome P450, family 71, subfamily B, polypeptide 4",SM,unknown,p450,0.963,504
+AT1G64920,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.96,452
+AT3G46690,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.965,452
+AT3G26150,"cytochrome P450, family 71, subfamily B, polypeptide 16",SM,unknown,p450,0.975,502
+AT3G26230,"cytochrome P450, family 71, subfamily B, polypeptide 24",SM,unknown,p450,0.972,498
+AT1G64550,general control non-repressible 3,GM,GM,none,0.022,715
+AT3G62120,Class II aaRS and biotin synthetases superfamily protein,GM,GM,none,0.029,530
+AT2G20420,ATP citrate lyase (ACL) family protein,GM,GM,none,0.029,421
+AT1G50200,Alanyl-tRNA synthetase,GM,GM,none,0.033,1003
+AT4G26870,Class II aminoacyl-tRNA and biotin synthetases superfamily protein,GM,GM,none,0.04,532
+AT3G18030,HAL3-like protein A,GM,GM,none,0.045,209
+AT2G18040,"peptidylprolyl cis/trans isomerase, NIMA-interacting 1",GM,GM,none,0.05,119
+AT1G63680,acid-amino acid ligases;ligases;ATP binding;ATP binding;ligases,GM,GM,none,0.05,772
+AT3G48110,glycine-tRNA ligases,GM,GM,none,0.05,1067
+AT2G45270,glycoprotease 1,GM,GM,none,0.056,480
+AT3G16630,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.061,794
+AT3G59990,methionine aminopeptidase 2B,GM,GM,none,0.057,439
+AT2G38280,"AMP deaminase, putative / myoadenylate deaminase, putative",GM,GM,none,0.057,839
+AT5G58240,FRAGILE HISTIDINE TRIAD,GM,GM,none,0.062,180
+AT5G20990,molybdopterin biosynthesis CNX1 protein / molybdenum cofactor biosynthesis enzyme CNX1 (CNX1),GM,GM,none,0.062,670
+AT3G10920,manganese superoxide dismutase 1,GM,GM,none,0.063,231
+AT4G04350,"tRNA synthetase class I (I, L, M and V) family protein",GM,GM,none,0.061,973
+AT1G51980,Insulinase (Peptidase family M16) protein,GM,GM,none,0.067,503
+AT4G17510,ubiquitin C-terminal hydrolase 3,GM,GM,none,0.069,234
+AT1G29880,glycyl-tRNA synthetase / glycine--tRNA ligase,GM,GM,none,0.061,729
+AT5G47820,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.065,1035
+AT3G22110,20S proteasome alpha subunit C1,GM,GM,none,0.072,250
+AT5G27470,seryl-tRNA synthetase / serine--tRNA ligase,GM,GM,none,0.065,451
+AT2G04630,RNA polymerase Rpb6,GM,GM,none,0.07,144
+AT3G02660,"Tyrosyl-tRNA synthetase, class Ib, bacterial/mitochondrial",GM,GM,none,0.066,511
+AT5G51940,RNA polymerase Rpb6,GM,GM,none,0.068,144
+AT2G40690,NAD-dependent glycerol-3-phosphate dehydrogenase family protein,GM,GM,none,0.067,420
+AT1G12410,CLP protease proteolytic subunit 2,GM,GM,none,0.062,279
+AT1G27680,ADPGLC-PPase large subunit,GM,GM,none,0.067,518
+AT1G67280,Glyoxalase/Bleomycin resistance protein/Dioxygenase superfamily protein,GM,GM,none,0.068,350
+AT3G51800,metallopeptidase M24 family protein,GM,GM,none,0.07,401
+AT1G72550,tRNA synthetase beta subunit family protein,GM,GM,none,0.069,598
+AT5G11720,Glycosyl hydrolases family 31  protein,GM,GM,none,0.073,902
+AT1G25350,"glutamine-tRNA ligase, putative / glutaminyl-tRNA synthetase, putative / GlnRS, putative",GM,GM,none,0.076,800
+AT2G34590,Transketolase family protein,GM,GM,none,0.074,406
+AT2G32000,"DNA topoisomerase, type IA, core",GM,GM,none,0.074,865
+AT4G39280,"phenylalanyl-tRNA synthetase, putative / phenylalanine--tRNA ligase, putative",GM,GM,none,0.075,485
+AT1G18440,Peptidyl-tRNA hydrolase family protein,GM,GM,none,0.071,288
+AT4G16566,histidine triad nucleotide-binding 4,GM,GM,none,0.075,146
+AT3G56490,HIS triad family protein 3,GM,GM,none,0.077,147
+AT3G10140,RECA homolog 3,GM,GM,none,0.076,389
+AT1G03160,FZO-like,GM,GM,none,0.082,912
+AT2G39290,phosphatidylglycerolphosphate synthase 1,GM,GM,none,0.081,296
+AT1G44575,Chlorophyll A-B binding family protein,GM,GM,none,0.085,265
+AT3G27300,glucose-6-phosphate dehydrogenase 5,GM,GM,none,0.087,516
+AT3G15640,Rubredoxin-like superfamily protein,GM,GM,none,0.087,176
+AT5G51140,Pseudouridine synthase family protein,GM,GM,none,0.089,410
+AT2G27020,20S proteasome alpha subunit G1,GM,GM,none,0.095,249
+AT2G45240,methionine aminopeptidase 1A,GM,GM,none,0.085,398
+AT4G33760,"tRNA synthetase class II (D, K and N) family protein",GM,GM,none,0.092,664
+AT1G30000,alpha-mannosidase 3,GM,GM,none,0.091,624
+AT2G45280,RAS associated with diabetes protein 51C,GM,GM,none,0.088,387
+AT1G08110,lactoylglutathione lyase family protein / glyoxalase I family protein,GM,GM,none,0.083,235
+AT1G02560,nuclear encoded CLP protease 5,GM,GM,none,0.095,298
+AT1G11870,Seryl-tRNA synthetase,GM,GM,none,0.087,514
+AT3G03300,dicer-like 2,GM,GM,none,0.09,1388
+AT1G14610,valyl-tRNA synthetase / valine--tRNA ligase (VALRS),GM,GM,none,0.084,1108
+AT5G23250,"Succinyl-CoA ligase, alpha subunit",GM,GM,none,0.09,341
+AT1G79210,N-terminal nucleophile aminohydrolases (Ntn hydrolases) superfamily protein,GM,GM,none,0.097,235
+AT3G27240,Cytochrome C1 family,GM,GM,none,0.088,307
+AT4G13780,"methionine--tRNA ligase, putative / methionyl-tRNA synthetase, putative / MetRS, putative",GM,GM,none,0.091,797
+AT3G22630,20S proteasome beta subunit D1,GM,GM,none,0.097,204
+AT2G24120,DNA/RNA polymerases superfamily protein,GM,GM,none,0.093,993
+AT2G22530,Alkaline-phosphatase-like family protein,GM,GM,none,0.097,958
+AT2G44530,Phosphoribosyltransferase family protein,GM,GM,none,0.091,394
+AT5G27540,MIRO-related GTP-ase 1,GM,GM,none,0.088,648
+AT5G42390,Insulinase (Peptidase family M16) family protein,GM,GM,none,0.093,1265
+AT5G19660,SITE-1 protease,GM,GM,none,0.092,1038
+AT3G57150,homologue of NAP57,GM,GM,none,0.087,565
+AT1G32200,phospholipid/glycerol acyltransferase family protein,GM,GM,none,0.098,459
+AT1G79050,recA DNA recombination family protein,GM,GM,none,0.098,439
+AT5G14800,pyrroline-5- carboxylate (P5C) reductase,GM,GM,none,0.093,276
+AT2G32010,CVP2 like 1,GM,GM,none,0.096,594
+AT5G52520,Class II aaRS and biotin synthetases superfamily protein,GM,GM,none,0.09,543
+AT1G73370,sucrose synthase 6,GM,GM,none,0.098,942
+AT1G08130,DNA ligase 1,GM,GM,none,0.095,790
+AT2G41460,apurinic endonuclease-redox protein,GM,GM,none,0.103,536
+AT5G43600,ureidoglycolate amidohydrolase,GM,GM,none,0.101,476
+AT3G62130,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,GM,none,0.093,454
+AT1G10670,ATP-citrate lyase A-1,GM,GM,none,0.103,443
+AT4G13550,triglyceride lipases;triglyceride lipases,GM,GM,none,0.098,715
+AT5G63840,Glycosyl hydrolases family 31  protein,GM,GM,none,0.105,921
+AT4G31180,Class II aminoacyl-tRNA and biotin synthetases superfamily protein,GM,GM,none,0.108,558
+AT5G61760,inositol polyphosphate kinase 2 beta,GM,GM,none,0.104,300
+AT3G02760,Class II aaRS and biotin synthetases superfamily protein,GM,GM,none,0.105,883
+AT4G21060,Galactosyltransferase family protein,GM,GM,none,0.098,741
+AT4G20910,double-stranded RNA binding protein-related / DsRBD protein-related,GM,GM,none,0.111,942
+AT2G14120,dynamin related protein,GM,GM,none,0.106,809
+AT5G15050,"Core-2/I-branching beta-1,6-N-acetylglucosaminyltransferase family protein",GM,GM,none,0.105,434
+AT2G31450,DNA glycosylase superfamily protein,GM,GM,none,0.11,379
+AT3G21160,alpha-mannosidase 2,GM,GM,none,0.107,572
+AT3G54720,Peptidase M28 family protein,GM,GM,none,0.108,705
+AT2G28800,63 kDa inner membrane family protein,GM,GM,none,0.108,462
+AT5G14950,golgi alpha-mannosidase II,GM,GM,none,0.113,1173
+AT5G56730,Insulinase (Peptidase family M16) protein,GM,GM,none,0.11,956
+AT4G38240,"alpha-1,3-mannosyl-glycoprotein beta-1,2-N-acetylglucosaminyltransferase, putative",GM,GM,none,0.106,444
+AT5G63920,topoisomerase 3alpha,GM,GM,none,0.107,926
+AT1G77130,plant glycogenin-like starch initiation protein 2,GM,GM,none,0.114,618
+AT3G10850,Metallo-hydrolase/oxidoreductase superfamily protein,GM,GM,none,0.113,258
+AT5G64050,glutamate tRNA synthetase,GM,GM,none,0.112,570
+AT4G01220,Nucleotide-diphospho-sugar transferase family protein,GM,GM,none,0.111,360
+AT5G58220,transthyretin-like protein,GM,GM,none,0.113,324
+AT2G31320,poly(ADP-ribose) polymerase 2,GM,GM,none,0.113,983
+AT2G45670,calcineurin B subunit-related,GM,GM,none,0.111,539
+AT3G02090,Insulinase (Peptidase family M16) protein,GM,GM,none,0.114,535
+AT3G06580,Mevalonate/galactokinase family protein,GM,GM,none,0.114,496
+AT3G01640,glucuronokinase G,GM,GM,none,0.113,362
+AT2G34970,Trimeric LpxA-like enzyme,GM,GM,none,0.111,730
+AT1G74210,PLC-like phosphodiesterases superfamily protein,GM,GM,none,0.115,392
+AT1G01040,dicer-like 1,GM,GM,none,0.111,1910
+AT5G37710,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.122,436
+AT5G36880,acetyl-CoA synthetase,GM,GM,none,0.113,743
+AT5G42790,proteasome alpha subunit F1,GM,GM,none,0.124,278
+AT2G47420,Ribosomal RNA adenine dimethylase family protein,GM,GM,none,0.118,353
+AT3G52990,Pyruvate kinase family protein,GM,GM,none,0.148,527
+AT1G01290,cofactor of nitrate reductase and xanthine dehydrogenase 3,GM,GM,none,0.118,270
+AT1G01050,pyrophosphorylase 1,GM,GM,none,0.112,212
+AT3G63150,MIRO-related GTP-ase 2,GM,GM,none,0.122,643
+AT1G77440,20S proteasome beta subunit C2,GM,GM,none,0.12,204
+AT4G38510,"ATPase, V1 complex, subunit B protein",GM,GM,none,0.118,494
+AT2G43400,electron-transfer flavoprotein:ubiquinone oxidoreductase,GM,GM,none,0.119,633
+AT3G14290,20S proteasome alpha subunit E2,GM,GM,none,0.125,237
+AT3G05350,Metallopeptidase M24 family protein,GM,GM,none,0.118,710
+AT5G40280,Prenyltransferase family protein,GM,GM,none,0.123,482
+AT5G03080,Phosphatidic acid phosphatase (PAP2) family protein,GM,GM,none,0.129,226
+AT5G16310,"Peptidase C12, ubiquitin carboxyl-terminal hydrolase 1",GM,GM,none,0.121,334
+AT1G13270,methionine aminopeptidase 1B,GM,GM,none,0.121,369
+AT1G17980,poly(A) polymerase 1,GM,GM,none,0.124,713
+AT1G51590,alpha-mannosidase 1,GM,GM,none,0.127,560
+AT4G11820,hydroxymethylglutaryl-CoA synthase / HMG-CoA synthase / 3-hydroxy-3-methylglutaryl coenzyme A synthase,GM,GM,none,0.131,461
+AT5G49650,xylulose kinase-2,GM,GM,none,0.132,558
+AT4G37000,accelerated cell death 2 (ACD2),GM,GM,none,0.127,319
+AT3G51460,Phosphoinositide phosphatase family protein,GM,GM,none,0.126,597
+AT4G22720,Actin-like ATPase superfamily protein,GM,GM,none,0.12,353
+AT4G17040,CLP protease R subunit 4,GM,GM,none,0.129,305
+AT2G43360,Radical SAM superfamily protein,GM,GM,none,0.123,378
+AT1G53140,Dynamin related protein 5A,GM,GM,none,0.13,817
+AT1G05630,Endonuclease/exonuclease/phosphatase family protein,GM,GM,none,0.121,1170
+AT5G43430,electron transfer flavoprotein beta,GM,GM,none,0.137,251
+AT5G17770,NADH:cytochrome B5 reductase 1,GM,GM,none,0.127,281
+AT4G16265,RNA polymerases M/15 Kd subunit,GM,GM,none,0.131,114
+AT4G31810,ATP-dependent caseinolytic (Clp) protease/crotonase family protein,GM,GM,none,0.132,409
+AT4G33650,dynamin-related protein 3A,GM,GM,none,0.134,809
+AT4G25720,glutaminyl cyclase,GM,GM,none,0.127,320
+AT4G14800,20S proteasome beta subunit D2,GM,GM,none,0.138,215
+AT3G11710,lysyl-tRNA synthetase 1,GM,GM,none,0.146,626
+AT3G20440,Alpha amylase family protein,GM,GM,none,0.132,899
+AT3G22400,PLAT/LH2 domain-containing lipoxygenase family protein,GM,GM,none,0.143,886
+AT5G56630,phosphofructokinase 7,GM,GM,none,0.134,485
+AT4G14150,phragmoplast-associated kinesin-related protein 1,GM,GM,none,0.139,1292
+AT1G50840,polymerase gamma 2,GM,GM,none,0.129,1050
+AT5G20850,RAS associated with diabetes protein 51,GM,GM,none,0.134,342
+AT4G32840,phosphofructokinase 6,GM,GM,none,0.142,462
+AT5G45390,CLP protease P4,GM,GM,none,0.136,292
+AT5G39990,"Core-2/I-branching beta-1,6-N-acetylglucosaminyltransferase family protein",GM,GM,none,0.143,447
+AT3G25530,glyoxylate reductase 1,GM,GM,none,0.14,289
+AT1G14830,DYNAMIN-like 1C,GM,GM,none,0.139,614
+AT3G22320,Eukaryotic rpb5 RNA polymerase subunit family protein,GM,GM,none,0.146,205
+AT5G48810,cytochrome B5 isoform D,GM,GM,none,0.143,140
+AT3G51840,acyl-CoA oxidase 4,GM,GM,none,0.143,436
+AT1G09795,ATP phosphoribosyl transferase 2,GM,GM,none,0.147,413
+AT3G03690,"Core-2/I-branching beta-1,6-N-acetylglucosaminyltransferase family protein",GM,GM,none,0.138,378
+AT3G26900,shikimate kinase like 1,GM,GM,none,0.145,280
+AT5G65940,beta-hydroxyisobutyryl-CoA hydrolase 1,GM,GM,none,0.148,378
+AT5G57280,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.144,289
+AT5G57655,xylose isomerase family protein,GM,GM,none,0.146,477
+AT1G68990,male gametophyte defective 3,GM,GM,none,0.142,983
+AT1G53850,20S proteasome alpha subunit E1,GM,GM,none,0.15,237
+AT3G17940,Galactose mutarotase-like superfamily protein,GM,GM,none,0.147,341
+AT1G01510,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.143,636
+AT1G69770,chromomethylase 3,GM,GM,none,0.146,839
+AT1G12000,Phosphofructokinase family protein,GM,GM,none,0.151,566
+AT1G01800,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.148,295
+AT1G65650,"Peptidase C12, ubiquitin carboxyl-terminal hydrolase 1",GM,GM,none,0.154,330
+AT2G39550,Prenyltransferase family protein,GM,GM,none,0.145,375
+AT4G29680,Alkaline-phosphatase-like family protein,GM,GM,none,0.153,496
+AT4G30310,FGGY family of carbohydrate kinase,GM,GM,none,0.163,579
+AT3G10840,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.161,466
+AT3G18630,uracil dna glycosylase,GM,GM,none,0.153,330
+AT3G58140,phenylalanyl-tRNA synthetase class IIc family protein,GM,GM,none,0.151,429
+AT3G57080,Eukaryotic rpb5 RNA polymerase subunit family protein,GM,GM,none,0.152,222
+AT5G35790,glucose-6-phosphate dehydrogenase 1,GM,GM,none,0.16,576
+AT4G27700,Rhodanese/Cell cycle control phosphatase superfamily protein,GM,GM,none,0.153,224
+AT5G51110,Transcriptional coactivator/pterin dehydratase,GM,GM,none,0.167,220
+AT2G32720,cytochrome B5 isoform B,GM,GM,none,0.151,134
+AT5G08300,"Succinyl-CoA ligase, alpha subunit",GM,GM,none,0.158,347
+AT1G06680,photosystem II subunit P-1,GM,GM,none,0.157,263
+AT2G22480,phosphofructokinase 5,GM,GM,none,0.167,537
+AT3G15850,fatty acid desaturase 5,GM,GM,none,0.157,371
+AT5G03455,Rhodanese/Cell cycle control phosphatase superfamily protein,GM,GM,none,0.158,146
+AT3G51260,20S proteasome  alpha subunit PAD1,GM,GM,none,0.157,250
+AT5G53560,cytochrome B5 isoform E,GM,GM,none,0.153,134
+AT2G27490,dephospho-CoA kinase family,GM,GM,none,0.163,232
+AT5G01310,APRATAXIN-like,GM,GM,none,0.163,912
+AT3G22942,G-protein gamma subunit 2,GM,GM,none,0.208,100
+AT2G16510,"ATPase, F0/V0 complex, subunit C protein",GM,GM,none,0.164,164
+AT5G26830,Threonyl-tRNA synthetase,GM,GM,none,0.162,709
+AT1G06550,ATP-dependent caseinolytic (Clp) protease/crotonase family protein,GM,GM,none,0.16,387
+AT3G15730,phospholipase D alpha 1,GM,GM,none,0.159,810
+AT4G11175,"Nucleic acid-binding, OB-fold-like protein",GM,GM,none,0.163,141
+AT3G52880,monodehydroascorbate reductase 1,GM,GM,none,0.165,466
+AT4G16210,enoyl-CoA hydratase/isomerase A,GM,GM,none,0.164,265
+AT4G30580,Phospholipid/glycerol acyltransferase family protein,GM,GM,none,0.174,356
+AT2G37585,"Core-2/I-branching beta-1,6-N-acetylglucosaminyltransferase family protein",GM,GM,none,0.166,384
+AT1G05350,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.166,431
+AT1G68000,phosphatidylinositol synthase 1,GM,GM,none,0.166,227
+AT5G51100,Fe superoxide dismutase 2,GM,GM,none,0.168,305
+AT4G20850,tripeptidyl peptidase ii,GM,GM,none,0.165,1380
+AT5G20320,dicer-like 4,GM,GM,none,0.18,1702
+AT4G22756,sterol C4-methyl oxidase 1-2,GM,GM,none,0.174,299
+AT3G16980,RNA polymerases M/15 Kd subunit,GM,GM,none,0.166,114
+AT5G38830,"Cysteinyl-tRNA synthetase, class Ia family protein",GM,GM,none,0.16,511
+AT5G04040,Patatin-like phospholipase family protein,GM,GM,none,0.173,825
+AT3G04120,glyceraldehyde-3-phosphate dehydrogenase C subunit 1,GM,GM,none,0.168,338
+AT3G44620,protein tyrosine phosphatases;protein tyrosine phosphatases,GM,GM,none,0.17,262
+AT3G22880,DNA repair (Rad51) family protein,GM,GM,none,0.172,344
+AT3G48330,protein-l-isoaspartate methyltransferase 1,GM,GM,none,0.216,230
+AT5G66020,Phosphoinositide phosphatase family protein,GM,GM,none,0.183,593
+AT3G46100,Histidyl-tRNA synthetase 1,GM,GM,none,0.177,486
+AT5G57160,DNA ligase IV,GM,GM,none,0.175,1219
+AT1G20270,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,GM,none,0.176,287
+AT1G68720,tRNA arginine adenosine deaminase,GM,GM,none,0.176,1307
+AT4G19710,aspartate kinase-homoserine dehydrogenase ii,GM,GM,none,0.173,916
+AT1G47420,succinate dehydrogenase 5,GM,GM,none,0.178,257
+AT3G02630,Plant stearoyl-acyl-carrier-protein desaturase family protein,GM,GM,none,0.173,396
+AT3G29320,"Glycosyl transferase, family 35",GM,GM,none,0.18,962
+AT2G46820,photosystem I P subunit,GM,GM,none,0.176,174
+AT2G26300,G protein alpha subunit 1,GM,GM,none,0.185,383
+AT1G34120,inositol polyphosphate 5-phosphatase I,GM,GM,none,0.179,590
+AT1G02170,metacaspase 1,GM,GM,none,0.186,367
+AT1G11860,Glycine cleavage T-protein family,GM,GM,none,0.187,408
+AT1G06900,Insulinase (Peptidase family M16) family protein,GM,GM,none,0.181,1024
+AT1G62830,LSD1-like 1,GM,GM,none,0.173,844
+AT5G16715,ATP binding;valine-tRNA ligases;aminoacyl-tRNA ligases;nucleotide binding;ATP binding;aminoacyl-tRNA ligases,GM,GM,none,0.187,974
+AT1G65440,global transcription factor group B1,GM,GM,none,0.182,1647
+AT5G49460,ATP citrate lyase subunit B 2,GM,GM,none,0.183,608
+AT3G57140,sugar-dependent 1-like,GM,GM,none,0.182,801
+AT1G79500,Aldolase-type TIM barrel family protein,GM,GM,none,0.183,336
+AT4G10100,"co-factor for nitrate, reductase and xanthine dehydrogenase 7",GM,GM,none,0.188,96
+AT3G26380,Melibiase family protein,GM,GM,none,0.18,647
+AT3G16480,mitochondrial processing peptidase alpha subunit,GM,GM,none,0.18,499
+AT1G08490,chloroplastic NIFS-like cysteine desulfurase,GM,GM,none,0.189,463
+AT2G22570,nicotinamidase 1,GM,GM,none,0.18,244
+AT4G32700,helicases;ATP-dependent helicases;nucleic acid binding;ATP binding;DNA-directed DNA polymerases;DNA binding,GM,GM,none,0.188,2154
+AT4G17300,Class II aminoacyl-tRNA and biotin synthetases superfamily protein,GM,GM,none,0.188,567
+AT5G46340,O-acetyltransferase family protein,GM,GM,none,0.182,540
+AT4G37040,methionine aminopeptidase 1D,GM,GM,none,0.192,350
+AT4G38220,Peptidase M20/M25/M40 family protein,GM,GM,none,0.193,433
+AT4G34720,"ATPase, F0/V0 complex, subunit C protein",GM,GM,none,0.179,164
+AT5G60790,ABC transporter family protein,GM,GM,none,0.183,595
+AT3G28480,Oxoglutarate/iron-dependent oxygenase,GM,GM,none,0.195,324
+AT4G03280,photosynthetic electron transfer C,GM,GM,none,0.198,229
+AT2G43420,3-beta hydroxysteroid dehydrogenase/isomerase family protein,GM,GM,none,0.194,561
+AT5G15380,domains rearranged methylase 1,GM,GM,none,0.197,624
+AT3G49360,6-phosphogluconolactonase 2,GM,GM,none,0.195,259
+AT1G70730,Phosphoglucomutase/phosphomannomutase family protein,GM,GM,none,0.197,662
+AT5G66570,PS II oxygen-evolving complex 1,GM,GM,none,0.207,332
+AT1G56560,Plant neutral invertase family protein,GM,GM,none,0.205,616
+AT4G36760,aminopeptidase P1,GM,GM,none,0.196,645
+AT3G54090,fructokinase-like 1,GM,GM,none,0.207,471
+AT1G69830,alpha-amylase-like 3,GM,GM,none,0.2,887
+AT3G21640,FKBP-type peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.206,365
+AT3G10620,nudix hydrolase homolog 26,GM,GM,none,0.206,216
+AT1G47250,20S proteasome alpha subunit F2,GM,GM,none,0.2,277
+AT1G76550,Phosphofructokinase family protein,GM,GM,none,0.209,617
+AT3G25860,2-oxoacid dehydrogenases acyltransferase family protein,GM,GM,none,0.211,480
+AT1G54940,plant glycogenin-like starch initiation protein 4,GM,GM,none,0.205,557
+AT1G12230,Aldolase superfamily protein,GM,GM,none,0.208,427
+AT3G51830,SAC domain-containing protein 8,GM,GM,none,0.205,588
+AT4G20070,allantoate amidohydrolase,GM,GM,none,0.214,525
+AT1G03520,"Core-2/I-branching beta-1,6-N-acetylglucosaminyltransferase family protein",GM,GM,none,0.203,447
+AT2G47170,Ras-related small GTP-binding family protein,GM,GM,none,0.23,181
+AT5G54080,"homogentisate 1,2-dioxygenase",GM,GM,none,0.221,461
+AT1G10630,ADP-ribosylation factor A1F,GM,GM,none,0.226,181
+AT5G20080,FAD/NAD(P)-binding oxidoreductase,GM,GM,none,0.204,328
+AT1G07910,RNAligase,GM,GM,none,0.211,1104
+AT1G11840,glyoxalase I homolog,GM,GM,none,0.203,322
+AT3G10390,Flavin containing amine oxidoreductase family protein,GM,GM,none,0.215,884
+AT2G29980,fatty acid desaturase 3,GM,GM,none,0.218,386
+AT5G64350,FK506-binding protein 12,GM,GM,none,0.226,112
+AT2G26800,Aldolase superfamily protein,GM,GM,none,0.21,468
+AT3G22960,Pyruvate kinase family protein,GM,GM,none,0.211,596
+AT1G71070,"Core-2/I-branching beta-1,6-N-acetylglucosaminyltransferase family protein",GM,GM,none,0.21,395
+AT2G39140,pseudouridine synthase family protein,GM,GM,none,0.211,410
+AT4G33910,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,GM,none,0.22,288
+AT5G64740,cellulose synthase 6,GM,GM,none,0.214,1084
+AT4G33330,plant glycogenin-like starch initiation protein 3,GM,GM,none,0.219,626
+AT1G13700,6-phosphogluconolactonase 1,GM,GM,none,0.224,268
+AT5G14620,domains rearranged methyltransferase 2,GM,GM,none,0.222,626
+AT1G34430,2-oxoacid dehydrogenases acyltransferase family protein,GM,GM,none,0.223,465
+AT2G30570,photosystem II reaction center W,GM,GM,none,0.226,133
+AT1G70490,Ras-related small GTP-binding family protein,GM,GM,none,0.245,181
+AT2G04700,ferredoxin thioredoxin reductase catalytic beta chain family protein,GM,GM,none,0.229,146
+AT4G09510,cytosolic invertase 2,GM,GM,none,0.23,558
+AT1G47290,3beta-hydroxysteroid-dehydrogenase/decarboxylase isoform 1,GM,GM,none,0.214,439
+AT1G73680,alpha dioxygenase,GM,GM,none,0.22,640
+AT1G32440,plastidial pyruvate kinase 3,GM,GM,none,0.225,571
+AT5G53340,Galactosyltransferase family protein,GM,GM,none,0.231,338
+AT3G01480,cyclophilin 38,GM,GM,none,0.23,437
+AT1G68560,alpha-xylosidase 1,GM,GM,none,0.232,915
+AT5G66360,Ribosomal RNA adenine dimethylase family protein,GM,GM,none,0.231,380
+AT2G26230,"uricase / urate oxidase / nodulin 35, putative",GM,GM,none,0.232,309
+AT5G61580,phosphofructokinase 4,GM,GM,none,0.226,530
+AT3G55400,methionyl-tRNA synthetase / methionine--tRNA ligase / MetRS (cpMetRS),GM,GM,none,0.239,616
+AT2G34980,phosphatidylinositolglycan synthase family protein,GM,GM,none,0.229,303
+AT4G28750,Photosystem I reaction centre subunit IV / PsaE protein,GM,GM,none,0.234,143
+AT2G44180,methionine aminopeptidase 2A,GM,GM,none,0.227,441
+AT5G13520,peptidase M1 family protein,GM,GM,none,0.232,616
+AT1G58080,ATP phosphoribosyl transferase 1,GM,GM,none,0.235,411
+AT5G13110,glucose-6-phosphate dehydrogenase 2,GM,GM,none,0.239,596
+AT3G17240,lipoamide dehydrogenase 2,GM,GM,none,0.223,507
+AT4G04955,allantoinase,GM,GM,none,0.237,506
+AT3G54010,FKBP-type peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.238,635
+AT2G28560,DNA repair (Rad51) family protein,GM,GM,none,0.234,371
+AT1G11750,CLP protease proteolytic subunit 6,GM,GM,none,0.23,289
+AT5G66140,proteasome alpha subunit D2,GM,GM,none,0.236,250
+AT1G69200,fructokinase-like 2,GM,GM,none,0.239,616
+AT2G39780,ribonuclease 2,GM,GM,none,0.239,259
+AT2G43760,molybdopterin biosynthesis MoaE family protein,GM,GM,none,0.237,198
+AT1G75230,DNA glycosylase superfamily protein,GM,GM,none,0.233,394
+AT4G26770,Phosphatidate cytidylyltransferase family protein,GM,GM,none,0.239,471
+AT4G15940,Fumarylacetoacetate (FAA) hydrolase family,GM,GM,none,0.251,222
+AT1G67740,photosystem II BY,GM,GM,none,0.251,189
+AT3G44600,cyclophilin71,GM,GM,none,0.243,631
+AT3G02040,senescence-related gene 3,GM,GM,none,0.246,361
+AT1G05620,uridine-ribohydrolase  2,GM,GM,none,0.244,322
+AT5G65090,DNAse I-like superfamily protein,GM,GM,none,0.252,529
+AT1G23190,Phosphoglucomutase/phosphomannomutase family protein,GM,GM,none,0.236,583
+AT1G04420,NAD(P)-linked oxidoreductase superfamily protein,GM,GM,none,0.254,412
+AT4G27600,pfkB-like carbohydrate kinase family protein,GM,GM,none,0.245,471
+AT1G20950,Phosphofructokinase family protein,GM,GM,none,0.245,614
+AT4G29220,phosphofructokinase 1,GM,GM,none,0.25,473
+AT4G32120,Galactosyltransferase family protein,GM,GM,none,0.258,345
+AT4G14070,acyl-activating enzyme 15,GM,GM,none,0.246,727
+AT2G46505,succinate dehydrogenase subunit 4,GM,GM,none,0.247,151
+AT2G31955,cofactor of nitrate reductase and xanthine dehydrogenase 2,GM,GM,none,0.255,390
+AT3G55650,Pyruvate kinase family protein,GM,GM,none,0.279,510
+AT5G64040,"photosystem I reaction center subunit PSI-N, chloroplast, putative / PSI-N, putative (PSAN)",GM,GM,none,0.26,181
+AT5G57450,homolog of X-ray repair cross complementing 3 (XRCC3),GM,GM,none,0.249,304
+AT1G16470,proteasome subunit PAB1,GM,GM,none,0.267,235
+AT3G11170,fatty acid desaturase 7,GM,GM,none,0.269,446
+AT4G26300,"Arginyl-tRNA synthetase, class Ic",GM,GM,none,0.266,642
+AT1G50360,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.272,1153
+AT3G26340,N-terminal nucleophile aminohydrolases (Ntn hydrolases) superfamily protein,GM,GM,none,0.265,273
+AT5G62575,unknown,GM,GM,none,0.249,100
+AT1G79530,glyceraldehyde-3-phosphate dehydrogenase of plastid 1,GM,GM,none,0.265,422
+AT4G32410,cellulose synthase 1,GM,GM,none,0.255,1081
+AT5G49720,glycosyl hydrolase 9A1,GM,GM,none,0.259,621
+AT1G20010,tubulin beta-5 chain,GM,GM,none,0.267,449
+AT3G06300,P4H isoform 2,GM,GM,none,0.267,299
+AT5G49160,methyltransferase 1,GM,GM,none,0.259,1534
+AT3G26650,glyceraldehyde 3-phosphate dehydrogenase A subunit,GM,GM,none,0.263,396
+AT5G65110,acyl-CoA oxidase 2,GM,GM,none,0.26,692
+ATCG00670,plastid-encoded CLP P,GM,GM,none,0.288,196
+AT3G11750,Dihydroneopterin aldolase,GM,GM,none,0.271,146
+AT3G56070,rotamase cyclophilin 2,GM,GM,none,0.281,176
+AT5G49190,sucrose synthase 2,GM,GM,none,0.265,807
+AT1G07745,homolog of RAD51 D,GM,GM,none,0.261,322
+AT3G63400,Cyclophilin-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.286,570
+AT1G32380,phosphoribosyl pyrophosphate (PRPP) synthase 2,GM,GM,none,0.287,400
+AT1G66730,DNA LIGASE 6,GM,GM,none,0.262,1396
+AT1G03090,"methylcrotonyl-CoA carboxylase alpha chain, mitochondrial / 3-methylcrotonyl-CoA carboxylase 1 (MCCA)",GM,GM,none,0.274,734
+AT5G58670,phospholipase C1,GM,GM,none,0.28,561
+AT5G22510,alkaline/neutral invertase,GM,GM,none,0.278,617
+AT3G25220,FK506-binding protein 15 kD-1,GM,GM,none,0.285,153
+AT4G05190,kinesin 5,GM,GM,none,0.279,790
+AT4G04040,Phosphofructokinase family protein,GM,GM,none,0.271,569
+AT5G43280,"delta(3,5),delta(2,4)-dienoyl-CoA isomerase 1",GM,GM,none,0.269,278
+AT1G26810,galactosyltransferase1,GM,GM,none,0.309,643
+AT5G46180,ornithine-delta-aminotransferase,GM,GM,none,0.28,475
+AT1G24280,glucose-6-phosphate dehydrogenase 3,GM,GM,none,0.278,599
+AT5G19220,ADP glucose pyrophosphorylase large subunit 1,GM,GM,none,0.272,522
+AT1G08990,plant glycogenin-like starch initiation protein 5,GM,GM,none,0.283,566
+AT1G09130,ATP-dependent caseinolytic (Clp) protease/crotonase family protein,GM,GM,none,0.274,370
+AT3G10740,alpha-L-arabinofuranosidase 1,GM,GM,none,0.279,678
+AT3G13682,LSD1-like2,GM,GM,none,0.283,746
+AT4G30490,AFG1-like ATPase family protein,GM,GM,none,0.285,497
+AT2G47320,Cyclophilin-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.311,230
+AT4G13610,DNA (cytosine-5-)-methyltransferase family protein,GM,GM,none,0.292,1404
+ATCG00140,ATP synthase subunit C family protein,GM,GM,none,0.296,81
+AT3G56310,Melibiase family protein,GM,GM,none,0.284,437
+AT3G60190,DYNAMIN-like 1E,GM,GM,none,0.283,624
+AT1G65820,"microsomal glutathione s-transferase, putative",GM,GM,none,0.286,194
+AT3G54490,"RNA polymerase II fifth largest subunit, E",GM,GM,none,0.292,233
+AT1G12900,glyceraldehyde 3-phosphate dehydrogenase A subunit 2,GM,GM,none,0.285,399
+AT5G44340,tubulin beta chain 4,GM,GM,none,0.28,444
+AT1G80740,chromomethylase 1,GM,GM,none,0.29,791
+AT1G18270,ketose-bisphosphate aldolase class-II family protein,GM,GM,none,0.288,1393
+AT4G26270,phosphofructokinase 3,GM,GM,none,0.285,489
+AT5G14180,Myzus persicae-induced lipase 1,GM,GM,none,0.278,418
+AT4G25570,Cytochrome b561/ferric reductase transmembrane protein family,GM,GM,none,0.297,239
+AT3G24360,ATP-dependent caseinolytic (Clp) protease/crotonase family protein,GM,GM,none,0.29,418
+AT4G10320,"tRNA synthetase class I (I, L, M and V) family protein",GM,GM,none,0.311,1190
+AT3G62290,ADP-ribosylation factor A1E,GM,GM,none,0.313,181
+AT1G18370,ATP binding microtubule motor family protein,GM,GM,none,0.3,974
+AT1G08680,ARF GAP-like zinc finger-containing protein ZIGA4,GM,GM,none,0.308,651
+AT3G23920,beta-amylase 1,GM,GM,none,0.291,575
+AT3G01500,carbonic anhydrase 1,GM,GM,none,0.306,347
+AT2G41700,ATP-binding cassette A1,GM,GM,none,0.303,1882
+AT5G47810,phosphofructokinase 2,GM,GM,none,0.301,444
+AT5G18900,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,GM,none,0.299,298
+AT4G27180,kinesin 2,GM,GM,none,0.308,745
+AT4G18030,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.298,621
+AT1G30110,nudix hydrolase homolog 25,GM,GM,none,0.299,175
+AT1G65520,"delta(3), delta(2)-enoyl CoA isomerase 1",GM,GM,none,0.292,240
+AT4G20890,tubulin beta-9 chain,GM,GM,none,0.307,444
+AT1G10700,phosphoribosyl pyrophosphate (PRPP) synthase 3,GM,GM,none,0.308,411
+AT5G19740,Peptidase M28 family protein,GM,GM,none,0.315,681
+AT4G19020,chromomethylase 2,GM,GM,none,0.332,1295
+AT2G41340,"RNA polymerase II fifth largest subunit, D",GM,GM,none,0.309,218
+AT4G23500,Pectin lyase-like superfamily protein,GM,GM,none,0.338,495
+AT3G47000,Glycosyl hydrolase family protein,GM,GM,none,0.311,608
+AT2G43080,P4H isoform 1,GM,GM,none,0.306,283
+AT3G18660,plant glycogenin-like starch initiation protein 1,GM,GM,none,0.32,659
+AT5G58170,SHV3-like 5,GM,GM,none,0.298,750
+AT3G25230,rotamase FKBP 1,GM,GM,none,0.313,562
+AT5G20950,Glycosyl hydrolase family protein,GM,GM,none,0.331,624
+AT5G23630,phosphate deficiency response 2,GM,GM,none,0.327,1179
+AT5G28050,Cytidine/deoxycytidylate deaminase family protein,GM,GM,none,0.306,204
+AT4G24810,Protein kinase superfamily protein,GM,GM,none,0.323,481
+AT5G24090,chitinase A,GM,GM,none,0.33,302
+AT5G48580,FK506- and rapamycin-binding protein 15 kD-2,GM,GM,none,0.314,163
+AT5G16230,Plant stearoyl-acyl-carrier-protein desaturase family protein,GM,GM,none,0.31,401
+AT1G65590,beta-hexosaminidase 3,GM,GM,none,0.322,535
+AT5G14740,carbonic anhydrase 2,GM,GM,none,0.321,331
+AT1G17290,alanine aminotransferas,GM,GM,none,0.332,543
+AT2G26260,3beta-hydroxysteroid-dehydrogenase/decarboxylase isoform 2,GM,GM,none,0.324,564
+AT4G25340,FK506 BINDING PROTEIN 53,GM,GM,none,0.336,477
+AT1G18130,Class II aaRS and biotin synthetases superfamily protein,GM,GM,none,0.339,165
+AT4G17050,ureidoglycine aminohydrolase,GM,GM,none,0.359,298
+AT5G63680,Pyruvate kinase family protein,GM,GM,none,0.34,510
+AT3G43190,sucrose synthase 4,GM,GM,none,0.328,808
+AT5G08370,alpha-galactosidase 2,GM,GM,none,0.337,396
+AT1G09420,glucose-6-phosphate dehydrogenase 4,GM,GM,none,0.334,635
+AT1G20810,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.334,232
+AT1G53720,cyclophilin 59,GM,GM,none,0.339,506
+AT5G58050,SHV3-like 4,GM,GM,none,0.325,753
+AT3G56350,Iron/manganese superoxide dismutase family protein,GM,GM,none,0.336,241
+AT5G02500,heat shock cognate protein 70-1,GM,GM,none,0.345,651
+AT4G21280,photosystem II subunit QA,GM,GM,none,0.332,224
+AT3G45040,phosphatidate cytidylyltransferase family protein,GM,GM,none,0.336,569
+AT2G39480,P-glycoprotein 6,GM,GM,none,0.342,1407
+AT2G44810,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.343,357
+AT2G35650,cellulose synthase like,GM,GM,none,0.347,556
+AT4G34870,rotamase cyclophilin 5,GM,GM,none,0.352,172
+AT1G45130,beta-galactosidase 5,GM,GM,none,0.345,732
+AT1G60440,pantothenate kinase 1,GM,GM,none,0.362,383
+AT2G36580,Pyruvate kinase family protein,GM,GM,none,0.359,527
+AT1G05900,endonuclease III 2,GM,GM,none,0.357,386
+AT2G21590,Glucose-1-phosphate adenylyltransferase family protein,GM,GM,none,0.366,523
+AT5G27320,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.365,344
+AT5G04120,Phosphoglycerate mutase family protein,GM,GM,none,0.363,238
+AT5G47435,"formyltetrahydrofolate deformylase, putative",GM,GM,none,0.364,323
+AT1G32930,Galactosyltransferase family protein,GM,GM,none,0.362,399
+AT1G49670,ARP protein (REF),GM,GM,none,0.353,652
+AT4G33150,lysine-ketoglutarate reductase/saccharopine dehydrogenase bifunctional enzyme,GM,GM,none,0.38,1064
+AT1G78240,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.368,684
+AT5G15860,prenylcysteine methylesterase,GM,GM,none,0.373,427
+AT4G37910,mitochondrial heat shock protein 70-1,GM,GM,none,0.377,682
+AT4G35090,catalase 2,GM,GM,none,0.373,492
+AT1G63640,P-loop nucleoside triphosphate hydrolases superfamily protein with CH (Calponin Homology) domain,GM,GM,none,0.377,1071
+AT1G71990,fucosyltransferase 13,GM,GM,none,0.374,401
+AT1G68010,hydroxypyruvate reductase,GM,GM,none,0.37,387
+AT5G16240,Plant stearoyl-acyl-carrier-protein desaturase family protein,GM,GM,none,0.372,394
+AT4G33360,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.379,344
+AT4G22260,Alternative oxidase family protein,GM,GM,none,0.37,351
+AT4G39210,Glucose-1-phosphate adenylyltransferase family protein,GM,GM,none,0.387,521
+AT4G09990,Protein of unknownown function (DUF579),GM,GM,none,0.39,290
+AT5G39890,Protein of unknownown function (DUF1637),GM,GM,none,0.379,276
+AT5G05460,Glycosyl hydrolase family 85,GM,GM,none,0.385,680
+AT5G56350,Pyruvate kinase family protein,GM,GM,none,0.388,498
+AT1G75680,glycosyl hydrolase 9B7,GM,GM,none,0.394,525
+AT4G26690,PLC-like phosphodiesterase family protein,GM,GM,none,0.388,759
+AT4G24040,trehalase 1,GM,GM,none,0.395,626
+AT3G62030,rotamase CYP 4,GM,GM,none,0.389,313
+AT1G80560,isopropylmalate dehydrogenase 2,GM,GM,none,0.39,405
+AT5G24400,NagB/RpiA/CoA transferase-like superfamily protein,GM,GM,none,0.396,325
+AT4G34180,Cyclase family protein,GM,GM,none,0.395,255
+AT5G50240,protein-l-isoaspartate methyltransferase 2,GM,GM,none,0.405,309
+AT5G44790,copper-exporting ATPase / responsive-to-antagonist 1 / copper-transporting ATPase (RAN1),GM,GM,none,0.403,1001
+AT4G25700,beta-hydroxylase 1,GM,GM,none,0.407,310
+AT1G58370,glycosyl hydrolase family 10 protein / carbohydrate-binding domain-containing protein,GM,GM,none,0.404,917
+AT4G11850,phospholipase D gamma 1,GM,GM,none,0.417,858
+AT5G37680,ADP-ribosylation factor-like A1A,GM,GM,none,0.439,184
+AT5G44030,cellulose synthase A4,GM,GM,none,0.417,1049
+AT3G02875,Peptidase M20/M25/M40 family protein,GM,GM,none,0.427,442
+AT2G29550,tubulin beta-7 chain,GM,GM,none,0.421,449
+AT1G55020,lipoxygenase 1,GM,GM,none,0.418,859
+AT1G20620,catalase 3,GM,GM,none,0.415,492
+AT2G43560,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.448,223
+AT5G15120,Protein of unknownown function (DUF1637),GM,GM,none,0.433,293
+AT3G54920,Pectin lyase-like superfamily protein,GM,GM,none,0.43,501
+AT1G23490,ADP-ribosylation factor 1,GM,GM,none,0.435,181
+AT5G18660,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.429,417
+AT1G76160,SKU5 similar 5,GM,GM,none,0.43,541
+AT3G20420,RNAse THREE-like protein 2,GM,GM,none,0.432,391
+AT2G18960,H(+)-ATPase 1,GM,GM,none,0.443,949
+AT5G05200,Protein kinase superfamily protein,GM,GM,none,0.44,540
+AT1G64660,methionine gamma-lyase,GM,GM,none,0.455,441
+AT2G45400,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.444,364
+AT3G48090,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.467,623
+AT4G22530,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,GM,none,0.463,261
+AT5G02270,non-intrinsic ABC protein 9,GM,GM,none,0.46,354
+AT4G14440,3-hydroxyacyl-CoA dehydratase 1,GM,GM,none,0.47,238
+AT2G17720,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,GM,none,0.472,291
+AT3G48990,AMP-dependent synthetase and ligase family protein,GM,GM,none,0.477,514
+AT4G25110,metacaspase 2,GM,GM,none,0.469,418
+AT4G30190,H(+)-ATPase 2,GM,GM,none,0.483,981
+AT2G28620,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.491,1042
+AT5G48880,peroxisomal 3-keto-acyl-CoA thiolase 2,GM,GM,none,0.494,457
+AT4G16660,heat shock protein 70 (Hsp 70) family protein,GM,GM,none,0.508,867
+AT5G19440,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.528,326
+AT1G37130,nitrate reductase 2,GM,GM,none,0.525,917
+AT3G17790,purple acid phosphatase 17,GM,GM,none,0.53,338
+AT4G29700,Alkaline-phosphatase-like family protein,GM,GM,none,0.547,461
+AT3G47950,H(+)-ATPase 4,GM,GM,none,0.55,960
+AT1G08830,copper/zinc superoxide dismutase 1,GM,GM,none,0.548,152
+AT3G09440,Heat shock protein 70 (Hsp 70) family protein,GM,GM,none,0.586,649
+AT2G37760,NAD(P)-linked oxidoreductase superfamily protein,GM,GM,none,0.719,311
+AT5G14460,Pseudouridine synthase family protein,GM,unknown,none,0.04,540
+AT3G10630,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.046,487
+AT1G66530,"Arginyl-tRNA synthetase, class Ic",GM,unknown,none,0.058,590
+AT4G31790,Tetrapyrrole (Corrin/Porphyrin) Methylases,GM,unknown,none,0.075,277
+AT4G14570,acylaminoacyl-peptidase-related,GM,unknown,none,0.079,764
+AT5G65860,ankyrin repeat family protein,GM,unknown,none,0.091,346
+AT5G19830,Peptidyl-tRNA hydrolase family protein,GM,unknown,none,0.09,219
+AT4G19210,RNAse l inhibitor protein 2,GM,unknown,none,0.099,605
+AT4G04880,adenosine/AMP deaminase family protein,GM,unknown,none,0.102,355
+AT3G45100,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.102,447
+AT3G06930,protein arginine methyltransferase 4B,GM,unknown,none,0.102,535
+AT1G04870,protein arginine methyltransferase 10,GM,unknown,none,0.107,383
+AT3G07020,UDP-Glycosyltransferase superfamily protein,GM,unknown,none,0.104,637
+AT4G31210,"DNA topoisomerase, type IA, core",GM,unknown,none,0.108,1284
+AT3G14075,"Mono-/di-acylglycerol lipase, N-terminal;Lipase, class 3",GM,unknown,none,0.113,642
+AT4G18270,translocase 11,GM,unknown,none,0.112,480
+AT3G01660,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,unknown,none,0.113,273
+AT3G20650,mRNA capping enzyme family protein,GM,unknown,none,0.112,370
+AT3G57170,N-acetylglucosaminyl transferase component family protein / Gpi1 family protein,GM,unknown,none,0.12,560
+AT3G56300,"Cysteinyl-tRNA synthetase, class Ia family protein",GM,unknown,none,0.132,489
+AT1G19480,DNA glycosylase superfamily protein,GM,unknown,none,0.128,382
+AT5G66060,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.141,289
+AT3G50880,DNA glycosylase superfamily protein,GM,unknown,none,0.136,273
+AT1G05790,lipase class 3 family protein,GM,unknown,none,0.139,687
+AT1G80950,Phospholipid/glycerol acyltransferase family protein,GM,unknown,none,0.143,398
+AT4G29510,arginine methyltransferase 11,GM,unknown,none,0.142,390
+AT3G13640,RNAse l inhibitor protein 1,GM,unknown,none,0.153,603
+AT5G26600,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,unknown,none,0.154,475
+AT4G15930,Dynein light chain type 1 family protein,GM,unknown,none,0.162,123
+AT1G48430,Dihydroxyacetone kinase,GM,unknown,none,0.156,593
+AT2G36200,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,unknown,none,0.164,1040
+AT1G61700,RNA polymerases N / 8 kDa subunit,GM,unknown,none,0.16,71
+AT3G61680,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.208,649
+AT4G12740,HhH-GPD base excision DNA repair family protein,GM,unknown,none,0.165,630
+AT1G71340,PLC-like phosphodiesterases superfamily protein,GM,unknown,none,0.16,328
+AT3G12270,protein arginine methyltransferase 3,GM,unknown,none,0.17,601
+AT3G14790,rhamnose biosynthesis 3,GM,unknown,none,0.192,664
+AT2G19670,protein arginine methyltransferase 1A,GM,unknown,none,0.175,366
+AT3G49050,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.18,477
+AT5G53770,Nucleotidyltransferase family protein,GM,unknown,none,0.185,530
+AT5G16140,Peptidyl-tRNA hydrolase family protein,GM,unknown,none,0.176,240
+AT3G63240,DNAse I-like superfamily protein,GM,unknown,none,0.2,547
+AT4G32420,Cyclophilin-like peptidyl-prolyl cis-trans isomerase family protein,GM,unknown,none,0.203,837
+AT5G38290,Peptidyl-tRNA hydrolase family protein,GM,unknown,none,0.194,250
+AT4G16800,ATP-dependent caseinolytic (Clp) protease/crotonase family protein,GM,unknown,none,0.199,301
+AT3G47800,Galactose mutarotase-like superfamily protein,GM,unknown,none,0.196,358
+AT5G49020,protein arginine methyltransferase 4A,GM,unknown,none,0.229,528
+AT5G25480,DNA methyltransferase-2,GM,unknown,none,0.216,383
+AT2G32090,Lactoylglutathione lyase / glyoxalase I family protein,GM,unknown,none,0.209,135
+AT4G04670,Met-10+ like family protein / kelch repeat-containing protein,GM,unknown,none,0.204,995
+AT3G05120,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.241,345
+AT3G17770,Dihydroxyacetone kinase,GM,unknown,none,0.224,595
+AT4G00500,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.22,460
+AT3G14360,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.224,518
+AT5G43300,PLC-like phosphodiesterases superfamily protein,GM,unknown,none,0.256,370
+AT1G05610,ADP-glucose pyrophosphorylase small subunit 2,GM,unknown,none,0.238,476
+AT5G04980,DNAse I-like superfamily protein,GM,unknown,none,0.238,466
+AT5G15140,Galactose mutarotase-like superfamily protein,GM,unknown,none,0.244,490
+AT3G02280,Flavodoxin family protein,GM,unknown,none,0.238,623
+AT5G57980,"RNA polymerase II fifth largest subunit, C",GM,unknown,none,0.25,210
+AT5G10880,tRNA synthetase-related / tRNA ligase-related,GM,unknown,none,0.256,309
+AT4G00740,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,GM,unknown,none,0.248,600
+AT2G22610,Di-glucose binding protein with Kinesin motor domain,GM,unknown,none,0.248,1083
+AT3G25740,methionine aminopeptidase 1C,GM,unknown,none,0.251,344
+AT1G17960,Threonyl-tRNA synthetase,GM,unknown,none,0.257,458
+AT3G57470,Insulinase (Peptidase family M16) family protein,GM,unknown,none,0.236,891
+AT1G49250,ATP-dependent DNA ligase,GM,unknown,none,0.269,657
+AT3G24340,chromatin remodeling 40,GM,unknown,none,0.262,1132
+AT2G21380,Kinesin motor family protein,GM,unknown,none,0.265,1058
+AT2G41790,Insulinase (Peptidase family M16) family protein,GM,unknown,none,0.267,970
+AT1G59540,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,unknown,none,0.27,823
+AT1G23460,Pectin lyase-like superfamily protein,GM,unknown,none,0.294,460
+AT5G19720,"Ribosomal protein L25/Gln-tRNA synthetase, anti-codon-binding domain",GM,unknown,none,0.282,170
+AT3G20520,SHV3-like 3,GM,unknown,none,0.297,729
+AT5G17060,ADP-ribosylation factor B1B,GM,unknown,none,0.301,192
+AT4G25290,DNA photolyases;DNA photolyases,GM,unknown,none,0.334,692
+AT2G19490,recA DNA recombination family protein,GM,unknown,none,0.315,430
+AT3G12340,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,unknown,none,0.327,499
+AT1G71170,6-phosphogluconate dehydrogenase family protein,GM,unknown,none,0.324,299
+AT1G73655,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,unknown,none,0.309,234
+AT5G57815,"Cytochrome c oxidase, subunit Vib family protein",GM,unknown,none,0.314,78
+AT5G61540,N-terminal nucleophile aminohydrolases (Ntn hydrolases) superfamily protein,GM,unknown,none,0.331,359
+AT4G19830,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,unknown,none,0.338,229
+AT4G03340,"Core-2/I-branching beta-1,6-N-acetylglucosaminyltransferase family protein",GM,unknown,none,0.356,448
+AT5G45020,Glutathione S-transferase family protein,GM,unknown,none,0.345,325
+AT3G47010,Glycosyl hydrolase family protein,GM,unknown,none,0.364,609
+AT2G23400,Undecaprenyl pyrophosphate synthetase family protein,GM,unknown,none,0.383,253
+AT3G59710,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.385,302
+AT5G18640,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.397,357
+AT5G41080,PLC-like phosphodiesterases superfamily protein,GM,unknown,none,0.4,374
+AT4G15417,RNAse II-like 1,GM,unknown,none,0.406,264
+AT5G18630,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.403,358
+AT4G27480,"Core-2/I-branching beta-1,6-N-acetylglucosaminyltransferase family protein",GM,unknown,none,0.412,421
+AT3G28490,Oxoglutarate/iron-dependent oxygenase,GM,unknown,none,0.434,288
+AT3G55520,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,unknown,none,0.453,190
+AT4G35820,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.483,272
+AT1G02310,Glycosyl hydrolase superfamily protein,GM,unknown,none,0.471,411
+AT1G02660,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.468,713
+AT4G26390,Pyruvate kinase family protein,GM,unknown,none,0.481,497
+AT1G06310,acyl-CoA oxidase 6,GM,unknown,none,0.483,675
+AT5G02780,glutathione transferase lambda 1,GM,unknown,none,0.482,237
+AT1G72990,beta-galactosidase 17,GM,unknown,none,0.49,697
+AT3G49160,pyruvate kinase family protein,GM,unknown,none,0.509,710
+AT3G04050,Pyruvate kinase family protein,GM,unknown,none,0.537,510
+AT5G63990,Inositol monophosphatase family protein,GM,unknown,none,0.553,357
+AT3G49680,branched-chain aminotransferase 3,SM,SM,none,0.173,413
+AT3G59050,polyamine oxidase 3,SM,SM,none,0.188,488
+AT5G42150,Glutathione S-transferase family protein,SM,SM,none,0.19,315
+AT1G65980,thioredoxin-dependent peroxidase 1,SM,SM,none,0.194,162
+AT4G24520,P450 reductase 1,SM,SM,none,0.209,692
+AT2G36290,alpha/beta-Hydrolases superfamily protein,SM,SM,none,0.215,364
+AT4G30210,P450 reductase 2,SM,SM,none,0.244,712
+AT5G65780,branched-chain amino acid aminotransferase 5 / branched-chain amino acid transaminase 5 (BCAT5),SM,SM,none,0.276,1018
+AT5G03630,Pyridine nucleotide-disulphide oxidoreductase family protein,SM,SM,none,0.277,435
+AT1G21440,Phosphoenolpyruvate carboxylase family protein,SM,SM,none,0.268,336
+AT4G36360,beta-galactosidase 3,SM,SM,none,0.289,856
+AT2G02400,NAD(P)-binding Rossmann-fold superfamily protein,SM,SM,none,0.303,318
+AT1G03980,phytochelatin synthase 2,SM,SM,none,0.289,452
+AT4G02520,glutathione S-transferase PHI 2,SM,SM,none,0.338,212
+AT1G10060,branched-chain amino acid transaminase 1,SM,SM,none,0.324,384
+AT3G54660,glutathione reductase,SM,SM,none,0.32,565
+AT4G34850,Chalcone and stilbene synthase family protein,SM,SM,none,0.37,392
+AT1G65840,polyamine oxidase 4,SM,SM,none,0.388,497
+AT1G10070,branched-chain amino acid transaminase 2,SM,SM,none,0.382,388
+AT4G04610,APS reductase 1,SM,SM,none,0.39,465
+AT3G19450,GroES-like zinc-binding alcohol dehydrogenase family protein,SM,SM,none,0.392,365
+AT5G57350,H(+)-ATPase 3,SM,SM,none,0.403,949
+AT2G28190,copper/zinc superoxide dismutase 2,SM,SM,none,0.44,216
+AT5G44020,"HAD superfamily, subfamily IIIB acid phosphatase ",SM,SM,none,0.472,272
+AT5G41210,glutathione S-transferase THETA 1,SM,SM,none,0.505,245
+AT2G47730,glutathione S-transferase phi 8,SM,SM,none,0.501,263
+AT4G38540,FAD/NAD(P)-binding oxidoreductase family protein,SM,SM,none,0.554,407
+AT4G34230,cinnamyl alcohol dehydrogenase 5,SM,SM,none,0.57,357
+AT4G27260,Auxin-responsive GH3 family protein,SM,SM,none,0.604,612
+AT2G02930,glutathione S-transferase F3,SM,SM,none,0.714,212
+AT2G34660,multidrug resistance-associated protein 2,SM,SM,none,0.751,1623
+AT1G30400,multidrug resistance-associated protein 1,SM,SM,none,0.791,1622
+AT5G16970,alkenal reductase,SM,SM,none,0.825,345
+AT5G44000,Glutathione S-transferase family protein,SM,unknown,none,0.205,399
+AT3G47730,ATP-binding cassette A2,SM,unknown,none,0.338,983
+AT5G58490,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.356,324
+AT1G08940,Phosphoglycerate mutase family protein,SM,unknown,none,0.399,281
+AT2G02380,glutathione S-transferase (class zeta) 2,SM,unknown,none,0.462,223
+AT5G02790,Glutathione S-transferase family protein,SM,unknown,none,0.473,235
+AT5G41240,glutathione S-transferase THETA 2,SM,unknown,none,0.579,591
+AT2G33600,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.678,321
+AT4G00490,beta-amylase 2,GM,GM,none,0.104,542
+AT4G33010,glycine decarboxylase P-protein 1,GM,GM,none,0.151,1037
+AT1G27480,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.193,432
+AT1G11720,starch synthase 3,GM,GM,none,0.205,1094
+AT1G23740,"Oxidoreductase, zinc-binding dehydrogenase family protein",GM,GM,none,0.204,386
+AT4G35020,RAC-like 3,GM,GM,none,0.236,198
+AT1G18170,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.225,247
+AT3G49870,ADP-ribosylation factor-like A1C,GM,GM,none,0.25,184
+AT3G15520,Cyclophilin-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.226,466
+AT1G75840,RAC-like GTP binding protein 5,GM,GM,none,0.254,196
+AT5G35590,proteasome alpha subunit A1,GM,GM,none,0.26,246
+AT5G05580,fatty acid desaturase 8,GM,GM,none,0.275,435
+AT3G20540,polymerase gamma 1,GM,GM,none,0.279,1049
+AT2G29650,phosphate transporter 4;1,GM,GM,none,0.256,512
+AT4G35250,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.253,395
+AT1G16300,glyceraldehyde-3-phosphate dehydrogenase of plastid 2,GM,GM,none,0.287,420
+AT4G18780,cellulose synthase family protein,GM,GM,none,0.284,985
+AT5G48545,histidine triad nucleotide-binding 3,GM,GM,none,0.303,197
+AT5G13410,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.297,256
+AT3G02610,Plant stearoyl-acyl-carrier-protein desaturase family protein,GM,GM,none,0.319,413
+AT5G04885,Glycosyl hydrolase family protein,GM,GM,none,0.324,665
+AT1G20090,RHO-related protein from plants 2,GM,GM,none,0.319,195
+AT5G66450,Phosphatidic acid phosphatase (PAP2) family protein,GM,GM,none,0.322,286
+AT2G01900,DNAse I-like superfamily protein,GM,GM,none,0.305,417
+AT1G45201,triacylglycerol lipase-like 1,GM,GM,none,0.332,479
+AT3G62110,Pectin lyase-like superfamily protein,GM,GM,none,0.316,471
+AT5G61730,ABC2 homolog 11,GM,GM,none,0.343,940
+AT3G10060,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.344,230
+AT3G14890,phosphoesterase,GM,GM,none,0.331,694
+AT1G11475,RNA polymerases N / 8 kDa subunit,GM,GM,none,0.344,71
+AT3G57790,Pectin lyase-like superfamily protein,GM,GM,none,0.322,490
+AT2G05840,20S proteasome subunit PAA2,GM,GM,none,0.335,246
+AT5G56660,IAA-leucine resistant (ILR)-like 2,GM,GM,none,0.358,439
+AT3G29090,pectin methylesterase 31,GM,GM,none,0.328,317
+AT1G30600,Subtilase family protein,GM,GM,none,0.333,832
+AT3G03330,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.352,328
+AT1G28110,serine carboxypeptidase-like 45,GM,GM,none,0.349,461
+AT3G09840,cell division cycle 48,GM,GM,none,0.366,809
+AT4G30810,serine carboxypeptidase-like 29,GM,GM,none,0.367,479
+AT4G14680,Pseudouridine synthase/archaeosine transglycosylase-like family protein,GM,GM,none,0.382,465
+AT2G05920,Subtilase family protein,GM,GM,none,0.353,754
+AT4G25240,SKU5 similar 1,GM,GM,none,0.362,589
+AT4G36530,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.37,378
+AT1G44350,IAA-leucine resistant (ILR)-like gene 6,GM,GM,none,0.367,464
+AT5G14930,senescence-associated gene 101,GM,GM,none,0.358,537
+AT2G35390,Phosphoribosyltransferase family protein,GM,GM,none,0.386,403
+AT2G27600,AAA-type ATPase family protein,GM,GM,none,0.382,435
+AT1G76450,Photosystem II reaction center PsbP family protein,GM,GM,none,0.387,247
+AT4G12420,Cupredoxin superfamily protein,GM,GM,none,0.376,587
+AT5G67360,Subtilase family protein,GM,GM,none,0.39,757
+AT3G28860,ATP binding cassette subfamily B19,GM,GM,none,0.385,1252
+AT4G00230,xylem serine peptidase 1,GM,GM,none,0.399,749
+AT3G09900,RAB GTPase homolog E1E,GM,GM,none,0.393,218
+AT4G22010,SKU5  similar 4,GM,GM,none,0.387,541
+AT3G63480,ATP binding microtubule motor family protein,GM,GM,none,0.383,469
+AT4G17360,Formyl transferase,GM,GM,none,0.395,328
+AT4G02280,sucrose synthase 3,GM,GM,none,0.393,809
+AT1G13060,20S proteasome beta subunit E1,GM,GM,none,0.404,298
+AT2G21280,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.405,347
+AT1G11755,Undecaprenyl pyrophosphate synthetase family protein,GM,GM,none,0.404,254
+AT4G39710,FK506-binding protein 16-2,GM,GM,none,0.404,217
+AT4G10120,Sucrose-phosphate synthase family protein,GM,GM,none,0.402,1050
+AT3G08900,reversibly glycosylated polypeptide 3,GM,GM,none,0.4,362
+AT1G31180,isopropylmalate dehydrogenase 3,GM,GM,none,0.426,404
+AT3G46060,RAB GTPase homolog 8A,GM,GM,none,0.419,216
+AT5G42240,serine carboxypeptidase-like 42,GM,GM,none,0.413,473
+AT3G51420,strictosidine synthase-like 4,GM,GM,none,0.425,370
+AT1G15000,serine carboxypeptidase-like 50,GM,GM,none,0.413,444
+AT4G13300,terpenoid synthase 13,GM,GM,Terpene_synth,0.421,554
+AT4G26555,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.425,207
+AT2G35780,serine carboxypeptidase-like 26,GM,GM,none,0.413,452
+AT5G09730,beta-xylosidase 3,GM,GM,none,0.42,773
+AT1G79440,aldehyde dehydrogenase 5F1,GM,GM,none,0.428,528
+AT5G02370,ATP binding microtubule motor family protein,GM,GM,none,0.418,628
+AT3G16140,photosystem I subunit H-1,GM,GM,none,0.431,145
+AT4G26740,seed gene 1,GM,GM,none,0.441,245
+AT4G36380,Cytochrome P450 superfamily protein,GM,GM,p450,0.435,524
+AT5G45680,FK506-binding protein 13,GM,GM,none,0.436,208
+AT3G10410,SERINE CARBOXYPEPTIDASE-LIKE 49,GM,GM,none,0.436,516
+AT4G01750,rhamnogalacturonan xylosyltransferase 2,GM,GM,none,0.451,367
+AT3G43920,dicer-like 3,GM,GM,none,0.44,1580
+AT5G28540,heat shock protein 70 (Hsp 70) family protein,GM,GM,none,0.431,669
+AT5G23210,serine carboxypeptidase-like 34,GM,GM,none,0.449,499
+AT4G17530,RAB GTPase homolog 1C,GM,GM,none,0.473,202
+AT3G25820,"terpene synthase-like sequence-1,8-cineole",GM,GM,Terpene_synth,0.449,600
+AT1G51760,peptidase M20/M25/M40 family protein,GM,GM,none,0.47,440
+AT4G30610,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.453,465
+AT4G27030,fatty acid desaturase A,GM,GM,none,0.464,323
+AT3G12800,short-chain dehydrogenase-reductase B,GM,GM,none,0.48,298
+AT4G01770,rhamnogalacturonan xylosyltransferase 1,GM,GM,none,0.472,361
+AT5G50600,hydroxysteroid dehydrogenase 1,GM,GM,none,0.493,349
+AT1G66970,SHV3-like 2,GM,GM,none,0.495,785
+AT2G06850,xyloglucan endotransglucosylase/hydrolase 4,GM,GM,none,0.48,296
+AT2G14920,sulfotransferase 4A,GM,GM,none,0.5,333
+AT4G26330,Subtilisin-like serine endopeptidase family protein,GM,GM,none,0.53,746
+AT5G58270,ABC transporter of the mitochondrion 3,GM,GM,none,0.522,728
+AT4G21270,kinesin 1,GM,GM,none,0.535,793
+AT5G52570,beta-carotene hydroxylase 2,GM,GM,none,0.52,303
+AT1G19670,chlorophyllase 1,GM,GM,none,0.525,324
+AT1G20160,Subtilisin-like serine endopeptidase family protein,GM,GM,none,0.546,769
+AT4G15210,beta-amylase 5,GM,GM,none,0.541,498
+AT1G62340,PA-domain containing subtilase family protein,GM,GM,none,0.56,832
+AT5G36150,putative pentacyclic triterpene synthase 3,GM,GM,none,0.55,760
+AT5G45970,RAC-like 2,GM,GM,none,0.541,201
+AT3G03530,non-specific phospholipase C4,GM,GM,none,0.548,538
+AT1G74070,Cyclophilin-like peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.558,317
+AT5G14670,ADP-ribosylation factor A1B,GM,GM,none,0.56,188
+AT4G14330,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,GM,none,0.566,869
+AT5G59190,subtilase family protein,GM,GM,none,0.576,693
+AT1G04040,"HAD superfamily, subfamily IIIB acid phosphatase ",GM,GM,none,0.563,271
+AT4G14140,DNA methyltransferase 2,GM,GM,none,0.549,1545
+AT1G04110,Subtilase family protein,GM,GM,none,0.581,775
+AT1G73010,phosphate starvation-induced gene 2,GM,GM,none,0.583,295
+AT5G20830,sucrose synthase 1,GM,GM,none,0.595,808
+AT5G59810,Subtilase family protein,GM,GM,none,0.604,778
+AT2G01630,O-Glycosyl hydrolases family 17 protein,GM,GM,none,0.599,501
+AT4G13280,terpenoid synthase 12,GM,GM,Terpene_synth,0.589,524
+AT2G39850,Subtilisin-like serine endopeptidase family protein,GM,GM,none,0.597,775
+AT1G73640,RAB GTPase homolog A6A,GM,GM,none,0.606,233
+AT5G17420,Cellulose synthase family protein,GM,GM,none,0.617,1026
+AT3G15720,Pectin lyase-like superfamily protein,GM,GM,none,0.619,456
+AT4G29360,O-Glycosyl hydrolases family 17 protein,GM,GM,none,0.598,534
+AT3G47050,Glycosyl hydrolase family protein,GM,GM,none,0.619,612
+AT1G28130,Auxin-responsive GH3 family protein,GM,GM,none,0.627,609
+AT5G51750,subtilase 1.3,GM,GM,none,0.618,780
+AT3G07970,Pectin lyase-like superfamily protein,GM,GM,none,0.647,439
+AT1G01900,subtilase family protein,GM,GM,none,0.642,774
+AT3G26610,Pectin lyase-like superfamily protein,GM,GM,none,0.648,470
+AT1G15520,pleiotropic drug resistance 12,GM,GM,none,0.641,1423
+AT5G67090,Subtilisin-like serine endopeptidase family protein,GM,GM,none,0.647,736
+AT1G15550,gibberellin 3-oxidase 1,GM,GM,none,0.657,358
+AT3G14310,pectin methylesterase 3,GM,GM,none,0.653,592
+AT5G47200,RAB GTPase homolog 1A,GM,GM,none,0.646,202
+AT1G61680,terpene synthase 14,GM,GM,Terpene_synth,0.664,569
+AT3G16850,Pectin lyase-like superfamily protein,GM,GM,none,0.671,455
+AT4G21630,Subtilase family protein,GM,GM,none,0.664,772
+AT3G16370,GDSL-like Lipase/Acylhydrolase superfamily protein,GM,GM,none,0.673,353
+AT5G03260,laccase 11,GM,GM,none,0.671,557
+AT4G21323,Subtilase family protein,GM,GM,none,0.677,803
+AT5G59090,subtilase 4.12,GM,GM,none,0.663,736
+AT1G19570,dehydroascorbate reductase,GM,GM,none,0.667,213
+AT1G17060,cytochrome p450 72c1,GM,GM,p450,0.697,476
+AT3G49860,ADP-ribosylation factor-like A1B,GM,GM,none,0.674,176
+AT3G21090,ABC-2 type transporter family protein,GM,GM,none,0.673,691
+AT1G32960,Subtilase family protein,GM,GM,none,0.674,777
+AT4G39890,RAB GTPase homolog H1C,GM,GM,none,0.677,214
+AT5G55590,Pectin lyase-like superfamily protein,GM,GM,none,0.698,380
+AT4G21650,Subtilase family protein,GM,GM,none,0.68,766
+AT3G12580,heat shock protein 70,GM,GM,none,0.683,650
+AT2G41850,polygalacturonase abscission zone A. thaliana,GM,GM,none,0.693,433
+AT3G57510,Pectin lyase-like superfamily protein,GM,GM,none,0.689,431
+AT4G12910,serine carboxypeptidase-like 20,GM,GM,none,0.707,497
+AT2G33160,glycoside hydrolase family 28 protein / polygalacturonase (pectinase) family protein,GM,GM,none,0.706,664
+AT5G21105,Plant L-ascorbate oxidase,GM,GM,none,0.704,588
+AT1G59870,ABC-2 and Plant PDR ABC-type transporter family protein,GM,GM,none,0.706,1469
+AT1G15210,pleiotropic drug resistance 7,GM,GM,none,0.699,1442
+AT5G13320,Auxin-responsive GH3 family protein,GM,GM,none,0.709,575
+AT1G04680,Pectin lyase-like superfamily protein,GM,GM,none,0.717,431
+AT2G26710,Cytochrome P450 superfamily protein,GM,GM,p450,0.728,520
+AT5G48570,FKBP-type peptidyl-prolyl cis-trans isomerase family protein,GM,GM,none,0.725,578
+AT5G21100,Plant L-ascorbate oxidase,GM,GM,none,0.733,573
+AT3G14067,Subtilase family protein,GM,GM,none,0.73,777
+AT1G65310,xyloglucan endotransglucosylase/hydrolase 17,GM,GM,none,0.742,282
+AT1G63710,"cytochrome P450, family 86, subfamily A, polypeptide 7",GM,GM,p450,0.739,523
+AT1G07440,NAD(P)-binding Rossmann-fold superfamily protein,GM,GM,none,0.741,266
+AT5G57540,xyloglucan endotransglucosylase/hydrolase 13,GM,GM,none,0.736,284
+AT2G33530,serine carboxypeptidase-like 46,GM,GM,none,0.741,465
+AT5G48400,Glutamate receptor family protein,GM,GM,none,0.755,867
+AT1G11530,C-terminal cysteine residue is changed to a serine 1,GM,GM,none,0.748,118
+AT1G32940,Subtilase family protein,GM,GM,none,0.743,774
+AT3G03540,non-specific phospholipase C5,GM,GM,none,0.74,521
+AT5G57530,xyloglucan endotransglucosylase/hydrolase 12,GM,GM,none,0.767,285
+AT1G65570,Pectin lyase-like superfamily protein,GM,GM,none,0.779,397
+AT4G21200,gibberellin 2-oxidase 8,GM,GM,none,0.777,338
+AT5G42180,Peroxidase superfamily protein,GM,GM,none,0.779,317
+AT5G51810,gibberellin 20 oxidase 2,GM,GM,none,0.787,378
+AT4G34890,xanthine dehydrogenase 1,GM,GM,none,0.788,1361
+AT4G25420,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,GM,none,0.794,377
+AT2G34555,gibberellin 2-oxidase 3,GM,GM,none,0.814,335
+AT3G63010,alpha/beta-Hydrolases superfamily protein,GM,GM,none,0.822,358
+AT1G11580,methylesterase PCR A,GM,GM,none,0.824,557
+AT1G06290,acyl-CoA oxidase 3,GM,GM,none,0.83,675
+AT3G57010,Calcium-dependent phosphotriesterase superfamily protein,GM,GM,none,0.844,376
+AT4G15400,HXXXD-type acyl-transferase family protein,GM,GM,none,0.838,435
+AT4G30280,xyloglucan endotransglucosylase/hydrolase 18,GM,GM,none,0.832,282
+AT1G80340,gibberellin 3-oxidase 2,GM,GM,none,0.836,347
+AT3G07830,Pectin lyase-like superfamily protein,GM,GM,none,0.856,397
+AT1G30040,gibberellin 2-oxidase,GM,GM,none,0.833,341
+AT1G50960,gibberellin 2-oxidase 7,GM,GM,none,0.832,336
+AT1G49660,carboxyesterase 5,GM,GM,none,0.849,319
+AT1G78440,Arabidopsis thaliana gibberellin 2-oxidase 1,GM,GM,none,0.867,329
+AT1G47990,gibberellin 2-oxidase 4,GM,GM,none,0.861,321
+AT3G57240,"beta-1,3-glucanase 3",GM,GM,none,0.861,341
+AT1G05260,Peroxidase superfamily protein,GM,GM,none,0.866,326
+AT4G30290,xyloglucan endotransglucosylase/hydrolase 19,GM,GM,none,0.881,277
+AT3G50990,Peroxidase superfamily protein,GM,GM,none,0.891,344
+AT5G07200,gibberellin 20-oxidase 3,GM,GM,none,0.9,380
+AT1G02400,gibberellin 2-oxidase 6,GM,GM,none,0.907,329
+AT1G53940,GDSL-motif lipase 2,GM,GM,none,0.91,436
+AT5G20400,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,GM,none,0.929,348
+AT3G57260,"beta-1,3-glucanase 2",GM,GM,none,0.947,339
+AT3G56540,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.219,264
+AT5G42930,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.248,467
+AT5G49215,Pectin lyase-like superfamily protein,GM,unknown,none,0.248,449
+AT1G66520,"formyltransferase, putative",GM,unknown,none,0.22,355
+AT3G46850,Subtilase family protein,GM,unknown,none,0.263,736
+AT1G19170,Pectin lyase-like superfamily protein,GM,unknown,none,0.244,506
+AT3G52010,serine carboxypeptidase-like 37,GM,unknown,none,0.266,487
+AT2G27920,serine carboxypeptidase-like 51,GM,unknown,none,0.266,461
+AT2G19170,subtilisin-like serine protease 3,GM,unknown,none,0.273,815
+AT3G52020,serine carboxypeptidase-like 39,GM,unknown,none,0.286,501
+AT1G72250,Di-glucose binding protein with Kinesin motor domain,GM,unknown,none,0.281,1203
+AT3G42950,Pectin lyase-like superfamily protein,GM,unknown,none,0.287,484
+AT1G16720,high chlorophyll fluorescence phenotype 173,GM,unknown,none,0.275,598
+AT1G29870,"tRNA synthetase class II (G, H, P and S) family protein",GM,unknown,none,0.291,463
+AT5G44530,Subtilase family protein,GM,unknown,none,0.305,840
+AT3G18500,DNAse I-like superfamily protein,GM,unknown,none,0.314,449
+AT5G23600,"RNA 2'-phosphotransferase, Tpt1 / KptA family",GM,unknown,none,0.343,212
+AT1G05820,SIGNAL PEPTIDE PEPTIDASE-LIKE 5,GM,unknown,none,0.333,536
+AT3G46840,Subtilase family protein,GM,unknown,none,0.34,738
+AT3G52000,serine carboxypeptidase-like 36,GM,unknown,none,0.358,482
+AT4G35810,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.359,290
+AT3G55810,Pyruvate kinase family protein,GM,unknown,none,0.359,492
+AT3G01260,Galactose mutarotase-like superfamily protein,GM,unknown,none,0.364,426
+AT3G48080,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.37,629
+AT4G08160,glycosyl hydrolase family 10 protein / carbohydrate-binding domain-containing protein,GM,unknown,none,0.375,752
+AT5G08260,serine carboxypeptidase-like 35,GM,unknown,none,0.373,480
+AT3G14240,Subtilase family protein,GM,unknown,none,0.365,775
+AT2G28420,Lactoylglutathione lyase / glyoxalase I family protein,GM,unknown,none,0.376,184
+AT4G29690,Alkaline-phosphatase-like family protein,GM,unknown,none,0.384,457
+AT3G20150,Kinesin motor family protein,GM,unknown,none,0.387,1114
+AT4G20430,Subtilase family protein,GM,unknown,none,0.395,856
+AT1G56630,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.394,485
+AT1G50140,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,unknown,none,0.392,1003
+AT5G35930,AMP-dependent synthetase and ligase family protein,GM,unknown,none,0.397,1040
+AT1G10640,Pectin lyase-like superfamily protein,GM,unknown,none,0.399,532
+AT3G06770,Pectin lyase-like superfamily protein,GM,unknown,none,0.4,446
+AT4G21640,Subtilase family protein,GM,unknown,none,0.402,733
+AT2G45330,"RNA 2'-phosphotransferase, Tpt1 / KptA family",GM,unknown,none,0.409,289
+AT2G23410,cis-prenyltransferase,GM,unknown,none,0.42,303
+AT3G14040,Pectin lyase-like superfamily protein,GM,unknown,none,0.409,445
+AT1G02460,Pectin lyase-like superfamily protein,GM,unknown,none,0.428,491
+AT3G02110,serine carboxypeptidase-like 25,GM,unknown,none,0.413,473
+AT4G08990,DNA (cytosine-5-)-methyltransferase family protein,GM,unknown,none,0.442,1512
+AT5G39970,catalytics,GM,unknown,none,0.44,690
+AT4G23820,Pectin lyase-like superfamily protein,GM,unknown,none,0.429,444
+AT5G62350,Plant invertase/pectin methylesterase inhibitor superfamily protein,GM,unknown,none,0.438,202
+AT1G02790,polygalacturonase 4,GM,unknown,none,0.443,422
+AT3G02620,Plant stearoyl-acyl-carrier-protein desaturase family protein,GM,unknown,none,0.442,403
+AT2G29360,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.464,271
+AT5G59120,subtilase 4.13,GM,unknown,none,0.467,732
+AT4G20760,NAD(P)-binding Rossmann-fold superfamily protein,GM,unknown,none,0.479,298
+AT5G41870,Pectin lyase-like superfamily protein,GM,unknown,none,0.47,449
+ATMG00410,ATPase subunit 6-1,GM,unknown,none,0.457,385
+AT3G44510,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.479,325
+AT4G29270,"HAD superfamily, subfamily IIIB acid phosphatase ",GM,unknown,none,0.491,256
+AT3G10310,P-loop nucleoside triphosphate hydrolases superfamily protein with CH (Calponin Homology) domain,GM,unknown,none,0.512,922
+AT3G45010,serine carboxypeptidase-like 48,GM,unknown,none,0.519,510
+AT4G10530,Subtilase family protein,GM,unknown,none,0.518,747
+AT4G02480,AAA-type ATPase family protein,GM,unknown,none,0.52,1265
+AT5G01190,laccase 10,GM,unknown,none,0.533,558
+AT4G10520,Subtilase family protein,GM,unknown,none,0.523,756
+AT4G33440,Pectin lyase-like superfamily protein,GM,unknown,none,0.533,475
+AT5G58840,Subtilase family protein,GM,unknown,none,0.549,713
+AT5G20940,Glycosyl hydrolase family protein,GM,unknown,none,0.556,626
+AT1G54790,GDSL-like Lipase/Acylhydrolase superfamily protein,GM,unknown,none,0.542,408
+AT3G07990,serine carboxypeptidase-like 27,GM,unknown,none,0.578,459
+AT3G44050,P-loop containing nucleoside triphosphate hydrolases superfamily protein,GM,unknown,none,0.564,1263
+AT5G58830,Subtilisin-like serine endopeptidase family protein,GM,unknown,none,0.575,701
+AT4G15040,Subtilisin-like serine endopeptidase family protein,GM,unknown,none,0.566,687
+AT3G47400,Plant invertase/pectin methylesterase inhibitor superfamily,GM,unknown,none,0.59,594
+AT3G59850,Pectin lyase-like superfamily protein,GM,unknown,none,0.575,388
+AT5G05420,FKBP-like peptidyl-prolyl cis-trans isomerase family protein,GM,unknown,none,0.59,143
+AT1G32950,Subtilase family protein,GM,unknown,none,0.586,773
+AT1G08310,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.589,318
+AT4G39830,Cupredoxin superfamily protein,GM,unknown,none,0.608,582
+AT5G45640,Subtilisin-like serine endopeptidase family protein,GM,unknown,none,0.588,754
+AT5G45650,subtilase family protein,GM,unknown,none,0.611,791
+AT5G11940,Subtilase family protein,GM,unknown,none,0.606,762
+AT4G28780,GDSL-like Lipase/Acylhydrolase superfamily protein,GM,unknown,none,0.604,367
+AT3G62710,Glycosyl hydrolase family protein,GM,unknown,none,0.602,650
+AT1G66220,Subtilase family protein,GM,unknown,none,0.617,753
+AT5G03620,Subtilisin-like serine endopeptidase family protein,GM,unknown,none,0.628,766
+AT4G10550,Subtilase family protein,GM,unknown,none,0.635,794
+AT1G20150,Subtilisin-like serine endopeptidase family protein,GM,unknown,none,0.622,780
+AT4G21326,subtilase 3.12,GM,unknown,none,0.635,754
+AT5G59130,Subtilase family protein,GM,unknown,none,0.632,732
+AT1G66210,Subtilisin-like serine endopeptidase family protein,GM,unknown,none,0.627,759
+AT5G42230,serine carboxypeptidase-like 41,GM,unknown,none,0.633,469
+AT1G43780,serine carboxypeptidase-like 44,GM,unknown,none,0.624,479
+AT4G18180,Pectin lyase-like superfamily protein,GM,unknown,none,0.635,414
+AT4G15100,serine carboxypeptidase-like 30,GM,unknown,none,0.636,488
+AT1G70500,Pectin lyase-like superfamily protein,GM,unknown,none,0.644,468
+AT5G59100,Subtilisin-like serine endopeptidase family protein,GM,unknown,none,0.652,741
+AT4G10510,Subtilase family protein,GM,unknown,none,0.641,765
+AT3G17180,serine carboxypeptidase-like 33,GM,unknown,none,0.662,478
+AT1G56710,Pectin lyase-like superfamily protein,GM,unknown,none,0.661,434
+AT3G61490,Pectin lyase-like superfamily protein,GM,unknown,none,0.658,476
+AT4G10540,Subtilase family protein,GM,unknown,none,0.669,775
+AT3G47040,Glycosyl hydrolase family protein,GM,unknown,none,0.654,644
+AT5G58820,Subtilisin-like serine endopeptidase family protein,GM,unknown,none,0.666,703
+AT2G24000,serine carboxypeptidase-like 22,GM,unknown,none,0.67,464
+AT5G39910,Pectin lyase-like superfamily protein,GM,unknown,none,0.669,373
+AT2G12480,serine carboxypeptidase-like 43,GM,unknown,none,0.668,443
+AT2G24010,serine carboxypeptidase-like 23,GM,unknown,none,0.659,440
+AT1G11080,serine carboxypeptidase-like 31,GM,unknown,none,0.679,495
+AT2G23900,Pectin lyase-like superfamily protein,GM,unknown,none,0.68,477
+AT4G01890,Pectin lyase-like superfamily protein,GM,unknown,none,0.692,468
+AT3G48950,Pectin lyase-like superfamily protein,GM,unknown,none,0.678,469
+AT1G78400,Pectin lyase-like superfamily protein,GM,unknown,none,0.701,404
+AT4G32370,Pectin lyase-like superfamily protein,GM,unknown,none,0.712,342
+AT4G32380,Pectin lyase-like superfamily protein,GM,unknown,none,0.712,354
+AT3G10720,Plant invertase/pectin methylesterase inhibitor superfamily,GM,unknown,none,0.698,619
+AT5G48140,Pectin lyase-like superfamily protein,GM,unknown,none,0.731,395
+AT1G48100,Pectin lyase-like superfamily protein,GM,unknown,none,0.705,475
+AT5G47500,Pectin lyase-like superfamily protein,GM,unknown,none,0.709,362
+AT1G32970,Subtilisin-like serine endopeptidase family protein,GM,unknown,none,0.707,734
+AT5G27530,Pectin lyase-like superfamily protein,GM,unknown,none,0.717,458
+AT5G14650,Pectin lyase-like superfamily protein,GM,unknown,none,0.728,435
+AT3G52820,purple acid phosphatase 22,GM,unknown,none,0.711,434
+AT4G10020,hydroxysteroid dehydrogenase 5,GM,unknown,none,0.702,389
+AT5G22980,serine carboxypeptidase-like 47,GM,unknown,none,0.721,505
+AT1G60590,Pectin lyase-like superfamily protein,GM,unknown,none,0.724,540
+AT3G47380,Plant invertase/pectin methylesterase inhibitor superfamily protein,GM,unknown,none,0.729,202
+AT5G17200,Pectin lyase-like superfamily protein,GM,unknown,none,0.735,421
+AT3G17720,Pyridoxal phosphate (PLP)-dependent transferases superfamily protein,GM,unknown,none,0.726,194
+AT2G05850,serine carboxypeptidase-like 38,GM,unknown,none,0.717,487
+AT3G25420,serine carboxypeptidase-like 21,GM,unknown,none,0.738,505
+AT4G35670,Pectin lyase-like superfamily protein,GM,unknown,none,0.74,394
+AT2G26620,Pectin lyase-like superfamily protein,GM,unknown,none,0.748,402
+AT2G43890,Pectin lyase-like superfamily protein,GM,unknown,none,0.744,392
+AT3G07850,Pectin lyase-like superfamily protein,GM,unknown,none,0.726,444
+AT2G35770,serine carboxypeptidase-like 28,GM,unknown,none,0.742,462
+AT5G22960,alpha/beta-Hydrolases superfamily protein,GM,unknown,none,0.757,190
+AT3G63470,serine carboxypeptidase-like 40,GM,unknown,none,0.732,502
+AT5G51500,Plant invertase/pectin methylesterase inhibitor superfamily,GM,unknown,none,0.755,540
+AT4G13760,Pectin lyase-like superfamily protein,GM,unknown,none,0.774,404
+AT3G28200,Peroxidase superfamily protein,GM,unknown,none,0.757,316
+AT1G61130,serine carboxypeptidase-like 32,GM,unknown,none,0.775,463
+AT1G43080,Pectin lyase-like superfamily protein,GM,unknown,none,0.764,404
+AT1G43090,Pectin lyase-like superfamily protein,GM,unknown,none,0.764,444
+AT5G44840,Pectin lyase-like superfamily protein,GM,unknown,none,0.779,381
+AT1G43100,Pectin lyase-like superfamily protein,GM,unknown,none,0.785,444
+AT2G40310,Pectin lyase-like superfamily protein,GM,unknown,none,0.799,404
+AT1G17150,Pectin lyase-like superfamily protein,GM,unknown,none,0.805,402
+AT2G43870,Pectin lyase-like superfamily protein,GM,unknown,none,0.792,384
+AT2G03760,sulphotransferase 12,GM,unknown,none,0.805,326
+AT3G07840,Pectin lyase-like superfamily protein,GM,unknown,none,0.804,401
+AT1G44090,gibberellin 20-oxidase 5,GM,unknown,none,0.799,385
+AT1G80140,Pectin lyase-like superfamily protein,GM,unknown,none,0.813,336
+AT2G15460,Pectin lyase-like superfamily protein,GM,unknown,none,0.783,402
+AT2G15470,Pectin lyase-like superfamily protein,GM,unknown,none,0.783,404
+AT5G07080,HXXXD-type acyl-transferase family protein,GM,unknown,none,0.82,450
+AT2G43880,Pectin lyase-like superfamily protein,GM,unknown,none,0.829,394
+AT3G19000,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.843,352
+AT3G07820,Pectin lyase-like superfamily protein,GM,unknown,none,0.832,391
+AT2G15450,Pectin lyase-like superfamily protein,GM,unknown,none,0.841,404
+AT2G43860,Pectin lyase-like superfamily protein,GM,unknown,none,0.864,405
+AT5G44830,Pectin lyase-like superfamily protein,GM,unknown,none,0.861,332
+AT4G32375,Pectin lyase-like superfamily protein,GM,unknown,none,0.88,486
+AT1G05650,Pectin lyase-like superfamily protein,GM,unknown,none,0.867,394
+AT5G20550,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.907,349
+AT1G05660,Pectin lyase-like superfamily protein,GM,unknown,none,0.903,394
+AT1G17010,2-oxoglutarate (2OG) and Fe(II)-dependent oxygenase superfamily protein,GM,unknown,none,0.913,361
+AT1G60980,gibberellin 20-oxidase 4,GM,unknown,none,0.917,376
+AT2G45570,"cytochrome P450, family 76, subfamily C, polypeptide 2",GM,unknown,p450,0.94,512
+AT4G39970,Haloacid dehalogenase-like hydrolase (HAD) superfamily protein,SM,SM,none,0.188,316
+AT5G48100,Laccase/Diphenol oxidase family protein,SM,SM,none,0.302,565
+AT1G02050,Chalcone and stilbene synthase family protein,SM,SM,none,0.447,395
+AT1G05250,Peroxidase superfamily protein,SM,SM,none,0.454,325
+AT1G47600,beta glucosidase 34,SM,SM,none,0.535,511
+AT2G30490,cinnamate-4-hydroxylase,SM,SM,p450,0.558,505
+AT2G40890,"cytochrome P450, family 98, subfamily A, polypeptide 3",SM,SM,p450,0.577,508
+AT4G39940,APS-kinase 2,SM,SM,none,0.618,293
+AT1G67830,alpha-fucosidase 1,SM,SM,none,0.643,372
+AT3G47780,ABC2 homolog 6,SM,SM,none,0.645,935
+AT1G17260,autoinhibited H(+)-ATPase isoform 10,SM,SM,none,0.667,947
+AT3G43800,glutathione S-transferase tau 27,SM,SM,none,0.721,227
+AT2G41480,Peroxidase superfamily protein,SM,SM,none,0.713,341
+AT3G16340,pleiotropic drug resistance 1,SM,SM,none,0.731,1416
+AT5G66390,Peroxidase superfamily protein,SM,SM,none,0.762,336
+AT1G02930,glutathione S-transferase 6,SM,SM,none,0.784,208
+AT5G16980,Zinc-binding dehydrogenase family protein,SM,SM,none,0.818,305
+AT1G02940,glutathione S-transferase (class phi) 5,SM,SM,none,0.821,256
+AT5G17220,glutathione S-transferase phi 12,SM,SM,none,0.855,214
+AT1G02920,glutathione S-transferase 7,SM,SM,none,0.851,209
+AT4G20860,FAD-binding Berberine family protein,SM,SM,none,0.859,530
+AT1G17190,glutathione S-transferase tau 26,SM,SM,none,0.882,220
+AT1G69920,glutathione S-transferase TAU 12,SM,SM,none,0.877,254
+AT1G75900,GDSL-like Lipase/Acylhydrolase superfamily protein,SM,SM,none,0.878,364
+AT5G64120,Peroxidase superfamily protein,SM,SM,none,0.886,328
+AT4G01070,UDP-Glycosyltransferase superfamily protein,SM,SM,none,0.897,480
+AT1G27140,glutathione S-transferase tau 14,SM,SM,none,0.909,243
+AT1G10370,Glutathione S-transferase family protein,SM,SM,none,0.904,227
+AT1G05680,Uridine diphosphate glycosyltransferase 74E2,SM,SM,none,0.913,453
+AT2G29420,glutathione S-transferase tau 7,SM,SM,none,0.92,227
+AT2G29440,glutathione S-transferase tau 6,SM,SM,none,0.92,223
+AT1G17180,glutathione S-transferase TAU 25,SM,SM,none,0.935,221
+AT2G29450,glutathione S-transferase tau  5,SM,SM,none,0.937,224
+AT1G27130,glutathione S-transferase tau 13,SM,SM,none,0.943,227
+AT2G30140,UDP-Glycosyltransferase superfamily protein,SM,SM,none,0.948,455
+AT1G31710,Copper amine oxidase family protein,SM,unknown,none,0.405,681
+AT1G09490,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.465,322
+AT1G09480,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.513,369
+AT2G41380,S-adenosyl-L-methionine-dependent methyltransferases superfamily protein,SM,unknown,none,0.514,269
+AT1G28680,HXXXD-type acyl-transferase family protein,SM,unknown,none,0.516,451
+AT4G21960,Peroxidase superfamily protein,SM,unknown,none,0.564,330
+AT2G46650,cytochrome B5 isoform C,SM,unknown,none,0.646,132
+AT1G53680,glutathione S-transferase TAU 28,SM,unknown,none,0.667,224
+AT1G02950,glutathione S-transferase F4,SM,unknown,none,0.675,245
+AT5G14700,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.709,368
+AT3G62760,Glutathione S-transferase family protein,SM,unknown,none,0.712,219
+AT1G66800,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.735,319
+AT1G76470,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.751,325
+AT1G49860,glutathione S-transferase (class phi) 14,SM,unknown,none,0.777,254
+AT5G41220,glutathione S-transferase THETA 3,SM,unknown,none,0.758,590
+AT1G30700,FAD-binding Berberine family protein,SM,unknown,none,0.785,527
+AT4G37800,xyloglucan endotransglucosylase/hydrolase 7,SM,unknown,none,0.796,293
+AT4G33420,Peroxidase superfamily protein,SM,unknown,none,0.803,325
+AT1G68620,alpha/beta-Hydrolases superfamily protein,SM,unknown,none,0.804,336
+AT1G78360,glutathione S-transferase TAU 21,SM,unknown,none,0.823,222
+AT1G09510,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.839,322
+AT1G74590,glutathione S-transferase TAU 10,SM,unknown,none,0.856,232
+AT1G09500,NAD(P)-binding Rossmann-fold superfamily protein,SM,unknown,none,0.888,325
+AT1G78340,glutathione S-transferase TAU 22,SM,unknown,none,0.884,218
+AT5G62480,glutathione S-transferase tau 9,SM,unknown,none,0.886,240
+AT2G29480,glutathione S-transferase tau 2,SM,unknown,none,0.919,225
+AT1G78320,glutathione S-transferase TAU 23,SM,unknown,none,0.917,220
+AT1G59670,glutathione S-transferase TAU 15,SM,unknown,none,0.921,233
+AT2G29460,glutathione S-transferase tau 4,SM,unknown,none,0.915,224
+AT1G59700,glutathione S-transferase TAU 16,SM,unknown,none,0.921,234
+AT2G31790,UDP-Glycosyltransferase superfamily protein,SM,unknown,none,0.94,457
+AT4G39490,"cytochrome P450, family 96, subfamily A, polypeptide 10",GM,unknown,p450,0.813,519

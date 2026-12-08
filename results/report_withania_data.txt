@@ -1,0 +1,8 @@
+Withania proteins: 44100 (36057 genes)
+Cluster genes: 36, found in FASTA: 36
+Tiers: {'cluster, not cloned': 17, 'cloned, enzyme reported active': 11, 'pseudogene (excluded)': 5, 'not an enzyme (excluded)': 2, 'cloned, activity not confirmed here': 1}
+Cloned copies from primers: {'CYP87G1': ['g3303', 'g3312', 'g3312b'], 'CYP749B2': ['g18183'], 'CYP88C7': ['g18191', 'g3310', 'g3315'], 'CYP88C10': ['g3311'], 'SDH1': ['g3307'], 'SDH2': ['g3314'], 'SULF1': ['g3320'], '24ISO': ['g3313']}
+Sterol queries: 17, reciprocal best hits: 16
+Dropped (not reciprocal): [['BR6OX2/CYP85A2', 'g8645', 'AT5G38970']]
+Test set: {'SM': 29, 'GM': 16}
+Sterol orthologs tied with an identical duplicate copy: ['CYP51G1']

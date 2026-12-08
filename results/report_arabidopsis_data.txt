@@ -1,0 +1,8 @@
+Moore S1 rows: 4944
+TAIR10 proteins: 27416
+Labels in S1: {'unknown': 2304, 'GM': 2212, 'SM': 410, nan: 18}
+Labeled genes with no TAIR10 sequence: 0 []
+Training set: {'GM': 2212, 'SM': 410}
+Strict labels within it: {'GM': 1617, 'unknown': 809, 'SM': 196}
+P450s by label: {'SM': 87, 'GM': 51}
+Median length SM / GM: 448.0 / 439.0
